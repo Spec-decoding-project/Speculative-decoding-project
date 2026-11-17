@@ -1,0 +1,15 @@
+{
+  "base_revision": "7dcfd1c61d4a781f69dbe822a8bb4beb0a770a53",
+  "files": {
+    "PROTOCOL.md": "0e643f43891d2432016d8aace1bd9d713d41c2c8a092e7b6586d64a03a31b713",
+    "dflash_baseline/__init__.py": "eb5ed0ddfdc87d71d501543bd456b76040a0171132c7f1c52c0163bf38cacb6b",
+    "dflash_baseline/common.py": "d5d54b366bc25ca185b37155d15c69138b957b1bfa7836adfa7ddc003013b2c8",
+    "dflash_baseline/model_pin.json": "55ff58d8406ded587dfec9c4d50d46ff8667be7d704cee2f16fe68145c10661a",
+    "dflash_baseline/run.py": "af7b29c98961278a8975eb6189aa1a6cde6f5b64cb3ccbaaef09ebb57ff01ce4",
+    "dflash_baseline/run.sbatch": "904f82d01a757d8cb2084234b9cdb8f7d3d0a22bc72b10c09e69beeda2baabac",
+    "dflash_baseline/summarize.py": "5ed76e7ecf420d230cfd1f190475436a0e24b5a588cf5be0adea6b69e4fe8271",
+    "dflash_baseline/target_files.json": "4d75c2dae36c640efbdca6c439e099c4cf512d0dfb49caa0e5af8decd71a9d82",
+    "dflash_baseline/test_metrics.py": "3a01366e62e65078437837d9dcc94728c017a3ff95d26dcaa1c596ec58526674",
+    "dflash_baseline/worker.py": "5327115aec2c1e6098db25e1d0e129c054fd1c690c942364e1ede85bfc2c95fa"
+  }
+}
