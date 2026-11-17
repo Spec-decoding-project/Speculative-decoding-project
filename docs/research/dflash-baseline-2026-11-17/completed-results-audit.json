@@ -1,0 +1,15 @@
+{
+  "passed_for_downloaded_complete_sessions": true,
+  "complete_sessions": [
+    "greedy-0",
+    "dflash-0",
+    "dflash-1"
+  ],
+  "request_observations": 640,
+  "timed_calls": 400,
+  "token_observations": 57768,
+  "unique_prompts": 64,
+  "dflash_requests_matching_greedy": 480,
+  "cross_batch_and_cap_prefix_agreement": true,
+  "full_planned_three_repeat_audit_complete": false
+}

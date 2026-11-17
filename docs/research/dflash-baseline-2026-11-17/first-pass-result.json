@@ -1,0 +1,870 @@
+{
+  "status": "Matched first pass complete; two additional DFlash repetitions complete; final greedy process not retrieved after SSH disconnect",
+  "verified_dflash_request_outputs": 480,
+  "first_pass_cells": [
+    {
+      "mode": "greedy",
+      "cap": 64,
+      "batch_size": 1,
+      "source": "HuggingFaceH4/ultrachat_200k",
+      "emitted_tokens": 1929,
+      "seconds": 120.00797341531143,
+      "output_tokens_per_second": 16.073931965539593,
+      "requests": 32,
+      "unique_prompts": 32,
+      "mean_output_tokens": 60.28125,
+      "length_capped_requests": 28,
+      "eos_or_stop_requests": 4,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.05668473243713379,
+          "p95": 0.15951200723648065,
+          "mean": 0.07549650222063065
+        },
+        "core_sojourn": {
+          "p50": 3.9485823025461286,
+          "p95": 4.079342239373363,
+          "mean": 3.7490023024147376
+        },
+        "decode_tpot": {
+          "p50": 0.0619931367802478,
+          "p95": 0.06234420568998238,
+          "mean": 0.06199606815497045
+        },
+        "wall": {
+          "p50": 3.9496021871455014,
+          "p95": 4.080860785534606,
+          "mean": 3.750249169228482
+        }
+      },
+      "acceptance": null,
+      "preemptions": 0,
+      "peak_allocated_bytes": 18569804800,
+      "peak_reserved_bytes": 18599641088
+    },
+    {
+      "mode": "greedy",
+      "cap": 64,
+      "batch_size": 1,
+      "source": "openai/gsm8k",
+      "emitted_tokens": 2048,
+      "seconds": 126.4887074092403,
+      "output_tokens_per_second": 16.1911686975654,
+      "requests": 32,
+      "unique_prompts": 32,
+      "mean_output_tokens": 64.0,
+      "length_capped_requests": 32,
+      "eos_or_stop_requests": 0,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.05128490924835205,
+          "p95": 0.05455293655395508,
+          "mean": 0.049976035952568054
+        },
+        "core_sojourn": {
+          "p50": 3.9505172930657864,
+          "p95": 3.956000346294604,
+          "mean": 3.9514831815467915
+        },
+        "decode_tpot": {
+          "p50": 0.06193717838900666,
+          "p95": 0.06205731911939524,
+          "mean": 0.06194520523052825
+        },
+        "wall": {
+          "p50": 3.951730764005333,
+          "p95": 3.957482356275432,
+          "mean": 3.9527721065387595
+        }
+      },
+      "acceptance": null,
+      "preemptions": 0,
+      "peak_allocated_bytes": 18569804800,
+      "peak_reserved_bytes": 18599641088
+    },
+    {
+      "mode": "greedy",
+      "cap": 64,
+      "batch_size": 4,
+      "source": "HuggingFaceH4/ultrachat_200k",
+      "emitted_tokens": 1929,
+      "seconds": 32.700612457469106,
+      "output_tokens_per_second": 58.98972083501144,
+      "requests": 32,
+      "unique_prompts": 32,
+      "mean_output_tokens": 60.28125,
+      "length_capped_requests": 28,
+      "eos_or_stop_requests": 4,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.13269639015197754,
+          "p95": 0.3690179109573364,
+          "mean": 0.1575217768549919
+        },
+        "core_sojourn": {
+          "p50": 3.9427875268738717,
+          "p95": 4.157486900989897,
+          "mean": 3.7667193364322884
+        },
+        "decode_tpot": {
+          "p50": 0.06152630399454041,
+          "p95": 0.06218247153197548,
+          "mean": 0.06155814739754674
+        },
+        "wall": {
+          "p50": null,
+          "p95": null,
+          "mean": null
+        }
+      },
+      "acceptance": null,
+      "preemptions": 0,
+      "peak_allocated_bytes": 18569804800,
+      "peak_reserved_bytes": 18599641088
+    },
+    {
+      "mode": "greedy",
+      "cap": 64,
+      "batch_size": 4,
+      "source": "openai/gsm8k",
+      "emitted_tokens": 2048,
+      "seconds": 31.699014411773533,
+      "output_tokens_per_second": 64.60768695822098,
+      "requests": 32,
+      "unique_prompts": 32,
+      "mean_output_tokens": 64.0,
+      "length_capped_requests": 32,
+      "eos_or_stop_requests": 0,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.11742627620697021,
+          "p95": 0.13132425546646118,
+          "mean": 0.1022559329867363
+        },
+        "core_sojourn": {
+          "p50": 3.911995038855821,
+          "p95": 3.925540802371688,
+          "mean": 3.910136863356456
+        },
+        "decode_tpot": {
+          "p50": 0.061013517557599005,
+          "p95": 0.06117534916552286,
+          "mean": 0.06101320319049548
+        },
+        "wall": {
+          "p50": null,
+          "p95": null,
+          "mean": null
+        }
+      },
+      "acceptance": null,
+      "preemptions": 0,
+      "peak_allocated_bytes": 18569804800,
+      "peak_reserved_bytes": 18599641088
+    },
+    {
+      "mode": "greedy",
+      "cap": 256,
+      "batch_size": 1,
+      "source": "HuggingFaceH4/ultrachat_200k",
+      "emitted_tokens": 1511,
+      "seconds": 93.72205315623432,
+      "output_tokens_per_second": 16.12213933769855,
+      "requests": 8,
+      "unique_prompts": 8,
+      "mean_output_tokens": 188.875,
+      "length_capped_requests": 5,
+      "eos_or_stop_requests": 3,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.06456959247589111,
+          "p95": 0.108312451839447,
+          "mean": 0.07020831108093262
+        },
+        "core_sojourn": {
+          "p50": 15.813205712707713,
+          "p95": 15.895173454773612,
+          "mean": 11.713837870047428
+        },
+        "decode_tpot": {
+          "p50": 0.06205569610997937,
+          "p95": 0.062247050460942394,
+          "mean": 0.06203812178774011
+        },
+        "wall": {
+          "p50": 15.814647778170183,
+          "p95": 15.896889085369185,
+          "mean": 11.71525664452929
+        }
+      },
+      "acceptance": null,
+      "preemptions": 0,
+      "peak_allocated_bytes": 18569804800,
+      "peak_reserved_bytes": 18599641088
+    },
+    {
+      "mode": "greedy",
+      "cap": 256,
+      "batch_size": 1,
+      "source": "openai/gsm8k",
+      "emitted_tokens": 1733,
+      "seconds": 107.1960710613057,
+      "output_tokens_per_second": 16.166637292227744,
+      "requests": 8,
+      "unique_prompts": 8,
+      "mean_output_tokens": 216.625,
+      "length_capped_requests": 3,
+      "eos_or_stop_requests": 5,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.05153226852416992,
+          "p95": 0.057678377628326415,
+          "mean": 0.051849305629730225
+        },
+        "core_sojourn": {
+          "p50": 13.88667574361898,
+          "p95": 15.862569955200888,
+          "mean": 13.398030996904708
+        },
+        "decode_tpot": {
+          "p50": 0.06190508689079434,
+          "p95": 0.06203143202658239,
+          "mean": 0.06189149992580933
+        },
+        "wall": {
+          "p50": 13.888411200372502,
+          "p95": 15.863823482883163,
+          "mean": 13.399508882663213
+        }
+      },
+      "acceptance": null,
+      "preemptions": 0,
+      "peak_allocated_bytes": 18569804800,
+      "peak_reserved_bytes": 18599641088
+    },
+    {
+      "mode": "greedy",
+      "cap": 256,
+      "batch_size": 4,
+      "source": "HuggingFaceH4/ultrachat_200k",
+      "emitted_tokens": 1511,
+      "seconds": 32.04402791894972,
+      "output_tokens_per_second": 47.15387228540165,
+      "requests": 8,
+      "unique_prompts": 8,
+      "mean_output_tokens": 188.875,
+      "length_capped_requests": 5,
+      "eos_or_stop_requests": 3,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.16645336151123047,
+          "p95": 0.21634321212768554,
+          "mean": 0.15085628628730774
+        },
+        "core_sojourn": {
+          "p50": 15.892820101929829,
+          "p95": 15.985618869191967,
+          "mean": 11.767222283408046
+        },
+        "decode_tpot": {
+          "p50": 0.06206892249813559,
+          "p95": 0.06266443644963003,
+          "mean": 0.06208273649849462
+        },
+        "wall": {
+          "p50": null,
+          "p95": null,
+          "mean": null
+        }
+      },
+      "acceptance": null,
+      "preemptions": 0,
+      "peak_allocated_bytes": 18569804800,
+      "peak_reserved_bytes": 18599641088
+    },
+    {
+      "mode": "greedy",
+      "cap": 256,
+      "batch_size": 4,
+      "source": "openai/gsm8k",
+      "emitted_tokens": 1733,
+      "seconds": 31.557633467018604,
+      "output_tokens_per_second": 54.9153979436128,
+      "requests": 8,
+      "unique_prompts": 8,
+      "mean_output_tokens": 216.625,
+      "length_capped_requests": 3,
+      "eos_or_stop_requests": 5,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.12595486640930176,
+          "p95": 0.1341515898704529,
+          "mean": 0.11097893118858337
+        },
+        "core_sojourn": {
+          "p50": 13.781014275504276,
+          "p95": 15.725672851060517,
+          "mean": 13.289251392474398
+        },
+        "decode_tpot": {
+          "p50": 0.061302502952119545,
+          "p95": 0.061396099482206444,
+          "mean": 0.061287127438377886
+        },
+        "wall": {
+          "p50": null,
+          "p95": null,
+          "mean": null
+        }
+      },
+      "acceptance": null,
+      "preemptions": 0,
+      "peak_allocated_bytes": 18569804800,
+      "peak_reserved_bytes": 18599641088
+    },
+    {
+      "mode": "dflash",
+      "cap": 64,
+      "batch_size": 1,
+      "source": "HuggingFaceH4/ultrachat_200k",
+      "emitted_tokens": 1929,
+      "seconds": 49.742197550367564,
+      "output_tokens_per_second": 38.77995132898478,
+      "requests": 32,
+      "unique_prompts": 32,
+      "mean_output_tokens": 60.28125,
+      "length_capped_requests": 28,
+      "eos_or_stop_requests": 4,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.05734682083129883,
+          "p95": 0.15587185621261593,
+          "mean": 0.07415858656167984
+        },
+        "core_sojourn": {
+          "p50": 1.6786235962063074,
+          "p95": 2.1139803069643675,
+          "mean": 1.5530522732296959
+        },
+        "decode_tpot": {
+          "p50": 0.02573895369035502,
+          "p95": 0.032783987411918736,
+          "mean": 0.024678393206209806
+        },
+        "wall": {
+          "p50": 1.6801594300195575,
+          "p95": 2.1153697279514745,
+          "mean": 1.5544436734489864
+        }
+      },
+      "acceptance": {
+        "steps": 687,
+        "accepted_draft_tokens": 1272,
+        "proposed_draft_tokens": 10305,
+        "mean_accepted_draft_tokens": 1.851528384279476,
+        "mean_acceptance_length": 2.851528384279476,
+        "draft_acceptance_rate": 0.12343522561863174,
+        "zero_acceptance_fraction": 0.2940320232896652,
+        "full_15_acceptance_fraction": 0.0,
+        "acceptance_histogram": [
+          202,
+          192,
+          114,
+          60,
+          43,
+          32,
+          16,
+          8,
+          8,
+          5,
+          3,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "scope": "Native verify counters before EOS/max-token clipping; excludes non-speculative prefill step"
+      },
+      "preemptions": 0,
+      "peak_allocated_bytes": 20761270784,
+      "peak_reserved_bytes": 20780679168
+    },
+    {
+      "mode": "dflash",
+      "cap": 64,
+      "batch_size": 1,
+      "source": "openai/gsm8k",
+      "emitted_tokens": 2048,
+      "seconds": 30.687784324865788,
+      "output_tokens_per_second": 66.73665254941656,
+      "requests": 32,
+      "unique_prompts": 32,
+      "mean_output_tokens": 64.0,
+      "length_capped_requests": 32,
+      "eos_or_stop_requests": 0,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.05025672912597656,
+          "p95": 0.053988981246948245,
+          "mean": 0.049056291580200195
+        },
+        "core_sojourn": {
+          "p50": 0.9445593466516584,
+          "p95": 1.2865850874921307,
+          "mean": 0.9575320987059968
+        },
+        "decode_tpot": {
+          "p50": 0.01422886803953184,
+          "p95": 0.019760584095419045,
+          "mean": 0.014439134317355985
+        },
+        "wall": {
+          "p50": 0.9461048452649266,
+          "p95": 1.2878646339057014,
+          "mean": 0.9589932601520559
+        }
+      },
+      "acceptance": {
+        "steps": 422,
+        "accepted_draft_tokens": 1714,
+        "proposed_draft_tokens": 6330,
+        "mean_accepted_draft_tokens": 4.061611374407583,
+        "mean_acceptance_length": 5.061611374407583,
+        "draft_acceptance_rate": 0.2707740916271722,
+        "zero_acceptance_fraction": 0.11374407582938388,
+        "full_15_acceptance_fraction": 0.023696682464454975,
+        "acceptance_histogram": [
+          48,
+          70,
+          69,
+          53,
+          33,
+          36,
+          19,
+          19,
+          16,
+          20,
+          7,
+          11,
+          6,
+          3,
+          2,
+          10
+        ],
+        "scope": "Native verify counters before EOS/max-token clipping; excludes non-speculative prefill step"
+      },
+      "preemptions": 0,
+      "peak_allocated_bytes": 20761270784,
+      "peak_reserved_bytes": 20780679168
+    },
+    {
+      "mode": "dflash",
+      "cap": 64,
+      "batch_size": 4,
+      "source": "HuggingFaceH4/ultrachat_200k",
+      "emitted_tokens": 1929,
+      "seconds": 15.114893471356481,
+      "output_tokens_per_second": 127.6224674461356,
+      "requests": 32,
+      "unique_prompts": 32,
+      "mean_output_tokens": 60.28125,
+      "length_capped_requests": 28,
+      "eos_or_stop_requests": 4,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.1307823657989502,
+          "p95": 0.37737463712692254,
+          "mean": 0.16949331015348434
+        },
+        "core_sojourn": {
+          "p50": 1.5203736433759332,
+          "p95": 1.931333933910355,
+          "mean": 1.4694770822825376
+        },
+        "decode_tpot": {
+          "p50": 0.022948107874346157,
+          "p95": 0.02911197068945815,
+          "mean": 0.022399612812292524
+        },
+        "wall": {
+          "p50": null,
+          "p95": null,
+          "mean": null
+        }
+      },
+      "acceptance": {
+        "steps": 687,
+        "accepted_draft_tokens": 1272,
+        "proposed_draft_tokens": 10305,
+        "mean_accepted_draft_tokens": 1.851528384279476,
+        "mean_acceptance_length": 2.851528384279476,
+        "draft_acceptance_rate": 0.12343522561863174,
+        "zero_acceptance_fraction": 0.2940320232896652,
+        "full_15_acceptance_fraction": 0.0,
+        "acceptance_histogram": [
+          202,
+          192,
+          114,
+          60,
+          43,
+          32,
+          16,
+          8,
+          8,
+          5,
+          3,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "scope": "Native verify counters before EOS/max-token clipping; excludes non-speculative prefill step"
+      },
+      "preemptions": 0,
+      "peak_allocated_bytes": 20761271296,
+      "peak_reserved_bytes": 20801650688
+    },
+    {
+      "mode": "dflash",
+      "cap": 64,
+      "batch_size": 4,
+      "source": "openai/gsm8k",
+      "emitted_tokens": 2048,
+      "seconds": 9.389266096055508,
+      "output_tokens_per_second": 218.12141428821346,
+      "requests": 32,
+      "unique_prompts": 32,
+      "mean_output_tokens": 64.0,
+      "length_capped_requests": 32,
+      "eos_or_stop_requests": 0,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.11846041679382324,
+          "p95": 0.1555710673332214,
+          "mean": 0.10420877486467361
+        },
+        "core_sojourn": {
+          "p50": 0.87849558936432,
+          "p95": 1.1897575568174943,
+          "mean": 0.8927099883148912
+        },
+        "decode_tpot": {
+          "p50": 0.012965281719401006,
+          "p95": 0.018012869869181443,
+          "mean": 0.013015361090693327
+        },
+        "wall": {
+          "p50": null,
+          "p95": null,
+          "mean": null
+        }
+      },
+      "acceptance": {
+        "steps": 422,
+        "accepted_draft_tokens": 1714,
+        "proposed_draft_tokens": 6330,
+        "mean_accepted_draft_tokens": 4.061611374407583,
+        "mean_acceptance_length": 5.061611374407583,
+        "draft_acceptance_rate": 0.2707740916271722,
+        "zero_acceptance_fraction": 0.11374407582938388,
+        "full_15_acceptance_fraction": 0.023696682464454975,
+        "acceptance_histogram": [
+          48,
+          70,
+          69,
+          53,
+          33,
+          36,
+          19,
+          19,
+          16,
+          20,
+          7,
+          11,
+          6,
+          3,
+          2,
+          10
+        ],
+        "scope": "Native verify counters before EOS/max-token clipping; excludes non-speculative prefill step"
+      },
+      "preemptions": 0,
+      "peak_allocated_bytes": 20761271296,
+      "peak_reserved_bytes": 20801650688
+    },
+    {
+      "mode": "dflash",
+      "cap": 256,
+      "batch_size": 1,
+      "source": "HuggingFaceH4/ultrachat_200k",
+      "emitted_tokens": 1511,
+      "seconds": 41.05330577818677,
+      "output_tokens_per_second": 36.80580580194966,
+      "requests": 8,
+      "unique_prompts": 8,
+      "mean_output_tokens": 188.875,
+      "length_capped_requests": 5,
+      "eos_or_stop_requests": 3,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.0635068416595459,
+          "p95": 0.10491954088211058,
+          "mean": 0.06888079643249512
+        },
+        "core_sojourn": {
+          "p50": 6.0423866079654545,
+          "p95": 8.720389526942744,
+          "mean": 5.130256034666672
+        },
+        "decode_tpot": {
+          "p50": 0.0248988625385762,
+          "p95": 0.033980470757986256,
+          "mean": 0.02548321827865126
+        },
+        "wall": {
+          "p50": 6.043987392447889,
+          "p95": 8.721730756829492,
+          "mean": 5.131663222273346
+        }
+      },
+      "acceptance": {
+        "steps": 586,
+        "accepted_draft_tokens": 943,
+        "proposed_draft_tokens": 8790,
+        "mean_accepted_draft_tokens": 1.6092150170648465,
+        "mean_acceptance_length": 2.6092150170648463,
+        "draft_acceptance_rate": 0.10728100113765643,
+        "zero_acceptance_fraction": 0.3822525597269625,
+        "full_15_acceptance_fraction": 0.005119453924914676,
+        "acceptance_histogram": [
+          224,
+          162,
+          83,
+          36,
+          31,
+          10,
+          17,
+          6,
+          4,
+          1,
+          4,
+          0,
+          3,
+          1,
+          1,
+          3
+        ],
+        "scope": "Native verify counters before EOS/max-token clipping; excludes non-speculative prefill step"
+      },
+      "preemptions": 0,
+      "peak_allocated_bytes": 20761271296,
+      "peak_reserved_bytes": 20801650688
+    },
+    {
+      "mode": "dflash",
+      "cap": 256,
+      "batch_size": 1,
+      "source": "openai/gsm8k",
+      "emitted_tokens": 1733,
+      "seconds": 17.462925410829484,
+      "output_tokens_per_second": 99.23881361397186,
+      "requests": 8,
+      "unique_prompts": 8,
+      "mean_output_tokens": 216.625,
+      "length_capped_requests": 3,
+      "eos_or_stop_requests": 5,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.05016589164733887,
+          "p95": 0.05699149370193481,
+          "mean": 0.05079352855682373
+        },
+        "core_sojourn": {
+          "p50": 2.189802926965058,
+          "p95": 2.735871819220483,
+          "mean": 2.181607128062751
+        },
+        "decode_tpot": {
+          "p50": 0.00978949871439059,
+          "p95": 0.012092373354039586,
+          "mean": 0.01000129641234554
+        },
+        "wall": {
+          "p50": 2.191048030508682,
+          "p95": 2.7373933361377567,
+          "mean": 2.1828656763536856
+        }
+      },
+      "acceptance": {
+        "steps": 247,
+        "accepted_draft_tokens": 1506,
+        "proposed_draft_tokens": 3705,
+        "mean_accepted_draft_tokens": 6.097165991902834,
+        "mean_acceptance_length": 7.097165991902834,
+        "draft_acceptance_rate": 0.4064777327935223,
+        "zero_acceptance_fraction": 0.08097165991902834,
+        "full_15_acceptance_fraction": 0.12955465587044535,
+        "acceptance_histogram": [
+          20,
+          24,
+          31,
+          31,
+          14,
+          18,
+          11,
+          14,
+          14,
+          10,
+          3,
+          7,
+          10,
+          4,
+          4,
+          32
+        ],
+        "scope": "Native verify counters before EOS/max-token clipping; excludes non-speculative prefill step"
+      },
+      "preemptions": 0,
+      "peak_allocated_bytes": 20761271296,
+      "peak_reserved_bytes": 20801650688
+    },
+    {
+      "mode": "dflash",
+      "cap": 256,
+      "batch_size": 4,
+      "source": "HuggingFaceH4/ultrachat_200k",
+      "emitted_tokens": 1511,
+      "seconds": 15.997540677897632,
+      "output_tokens_per_second": 94.45201799596693,
+      "requests": 8,
+      "unique_prompts": 8,
+      "mean_output_tokens": 188.875,
+      "length_capped_requests": 5,
+      "eos_or_stop_requests": 3,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.17254579067230225,
+          "p95": 0.21830326318740845,
+          "mean": 0.15433892607688904
+        },
+        "core_sojourn": {
+          "p50": 5.687394660199061,
+          "p95": 8.252744508837349,
+          "mean": 4.858956873533316
+        },
+        "decode_tpot": {
+          "p50": 0.02300609236710942,
+          "p95": 0.03171381604565563,
+          "mean": 0.02368498339190795
+        },
+        "wall": {
+          "p50": null,
+          "p95": null,
+          "mean": null
+        }
+      },
+      "acceptance": {
+        "steps": 586,
+        "accepted_draft_tokens": 943,
+        "proposed_draft_tokens": 8790,
+        "mean_accepted_draft_tokens": 1.6092150170648465,
+        "mean_acceptance_length": 2.6092150170648463,
+        "draft_acceptance_rate": 0.10728100113765643,
+        "zero_acceptance_fraction": 0.3822525597269625,
+        "full_15_acceptance_fraction": 0.005119453924914676,
+        "acceptance_histogram": [
+          224,
+          162,
+          83,
+          36,
+          31,
+          10,
+          17,
+          6,
+          4,
+          1,
+          4,
+          0,
+          3,
+          1,
+          1,
+          3
+        ],
+        "scope": "Native verify counters before EOS/max-token clipping; excludes non-speculative prefill step"
+      },
+      "preemptions": 0,
+      "peak_allocated_bytes": 20761271296,
+      "peak_reserved_bytes": 20801650688
+    },
+    {
+      "mode": "dflash",
+      "cap": 256,
+      "batch_size": 4,
+      "source": "openai/gsm8k",
+      "emitted_tokens": 1733,
+      "seconds": 5.026308224070817,
+      "output_tokens_per_second": 344.7858592715669,
+      "requests": 8,
+      "unique_prompts": 8,
+      "mean_output_tokens": 216.625,
+      "length_capped_requests": 3,
+      "eos_or_stop_requests": 5,
+      "request_latency_seconds": {
+        "ttft": {
+          "p50": 0.12862467765808105,
+          "p95": 0.13789684772491456,
+          "mean": 0.11308124661445618
+        },
+        "core_sojourn": {
+          "p50": 1.9651231379248202,
+          "p95": 2.5177476795390246,
+          "mean": 1.9729738981695846
+        },
+        "decode_tpot": {
+          "p50": 0.008661670918975559,
+          "p95": 0.010768954891017545,
+          "mean": 0.008894396952233057
+        },
+        "wall": {
+          "p50": null,
+          "p95": null,
+          "mean": null
+        }
+      },
+      "acceptance": {
+        "steps": 247,
+        "accepted_draft_tokens": 1506,
+        "proposed_draft_tokens": 3705,
+        "mean_accepted_draft_tokens": 6.097165991902834,
+        "mean_acceptance_length": 7.097165991902834,
+        "draft_acceptance_rate": 0.4064777327935223,
+        "zero_acceptance_fraction": 0.08097165991902834,
+        "full_15_acceptance_fraction": 0.12955465587044535,
+        "acceptance_histogram": [
+          20,
+          24,
+          31,
+          31,
+          14,
+          18,
+          11,
+          14,
+          14,
+          10,
+          3,
+          7,
+          10,
+          4,
+          4,
+          32
+        ],
+        "scope": "Native verify counters before EOS/max-token clipping; excludes non-speculative prefill step"
+      },
+      "preemptions": 0,
+      "peak_allocated_bytes": 20761271296,
+      "peak_reserved_bytes": 20801650688
+    }
+  ]
+}

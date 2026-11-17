@@ -1,3 +1,10 @@
+# Native DFlash performance baseline
+
+For measurements added on this branch, start with
+[the baseline report](docs/research/dflash-baseline-2026-11-17/REPORT.md).
+It records the workload, runtime, completed job, correctness audit and limits.
+The overfitting archive below describes the earlier experiments.
+
 # Archived overfitting work
 
 For experiment status, remote-job inspection, or continuing the editor work, read

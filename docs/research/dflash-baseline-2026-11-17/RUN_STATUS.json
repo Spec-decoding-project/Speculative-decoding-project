@@ -1,0 +1,22 @@
+{
+  "recorded_at_utc": "2026-11-17T20:36:05.933408+00:00",
+  "outcome": "usable_matched_first_pass; final_greedy_repetitions_and_job_completion_unretrieved",
+  "job_id": 8454544,
+  "initial_pre_inference_configuration_failure_job": 8454535,
+  "last_observed_job_state": "RUNNING",
+  "last_observed_elapsed": "00:40:00",
+  "last_observed_final_session_batches": 152,
+  "planned_final_session_batches": 200,
+  "local_private_artifacts": "/Users/franciszekpajak/.cache/specdec-baselines/8454544",
+  "remote_private_artifacts": "/fs/classhomes/fpajak/speculative-decoding-project/research/dflash-baseline-8454544",
+  "remote_source": "/fs/classhomes/fpajak/speculative-decoding-project/research/dflash-baseline-20261117-v2",
+  "downloaded_complete_sessions": [
+    "greedy-0",
+    "dflash-0",
+    "dflash-1"
+  ],
+  "missing_session": "greedy-1",
+  "full_audit_command": "PYTHONPATH=editor-experiment python3 -m dflash_baseline.audit /path/to/complete/artifacts",
+  "blocker": "Existing SSH control connection dropped; fresh SSH connections time out; user asked to restore VPN/cluster access",
+  "raw_prompt_text_or_output_tokens_committed": false
+}
