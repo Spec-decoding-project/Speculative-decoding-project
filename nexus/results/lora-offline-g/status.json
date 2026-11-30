@@ -1,0 +1,266 @@
+{
+ "done": true,
+ "answers": 79,
+ "answers_available": 366,
+ "part": "train",
+ "hours": 2.009,
+ "labels": "immediate",
+ "loss": "ce",
+ "rate": 0.0001,
+ "rank": 16,
+ "stride": 1,
+ "updates": 103198,
+ "kinds": "all",
+ "groups": [
+  "0-2k",
+  "2k+",
+  "8k+",
+  "everything"
+ ],
+ "in_order": [
+  {
+   "answers": "1-10",
+   "0-2k": {
+    "plain_tokens_per_round": 3.5166487647690654,
+    "rounds": 5586,
+    "frozen_more_tokens_per_round_than_plain": 0.0048058352874365,
+    "online_more_tokens_per_round_than_plain": 0.015215492250610474
+   },
+   "2k+": {
+    "plain_tokens_per_round": 5.4264154394951065,
+    "rounds": 10933,
+    "frozen_more_tokens_per_round_than_plain": 0.06106213933576066,
+    "online_more_tokens_per_round_than_plain": 0.08993961556332142
+   },
+   "8k+": {
+    "plain_tokens_per_round": 5.259508259700346,
+    "rounds": 5206,
+    "frozen_more_tokens_per_round_than_plain": 0.10464462801681496,
+    "online_more_tokens_per_round_than_plain": 0.17411667244315487
+   },
+   "everything": {
+    "plain_tokens_per_round": 4.780616260064169,
+    "rounds": 16519,
+    "frozen_more_tokens_per_round_than_plain": 0.04135409443358751,
+    "online_more_tokens_per_round_than_plain": 0.06347775703341263
+   }
+  },
+  {
+   "answers": "11-20",
+   "0-2k": {
+    "plain_tokens_per_round": 3.4104304340060727,
+    "rounds": 5599,
+    "frozen_more_tokens_per_round_than_plain": -0.007269503546099343,
+    "online_more_tokens_per_round_than_plain": 0.0016843019789134495
+   },
+   "2k+": {
+    "plain_tokens_per_round": 4.810051993067591,
+    "rounds": 5770,
+    "frozen_more_tokens_per_round_than_plain": 0.03256979241231184,
+    "online_more_tokens_per_round_than_plain": 0.059958816297080775
+   },
+   "everything": {
+    "plain_tokens_per_round": 4.120766997976955,
+    "rounds": 11369,
+    "frozen_more_tokens_per_round_than_plain": 0.012557890986818698,
+    "online_more_tokens_per_round_than_plain": 0.030454092268648703
+   }
+  },
+  {
+   "answers": "21-30",
+   "0-2k": {
+    "plain_tokens_per_round": 3.6964958553127354,
+    "rounds": 5308,
+    "frozen_more_tokens_per_round_than_plain": 0.008919751728719394,
+    "online_more_tokens_per_round_than_plain": 0.013996280129271232
+   },
+   "2k+": {
+    "plain_tokens_per_round": 5.950055493895672,
+    "rounds": 8109,
+    "frozen_more_tokens_per_round_than_plain": 0.08215535930578688,
+    "online_more_tokens_per_round_than_plain": 0.08712051673690935
+   },
+   "8k+": {
+    "plain_tokens_per_round": 5.7255348202093765,
+    "rounds": 2197,
+    "frozen_more_tokens_per_round_than_plain": 0.180149882847928,
+    "online_more_tokens_per_round_than_plain": 0.18855085991885923
+   },
+   "everything": {
+    "plain_tokens_per_round": 5.058507863158679,
+    "rounds": 13417,
+    "frozen_more_tokens_per_round_than_plain": 0.05198369139093617,
+    "online_more_tokens_per_round_than_plain": 0.0569560422246731
+   }
+  },
+  {
+   "answers": "31-40",
+   "0-2k": {
+    "plain_tokens_per_round": 3.6585506134969323,
+    "rounds": 5216,
+    "frozen_more_tokens_per_round_than_plain": 5.240266205519539e-05,
+    "online_more_tokens_per_round_than_plain": 0.0004716239584972026
+   },
+   "2k+": {
+    "plain_tokens_per_round": 6.080816746739877,
+    "rounds": 5828,
+    "frozen_more_tokens_per_round_than_plain": 0.07326621517626553,
+    "online_more_tokens_per_round_than_plain": 0.07639385473195981
+   },
+   "8k+": {
+    "plain_tokens_per_round": 5.749716874292186,
+    "rounds": 1766,
+    "frozen_more_tokens_per_round_than_plain": 0.17765464547765597,
+    "online_more_tokens_per_round_than_plain": 0.19519587919499437
+   },
+   "everything": {
+    "plain_tokens_per_round": 4.936798261499456,
+    "rounds": 11044,
+    "frozen_more_tokens_per_round_than_plain": 0.03738493330828496,
+    "online_more_tokens_per_round_than_plain": 0.03904412456486983
+   }
+  },
+  {
+   "answers": "41-50",
+   "0-2k": {
+    "plain_tokens_per_round": 3.569196838816394,
+    "rounds": 5441,
+    "frozen_more_tokens_per_round_than_plain": 0.005544261689151897,
+    "online_more_tokens_per_round_than_plain": 0.011922778041829618
+   },
+   "2k+": {
+    "plain_tokens_per_round": 5.168465509150633,
+    "rounds": 10655,
+    "frozen_more_tokens_per_round_than_plain": 0.08646884878148264,
+    "online_more_tokens_per_round_than_plain": 0.09397536460657108
+   },
+   "8k+": {
+    "plain_tokens_per_round": 5.3411656300391614,
+    "rounds": 4341,
+    "frozen_more_tokens_per_round_than_plain": 0.19013938164277566,
+    "online_more_tokens_per_round_than_plain": 0.2063475055172883
+   },
+   "everything": {
+    "plain_tokens_per_round": 4.627857852882704,
+    "rounds": 16096,
+    "frozen_more_tokens_per_round_than_plain": 0.05769483506374029,
+    "online_more_tokens_per_round_than_plain": 0.06476152675795466
+   }
+  },
+  {
+   "answers": "51-60",
+   "0-2k": {
+    "plain_tokens_per_round": 4.985196528841246,
+    "rounds": 3918,
+    "frozen_more_tokens_per_round_than_plain": -0.010957128955917272,
+    "online_more_tokens_per_round_than_plain": -0.008202832353009892
+   },
+   "2k+": {
+    "plain_tokens_per_round": 6.27405881679826,
+    "rounds": 8739,
+    "frozen_more_tokens_per_round_than_plain": 0.09654682049789454,
+    "online_more_tokens_per_round_than_plain": 0.10690421798284055
+   },
+   "8k+": {
+    "plain_tokens_per_round": 5.289274106175514,
+    "rounds": 3692,
+    "frozen_more_tokens_per_round_than_plain": 0.1843669785368589,
+    "online_more_tokens_per_round_than_plain": 0.19669722468074768
+   },
+   "everything": {
+    "plain_tokens_per_round": 5.875088883621712,
+    "rounds": 12657,
+    "frozen_more_tokens_per_round_than_plain": 0.060864153062679005,
+    "online_more_tokens_per_round_than_plain": 0.06853377097367286
+   }
+  },
+  {
+   "answers": "61-70",
+   "0-2k": {
+    "plain_tokens_per_round": 3.6381125226860256,
+    "rounds": 5510,
+    "frozen_more_tokens_per_round_than_plain": 0.011398443880213938,
+    "online_more_tokens_per_round_than_plain": 0.01804207373493738
+   },
+   "2k+": {
+    "plain_tokens_per_round": 5.693629597197899,
+    "rounds": 9136,
+    "frozen_more_tokens_per_round_than_plain": 0.10113635143650979,
+    "online_more_tokens_per_round_than_plain": 0.10468845054321974
+   },
+   "8k+": {
+    "plain_tokens_per_round": 5.551251489868892,
+    "rounds": 3356,
+    "frozen_more_tokens_per_round_than_plain": 0.2079794323086792,
+    "online_more_tokens_per_round_than_plain": 0.20928582679207008
+   },
+   "everything": {
+    "plain_tokens_per_round": 4.920319541171651,
+    "rounds": 14646,
+    "frozen_more_tokens_per_round_than_plain": 0.06562863795110596,
+    "online_more_tokens_per_round_than_plain": 0.0704575354480339
+   }
+  },
+  {
+   "answers": "71-79",
+   "0-2k": {
+    "plain_tokens_per_round": 4.104550758459744,
+    "rounds": 4285,
+    "frozen_more_tokens_per_round_than_plain": 0.014864132633388705,
+    "online_more_tokens_per_round_than_plain": 0.018066889713086454
+   },
+   "2k+": {
+    "plain_tokens_per_round": 6.02618300831856,
+    "rounds": 7333,
+    "frozen_more_tokens_per_round_than_plain": 0.06385694799375208,
+    "online_more_tokens_per_round_than_plain": 0.07658011892010119
+   },
+   "8k+": {
+    "plain_tokens_per_round": 5.787878787878788,
+    "rounds": 1287,
+    "frozen_more_tokens_per_round_than_plain": 0.21546630509011355,
+    "online_more_tokens_per_round_than_plain": 0.2066661750608363
+   },
+   "everything": {
+    "plain_tokens_per_round": 5.317438457565846,
+    "rounds": 11618,
+    "frozen_more_tokens_per_round_than_plain": 0.04525416104363478,
+    "online_more_tokens_per_round_than_plain": 0.05426497277676967
+   }
+  },
+  {
+   "answers": "all but the first block",
+   "0-2k": {
+    "plain_tokens_per_round": 3.809422569946424,
+    "rounds": 35277,
+    "frozen_more_tokens_per_round_than_plain": 0.003344732316221233,
+    "online_more_tokens_per_round_than_plain": 0.008296295966393918
+   },
+   "2k+": {
+    "plain_tokens_per_round": 5.71437826165197,
+    "rounds": 55570,
+    "frozen_more_tokens_per_round_than_plain": 0.0794959199751546,
+    "online_more_tokens_per_round_than_plain": 0.08889563797983957
+   },
+   "8k+": {
+    "plain_tokens_per_round": 5.500691147304526,
+    "rounds": 16639,
+    "frozen_more_tokens_per_round_than_plain": 0.1916406238107209,
+    "online_more_tokens_per_round_than_plain": 0.20123310505104475
+   },
+   "everything": {
+    "plain_tokens_per_round": 4.974660693253492,
+    "rounds": 90847,
+    "frozen_more_tokens_per_round_than_plain": 0.04860798073243311,
+    "online_more_tokens_per_round_than_plain": 0.05611426388527674
+   }
+  }
+ ],
+ "ms_per_round": {
+  "plain": 11.950074876020876,
+  "frozen": 11.932704258823117,
+  "online": 12.089774179747925
+ },
+ "training_ms_per_update": 30.834659191028997,
+ "gpu_memory_peak_gb": 12.27
+}

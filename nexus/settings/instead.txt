@@ -1,0 +1,264 @@
+# A queued job cannot be moved up, but a job that waits near the front can be given more urgent work.
+# job-name: script.py arguments      (the results go to that job's own results folder)
+adapt-amount-0: cost_check.py --data-dir ~/specdec-data/long1
+adapt-amount-1: live_speed.py --data-dir ~/specdec-data/long1 --part validation --rank 16 --min-tokens 8000 --max-answers 6 --max-hours 3.2 --settings plain,plain:sharp,frozen@off-a,immediate:3e-4:onepass,immediate:3e-4:onepass:stride=4
+# Does the public drafter fall off on long answers only because it sees more text than it was trained on
+# (3,072 tokens)? The 100 validation answers with the drafter seeing only the last N tokens.
+# (Moved back in the queue twice, behind the question of the day. The results will be in
+# nexus/results/long-opd-3b: they are NOT part of the long-opd family.)
+long-opd-3b: adapt_drafter.py --data-dir ~/specdec-data/long1 --part validation --rank 16 --max-hours 9 --settings plain,plain:window=1024,plain:window=2048,plain:window=3072,plain:window=4096,plain:window=8192
+# Running the drafter more than once in a round (nexus/redraft_long.py), on 50 of the 100 validation
+# answers (up to 16,384 tokens), public drafter. The benchmark shards these three jobs were queued
+# for are queued again as long-opd-0b, -1b and -2b.
+# (The results are in nexus/results/long-opd-0, -1, -2: they are NOT part of the long-opd family.)
+# 1. the same drafter again: one redraft, redrafts from the likely breaks (as D2SD places them), with
+#    and without a switch at the break, one redraft after the other, and the true break as the limit
+long-opd-0: redraft_long.py --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 0 --max-hours 9 --time-passes 1000,4000,8000,16000 --settings plain,self-keep1,branches1,branches4,branches4l,branches4e,branches15e,chain3,truebreak,truebreake
+# 2. the redrafts made by the second drafters trained in October (short texts) instead
+long-opd-1: redraft_long.py --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 0 --max-hours 9 --settings plain,branches4@v1-prefix,branches4l@v1-prefix,truebreak@v1-prefix,ckpt:v1-prefix:keep1,ckpt:v1-control:keep0,ckpt:v1-edit:edit
+# 3. on top of what already repairs the drafter on long answers: the add-on weights trained ahead of
+#    time (off-a), and sharper attention
+long-opd-2: redraft_long.py --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 0 --max-hours 9 --time-passes 1000,4000,8000,16000 --settings plain,plain+fixed@off-a,branches4+fixed@off-a,branches4l+fixed@off-a,branches4e+fixed@off-a,truebreake+fixed@off-a,plain+sharp,branches4e+sharp
+# 4. the control for the switch at the break: NO second pass, only the first draft with its second choice
+#    at each likely break (branchesKs), next to the redraft that knows the switch (branchesKe), on the
+#    same 50 answers; and how many breaks are needed
+long-opd-3: redraft_long.py --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 0 --max-hours 9 --settings plain,branches4s,branches15s,truebreaks,branches4e,truebreake,branches1e,branches2e
+# WHY does a second draft help? (nexus/why_redraft.py) Every candidate reason on the same rounds of plain
+# decoding: shown its own draft, shown random text, the switch with and without a second pass, the right
+# token with the old and the new rest, the trained second drafters shown the draft or nothing. The five
+# tuning jobs that waited next are used for it (their results are NOT part of the tune32 families).
+# public drafter, the 100 validation answers in two halves, with the October second drafters
+tune32-eval-0: why_redraft.py --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 0 --max-hours 6.3 --second v1-prefix --control v1-control --edit v1-edit
+tune32-eval-1: why_redraft.py --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 1 --max-hours 6.3 --second v1-prefix --control v1-control --edit v1-edit
+# the better drafter (Draft-OPD), the same answers in two halves
+tune32-eval-2: why_redraft.py --draft opd --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 0 --max-hours 6.3
+tune32-opd-0: why_redraft.py --draft opd --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 1 --max-hours 6.3
+# the public drafter once it is repaired for long answers (the add-on weights off-a), half of the answers
+tune32-opd-1: why_redraft.py --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 0 --max-hours 6.3 --fixed off-a
+# The swap in REAL decoding (nexus/live_speed.py): the first draft with the drafter's second choice at
+# each of its four likely breaks, checked by the target in the same pass as the first draft, with NO
+# second drafter pass. Real tokens per second on validation prompts with answers of 2,000 tokens and
+# more: alone (the whole alternative checked, or only the switched token and 3 tokens after it), next to
+# a real second pass from the same switched tokens (+redraft4), and on top of what repairs the drafter
+# on long answers (the add-on weights trained ahead of time, sharper attention). The benchmark shards
+# these jobs were queued for are not needed any more (Result 8 is complete).
+# (The results are in nexus/results/long-opd-0b, -1b, -2b: they are NOT part of the long-opd family.)
+# public drafter
+long-opd-0b: live_speed.py --data-dir ~/specdec-data/long1 --part validation --rank 16 --min-tokens 2000 --max-answers 16 --max-hours 8.5 --settings plain,plain+swap4t3,plain+swap4,plain+redraft4,frozen@off-a,frozen@off-a+swap4t3,plain:sharp,plain:sharp+swap4t3
+# the better drafter (Draft-OPD)
+long-opd-1b: live_speed.py --draft opd --data-dir ~/specdec-data/long1 --part validation --rank 16 --min-tokens 2000 --max-answers 16 --max-hours 8.5 --settings plain,plain+swap4t3,plain+swap4,plain+redraft4,frozen@opd-g,frozen@opd-g+swap4t3,plain:sharp,plain:sharp+swap4t3
+# The same swap replayed over whole answers (tokens per round only), the better drafter, half of the
+# validation answers: with the whole alternative checked and with short tails, alone and on the repairs
+long-opd-2b: redraft_long.py --draft opd --data-dir ~/specdec-data/long1 --part validation --num-shards 2 --shard 0 --max-hours 9 --settings plain,branches4s,branches4st3,branches15s,branches4e,plain+fixed@opd-g,branches4s+fixed@opd-g,branches4st3+fixed@opd-g,plain+sharp,branches4st3+sharp
+# Can the second run do without a guess of the right token? (nexus/restart_probe.py --reanchor) Next to the
+# restart from the second choice at the break, a new block from the LAST token the first draft got right,
+# with the target's states of the tokens before it: it writes the token at the break again and goes on.
+# Also the place of the right token among the drafter's choices (is a restart from the third choice worth it?).
+# 40 validation answers per drafter. The two jobs were queued for the DDTree replays, which are queued again
+# as tree-replay-*-4. (The results are in nexus/results/tree-replay-opd-3 and -pub-3: they are NOT tree replays.)
+tree-replay-opd-3: restart_probe.py --draft opd --data-dir ~/specdec-data/long1 --part validation --reanchor --max-answers 40 --max-hours 2
+tree-replay-pub-3: restart_probe.py --data-dir ~/specdec-data/long1 --part validation --reanchor --max-answers 40 --max-hours 2
+# The predictor of the missing states, second version (Nov 17, 22:40 UTC). The first one (train-restart-opd-0) was
+# taught restarts anywhere in a round: on such rounds it closed 57% of the gap between no states and the real
+# ones, at real breaks only 21%. This one is taught where the first draft really breaks, for both kinds of
+# restart (after the break from the right token, and one token earlier from the last right token), with the
+# vectors' error weighted 2 and two passes over the answers. The two jobs were queued for the DDTree replays,
+# which are queued again as tree-replay-*-5. (Results in nexus/results/tree-replay-opd-4 and -pub-4: NOT tree replays.)
+tree-replay-opd-4: train_restart.py --draft opd --data-dir ~/specdec-data/long1 --save opd-b0 --vector-weight 2 --passes 2 --max-hours 3 --check-answers 12
+tree-replay-pub-4: train_restart.py --data-dir ~/specdec-data/long1 --save pub-b0 --vector-weight 2 --passes 2 --max-hours 3 --check-answers 12
+# Third predictor, the larger change (Nov 18, Draft-OPD, saved as opd-s0): told the token after each token (after
+# the last: the token the restart starts from), and with two layers in which the missing tokens look at the ones
+# before them and at the last 8 real vectors. The first two predictors closed about a third of the gap between no
+# states and the real ones at real breaks. This job was queued for the public drafter's restart replay, which is
+# queued again as restart-replay-pub-4. (Results in nexus/results/restart-replay-pub-3: NOT a replay.)
+restart-replay-pub-3: train_restart.py --draft opd --data-dir ~/specdec-data/long1 --save opd-s0 --coming --layers 2 --memory 8 --vector-weight 2 --passes 2 --max-hours 3 --check-answers 12
+# (Nov 18, 11:10 UTC) The second run's own speed test moved to the front of the queue. probe-shift-opd-0 started with
+# the first list (3 tokens checked after each restart, gates g3 and g6, alone and on top of DDTree: its settings.txt has
+# it). live-second-opd-0 runs the second list as queued (short new blocks, states left by the last check, restarts
+# picked best first: nexus/settings/live-second-opd.txt).
+# (Nov 18, 11:50 UTC) probe-shift-pub-0, the next job to start, runs ReAnchor on DRAFT-OPD, alone and on top of DDTree
+# (the list of nexus/settings/live-reanchor-opd.txt): blocks written in the first draft's pass cost no second drafter
+# pass, which is what the second run pays for. (Results in nexus/results/probe-shift-opd-0: the SPEED TEST of the
+# second run on Draft-OPD; in nexus/results/probe-shift-pub-0: REANCHOR ON DRAFT-OPD, not the public drafter. The
+# count of shifted drafts these two jobs were queued for is dropped: ReAnchor has published it.)
+probe-shift-opd-0: live_speed.py --draft opd --data-dir ~/specdec-data/long1 --part validation --rank 16 --min-tokens 2000 --max-answers 16 --max-hours 7 --settings plain,plain+restart4pxt3@opd-m0,plain+restart4pxt3g3@opd-m0,plain+restart4pxt3g6@opd-m0,plain+restart4pet3@opd-m0,plain+restart2pxt3g6@opd-m0,plain+tree63,plain+tree63_restart4pxt3@opd-m0,plain+tree63_restart4pxt3g3@opd-m0,plain+tree63_restart4pxt3g6@opd-m0
+probe-shift-pub-0: live_speed.py --draft opd --data-dir ~/specdec-data/long1 --part validation --rank 16 --min-tokens 2000 --max-answers 16 --max-hours 7 --settings plain,plain+reanchor,plain+reanchort5b7,plain+reanchorct5b7,plain+reanchor6ct5b7,plain+tree63,plain+tree63_reanchort5b7,plain+tree63_reanchorwt5b7,plain+tree63_reanchorwct5b7,plain+tree63_reanchorwct3b5,plain:window=4096+tree63,plain:window=4096+tree63_reanchorwct5b7
+# (Nov 18, 18:15 UTC) What the next free GPUs are used for. The second run of the drafter costs a whole drafter pass;
+# on top of a tree of drafts it must cost about 4 ms to pay, and a pass costs by the layers it runs. Nothing untrained
+# works through fewer layers (nexus/results/live-reanchor-pub-0), so layers are trained (nexus/train_second.py,
+# dflash/restart_layers.py: trained copies of the drafter's last layers that restart going on from the first run).
+# Running, both on Draft-OPD, one layer, two hours:
+# - bench-opd-0 (since 17:10): the layer reads the tokens known at the restart (written into the block) and is given
+#   the states beside the block (saved as warm-opd-r1.pt). After 50 minutes it gets 0.8 of the 3 checked tokens right
+#   where the first draft's old tokens get 0.6 and the whole drafter's restart 1.4 with predicted states, and it
+#   writes the same with real states, predicted ones and none: one layer does not pick the states up beside the
+#   block (the drafter's first layers do that).
+# - bench-pub-0 (since 18:02; it started with the plan of 17:10): the layer is given the restart's first token and
+#   the states beside the block only (warm-opd-w1.pt).
+# Next, all on Draft-OPD, two hours each, counted on 12 validation answers:
+# 1. layer-probe-pub-0 (next in line): ONE layer, going on from warm-opd-r1.pt, with the states WRITTEN INTO THE
+#    BLOCK at the places of their tokens through a trained map (--states-in-block). Saved as warm-opd-s1.pt.
+# 2. train-second-pub-0 (after it): ALL FIVE layers trained as a reader (tokens and states in the block): a whole
+#    second pass, at a whole pass's cost. It is the measure of what a trained reader can get from predicted states,
+#    and so of what fewer layers give up. Saved as warm-opd-s5.pt.
+# 3. tree-ends-pub-0: TWO layers, tokens and states in the block. Saved as warm-opd-s2.pt.
+# (Results in nexus/results/bench-opd-0: one layer that reads the tokens, states beside the block; bench-pub-0: one
+# layer, the restart's first token and states beside the block; layer-probe-pub-0: ONE LAYER, STATES IN THE BLOCK;
+# train-second-pub-0: FIVE LAYERS (the measure); tree-ends-pub-0: TWO LAYERS. The replay of the tree with the second
+# run at every node, and the public drafter's layer probe, tree count and training, are queued again after these.)
+# The standard benchmarks wait until there is a second run worth a table: each takes a GPU for eight hours. The public
+# drafter's line, to be queued again then:
+#   live_speed.py --reasoning off --max-new-tokens 1024 --per-bench 30 --bench gsm8k,math500,humaneval,mbpp,mt-bench --rank 16 --max-answers 400 --max-hours 8.5 --settings plain,plain+tree63,plain+reanchor,plain+reanchorct5b7,plain+tree63_reanchorwct5b7,plain+tree63_echo4r4,plain+restart4pxmc3r12st3b5@pub-m0
+live-reanchor-opd-0: tree_ends.py --draft opd --data-dir ~/specdec-data/long1 --part validation --max-answers 30 --max-hours 2
+live-reanchor-pub-0: layer_probe.py --draft opd --predictor opd-m0 --data-dir ~/specdec-data/long1 --part validation --max-answers 12 --max-hours 1.5 --time-rounds 300
+bench-opd-0: train_second.py --draft opd --predictor opd-m0 --data-dir ~/specdec-data/long1 --save opd-r1 --layers 1 --rank 256 --reveal --no-states 0.3 --real-share 0.2 --max-hours 2 --check-answers 12
+bench-pub-0: train_second.py --draft opd --predictor opd-m0 --data-dir ~/specdec-data/long1 --save opd-w1 --layers 1 --rank 256 --max-hours 2 --check-answers 12
+layer-probe-pub-0: train_second.py --draft opd --start-from opd-r1 --states-in-block --data-dir ~/specdec-data/long1 --save opd-s1 --no-states 0.2 --real-share 0.3 --max-hours 2 --check-answers 12
+# (Nov 18, 19:40 UTC) The first one-layer restarts are trained (Draft-OPD, counted on 12 validation answers; of the 3
+# tokens the target checks after the restart's first token, how many are right): the layer that reads the tokens
+# (warm-opd-r1.pt) 0.87, where the first draft's old tokens get 0.57, the whole drafter's restart 0.75 with no states,
+# 1.37 with predicted states and 2.09 with real ones. The layer with the restart's first token alone (warm-opd-w1.pt)
+# is as good in training (0.99 at its end against 0.95). Neither uses the states: with real states, predicted ones and
+# none they write the same, also when the states are written into the block (warm-opd-s1.pt, running in
+# layer-probe-pub-0, 1.07 in training and still rising). So one trained layer wins what knowing the TOKEN is worth,
+# at a third of the whole restart's cost and with no predictor, and not what the states are worth.
+# What that is worth ON A TREE is the question now, since a pass costs the same for 4 restarts or for 60:
+# train-second-pub-0 (next in line): replay of the tree in which the second run writes after EVERY node
+# (dflash/redraft.py: BranchTree) through the trained layers, with the same number of nodes as DDTree's (63, of which
+# 40, 48 or 31 from the first run) and with 95, next to DDTree with 63, 95 and 127 nodes; through the whole drafter
+# with predicted and real states as the measure. 8 validation answers.
+# tree-ends-pub-0 (after it): ALL FIVE layers trained as a reader (warm-opd-s5.pt), the measure of what a trained
+# reader gets from the states. Two layers: queued again after these.
+# (Results in nexus/results/train-second-pub-0: THE TREE WITH THE TRAINED SECOND RUN AT EVERY NODE, replay;
+# nexus/results/tree-ends-pub-0: FIVE LAYERS.)
+# (19:36 UTC) The two swap places, the longer job first: train-second-pub-0 (next in line) trains ALL FIVE layers as a
+# reader (warm-opd-s5.pt), tree-ends-pub-0 (after it) replays the tree with the trained second run at every node.
+# (Results in nexus/results/train-second-pub-0: FIVE LAYERS; nexus/results/tree-ends-pub-0: THE TREE WITH THE
+# TRAINED SECOND RUN AT EVERY NODE, replay.)
+train-second-pub-0: train_second.py --draft opd --predictor opd-m0 --data-dir ~/specdec-data/long1 --save opd-s5 --layers 5 --rank 64 --reveal --states-in-block --no-states 0.2 --real-share 0.3 --max-hours 2 --check-answers 12
+tree-ends-pub-0: redraft_long.py --draft opd --data-dir ~/specdec-data/long1 --part validation --max-answers 8 --max-hours 2.5 --settings plain,tree63,tree95,tree127,btree63f40t2n@~opd-r1,btree63f48t2n@~opd-r1,btree63f31t3n@~opd-r1,btree95f63t2n@~opd-r1,btree63f40t2c3n@~opd-r1,btree63f40t2v16n@~opd-r1,btree63f40t2n@~opd-w1,btree63f40t2b8p@opd-m0,btree63f40t2b8r
+# (Nov 18, 21:20 UTC) The replay of the tree with the second run at every node is read (8 answers; docs/DIRECTION.md):
+# one trained layer adds 2.1% tokens to DDTree at the same number of checked tokens, the whole drafter 5.0% with predicted
+# states and 10.0% with real ones. The trained layers were still improving when the 366 training answers ran out, and a
+# second pass over the same answers only learned those answers. So the next places in the queue write MORE TEXT with
+# the target (nexus/gen_text.py: thinking mode, about sixteen answers at a time, up to 3,072 tokens each, prompts of
+# long1's kinds without long1's own). One list of 8,000 prompts, a quarter per job: train-depth4-opd-0 (quarter 1),
+# train-depth3b-opd-0 (quarter 0), gen-think-2 and gen-think-3. train-depth3-opd-0 had started before this was written:
+# it trains THREE layers as queued (warm-opd-s3.pt), so train-depth3b-opd-0, queued to do that again, writes text.
+# (Results in nexus/results/train-depth4-opd-0 and train-depth3b-opd-0: MORE TEXT, not trainings. The text itself is in
+# ~/specdec-data/think1.)
+train-depth4-opd-0: gen_text.py --out-dir ~/specdec-data/think1 --known ~/specdec-data/long1 --total 8000 --seed 7 --shard 1 --num-shards 4 --max-new-tokens 3072 --max-hours 3.55
+# (Nov 18, 22:30 UTC) The first text job runs as planned (train-depth4-opd-0: 211 tokens a second, about 18 answers at a
+# time). DForkTree's scores are built (dflash/follow.py: counts of which token the target writes after which two;
+# dflash/redraft.py: CountTree) and their replay is wanted before the speed test, so the two swap places:
+# live-lean-opd-0 (next but two in line) replays the tree with counts and the second run on top of it, and
+# count-tree-opd-0 (queued for that replay, last in line) runs the speed test, now with the tree with counts in it.
+# (Results in nexus/results/live-lean-opd-0: THE TREE WITH COUNTS, replay; nexus/results/count-tree-opd-0: REAL
+# DECODING with the rewritten second run, the one-layer tree and the tree with counts.)
+live-lean-opd-0: redraft_long.py --draft opd --data-dir ~/specdec-data/long1 --part validation --max-answers 8 --max-hours 2.5 --count-data ~/specdec-data/think1 --settings plain,tree63,ctree63,ctree63l20_40,ctree63l15_30,ctree63l30_30,ctree63l45_90,btree63f40t2n@~opd-r1,cbtree63f40t2n@~opd-r1,cbtree63f40t2b8p@opd-m0,btree63f40t2b8r,cbtree63f40t2b8r
+# (Nov 18, 23:30 UTC) Two and three trained layers are measured (validation: 1.05 and 1.11 of the 3 checked tokens, one
+# layer 0.87 to 0.92), and the replay of the tree with counts has its first answer: the counts add about as much as
+# the whole drafter's restarts with REAL states did without them, and one trained layer adds nothing on top of them.
+# So the next free place (train-depth3b-opd-0, which was to write the text's quarter 0; that is queued again as
+# gen-think-0) replays what can be had on top of the counts for nothing or little: the rows of what the target already
+# said in this answer (..._echo4r4), two and three trained layers at every node (cbtree...@~opd-s2, ~opd-s3), and larger
+# trees. The speed test (count-tree-opd-0) gets the tree with counts, with those rows, and with the window.
+# (Results in nexus/results/train-depth3b-opd-0: WHAT ADDS TO THE TREE WITH COUNTS, replay.)
+train-depth3b-opd-0: redraft_long.py --draft opd --data-dir ~/specdec-data/long1 --part validation --max-answers 8 --max-hours 2.5 --count-data ~/specdec-data/think1 --settings plain,tree63,ctree63,tree63_echo4r4,ctree63_echo4r4,tree39_echo4r4,ctree39_echo4r4,btree63f40t2n@~opd-s2,cbtree63f40t2n@~opd-s2,btree63f40t2n@~opd-s3,cbtree63f40t2n@~opd-s3,tree95,ctree95
+# (Nov 19, 00:50 UTC) Both replays are read (docs/DIRECTION.md). DForkTree's counts add 9.6% tokens to DDTree for nothing;
+# on top of them one, two and three trained layers add -0.6%, +0.2% and +0.5%, and the whole drafter with predicted
+# states +2.0% for a whole run. What matters most now is REAL SPEED with the counts, so the speed test takes the next
+# free place (train-more-opd-1, about 01:30 UTC) and the two-layer training on the new text, which no longer decides
+# anything, takes the later, shorter place (count-tree-opd-0).
+# (Results in nexus/results/train-more-opd-1: REAL DECODING with the tree with counts, the rows of what the target
+# already said, the second run; nexus/results/count-tree-opd-0: two layers trained on long1 + think1, opd-s2x.)
+train-more-opd-1: live_speed.py --draft opd --data-dir ~/specdec-data/long1 --part validation --rank 16 --min-tokens 2000 --max-answers 8 --max-hours 3.6 --count-data ~/specdec-data/think1 --settings plain,plain+tree63,plain+ctree63,plain+ctree95,plain+ctree63_echo4r4,plain+ctree39_echo4r4,plain+tree63_echo4r4,plain+cbtree63f40t2n@~opd-s2,plain+btree63f40t2n@~opd-r1,plain+tree63_restart4pxt3@opd-m0,plain:window=4096+ctree63,plain:window=4096+ctree63_echo4r4
+# (November 19, 01:57 UTC) the second drafter trained at EVERY place with the answer's own tokens before it
+# (nexus/train_every.py; docs/SECOND_DRAFTER_RESEARCH.md): one layer, on all the text, on top of the counts.
+count-tree-opd-0: train_every.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --counts --save opd-e1c --passes 3 --max-hours 3.2 --check-answers 12
+# (Nov 19, 01:00 UTC) The same table for the PUBLIC drafter (z-lab/Qwen3-4B-DFlash-b16): DDTree, DDTree with counts, the
+# whole drafter at every node with no, predicted and real states, each with and without the counts, and the rows of
+# what the target already said. It takes gen-think-0's place; the text's quarter 0 is queued again as gen-think-0b.
+# (Results in nexus/results/gen-think-0: THE SECOND RUN ON TOP OF THE COUNTS, public drafter, replay.)
+# (November 19, 01:57 UTC) the second drafter trained at EVERY place with the answer's own tokens before it
+# (nexus/train_every.py; docs/SECOND_DRAFTER_RESEARCH.md): one layer, on all the text, without the counts.
+gen-think-0: train_every.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --save opd-e1 --passes 3 --max-hours 3.2 --check-answers 12
+
+# (November 19, 02:50 UTC) The control of the claim "going on from the drafter's own layer needs far less text than a
+# new layer": the same training (every place, candidates, on top of the counts, all the text) with a layer that starts
+# from NEW weights, all of them trained, its correction read through a map that starts at nothing (as a new head's
+# would be; Weaver, arXiv 2607.06763, trains a new layer on 300,000 answers). Measured while it trains and on the
+# validation answers at the end; not saved. The two-layer training this job was queued for is every-opd-2cb now.
+every-opd-2c: live_speed.py --draft opd --data-dir ~/specdec-data/long1 --part validation --rank 16 --min-tokens 2000 --max-answers 8 --max-hours 2.6 --count-data ~/specdec-data/think1 --settings plain,plain+tree63,plain+ctree63,plain+cstree63@opd-e1c,plain+cstree63t1@opd-e1c,plain+ctree95,plain+cstree95@opd-e1c
+
+# (November 19, 05:55 UTC) Real speed of the tree whose edges the new second drafter scores. In replay (7 of 8 answers)
+# it holds 13.0% more tokens a round than DDTree where the tree with counts holds 9.3% more; what its pass costs in a
+# round was only estimated. The run on 100 answers this job was queued for is every-opd-100cb now.
+# (the job every-opd-100c had started before a line for it arrived here: it trains on 100 answers, as queued)
+
+# (November 19, 06:00 UTC) What limits the tree the second drafter scores. In replay it adds 3.4% tokens to the tree
+# with counts; a tree whose second run reads the target's REAL states adds 7% at the same size. Two cheap levers:
+#   every-opd-300c: a longer chain after every node (4 places asked for in place of 2, weighted 0.7 each further one;
+#     with 1 place the tree held 12.2%, with 2 places 13.0% more than DDTree). Saved opd-e1cr4.
+#   every-opd-2cb: 64 candidates a place in place of 32 (after a branch has left the first run's first choices the
+#     right token is among 32 in 82% of the places). Saved opd-e1ck64.
+# The run on 300 answers is every-opd-300cb now, the two-layer training every-opd-2cc.
+every-opd-300c: train_every.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --counts --reach 4 --reach-decay 0.7 --passes 3 --save opd-e1cr4 --max-hours 3.2 --check-answers 12
+every-opd-2cb: train_every.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --counts --candidates 64 --said 64 --passes 3 --save opd-e1ck64 --max-hours 3.2 --check-answers 12
+
+
+# (November 19, 06:05 UTC) The order of what waits, by what decides most. Replay, 8 answers: the tree whose edges the
+# new second drafter scores holds 3.4% more tokens a round than the tree with counts (8.59 against 8.31; DDTree 7.56;
+# with the target's real states 8.87). Whether that is more than its pass costs is the next thing to know, so
+# every-opd-2c (the next job to start) is the real-speed test (line above). The control with a layer from NEW weights
+# moves to every-opd-full, the control with the drafter's layer fully trained to every-opd-300cb, the run on 300
+# answers to every-opd-100cb. every-opd-2cc stays the two-layer training.
+
+
+# (November 19, 07:45 UTC) Real speed, 3 of 8 answers: the tree the second drafter scores holds 3.1% more tokens a
+# round than the tree with counts but its part of a round takes 11.1 ms against 3.2 ms, so it is 7% SLOWER. The
+# scoring was rewritten (the counts' lifts from the tree's own lookup, the GPU read back once) and each part is timed
+# (the x in a name). every-opd-full, the next job to start, measures that on 3 answers. The control with a layer
+# from NEW weights moves to every-opd-100cb, the run on 300 answers to every-opd-300cb, the control with the
+# drafter's layer fully trained to every-opd-2cc.
+every-opd-full: live_speed.py --draft opd --data-dir ~/specdec-data/long1 --part validation --rank 16 --min-tokens 2000 --max-answers 3 --max-hours 1.5 --count-data ~/specdec-data/think1 --settings plain,plain+ctree63,plain+cstree63x@opd-e1c,plain+cstree63@opd-e1c,plain+cstree63t1x@opd-e1c,plain+cstree63f40x@opd-e1c
+every-opd-100cb: train_every.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --counts --fresh --rate 5e-4 --passes 3 --save control-fresh --max-hours 3.2 --check-answers 12
+every-opd-300cb: train_every.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --counts --max-answers 300 --passes 20 --save opd-e1c300 --max-hours 2.0 --check-answers 12
+every-opd-2cc: train_every.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --counts --full --rate 5e-5 --passes 3 --save control-full --max-hours 3.2 --check-answers 12
+
+# (November 19, 10:25 UTC) The home folder was full from about 07:50 UTC: every job that ran or started after that died
+# (the longer chain and the 64 candidates after half an hour, the control with a layer from new weights at its start,
+# the speed test after 6 of 8 answers), and the layers saved in those minutes (opd-e1cr4, opd-e1ck64, opd-e1c100) may be
+# cut off. The replay that was queued for them uses the layers that were finished before: what the tree holds with the
+# scoring as rewritten (the first tree with 32 candidates), and with the second drafter trained on 1,000 answers.
+every-replay-opd-1: redraft_long.py --draft opd --data-dir ~/specdec-data/long1 --part validation --max-answers 8 --max-hours 1.2 --count-data ~/specdec-data/think1 --settings plain,tree63,ctree63,cstree63@opd-e1c,cstree63@opd-e1c1000,cstree63f40@opd-e1c,cstree63t1@opd-e1c,cstree95@opd-e1c,stree63@opd-e1
+
+# (November 19, 11:55 UTC) The pass only where it can matter. Timed (every-speed-1): the second drafter's part of a round
+# is 11 ms (first tree with counts 3.9, pass 3.5, scores 2.2, rest 1.3) for 3% more tokens than the tree with counts,
+# whose part is 3.1 ms. With a gate the pass is left out in rounds where the first run is sure of its first four
+# tokens (gG: product of their probabilities above G hundredths). This run measures real speed for four gates
+# (ev5-full was the control with the drafter's layer fully trained; that waits until after the maintenance).
+ev5-full: live_speed.py --draft opd --data-dir ~/specdec-data/long1 --part validation --rank 16 --min-tokens 2000 --max-answers 4 --max-hours 1.3 --count-data ~/specdec-data/think1 --settings plain,plain+ctree63,plain+cstree63@opd-e1c,plain+cstree63g30@opd-e1c,plain+cstree63g50@opd-e1c,plain+cstree63g70@opd-e1c,plain+cstree63g85@opd-e1c
+
+# (November 19, 20:30 UTC) diag1 to diag5 wait for the maintenance window (16:45 Eastern) to pass; short versions ran
+# before it. fast2-replay is done: the second drafter's tree with a row for EVERY node holds 8.39 tokens a round
+# (one pass 8.21, two 8.34, three 8.39; DDTree 7.56, tree with counts 8.31). So correcting every depth adds 2%, not
+# the gap between its accuracy and its tokens. diag2-replay would repeat that, and diag5's replay is fast6-replay.
+# They become the question "what does the second drafter need to SEE of a branch": the same training as opd-e1 with
+# only the last one / the last two tokens of the branch written in (train_every.py --reveal-last). If one token is
+# nearly enough, the pair scores' 40% (they see two tokens and the place's state) is a matter of what computes the
+# answer, not of what it is given. diag5's trace part (rows for a larger first tree) runs as planned before it.
+diag2-replay: train_every.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --reveal-last 1 --passes 3 --save opd-e1m1 --max-hours 2.4 --check-answers 12
+
+# (November 19, 21:20 UTC) The trace is done (fast5-trace, 8 answers, 7,900 rounds of DDTree; docs/SECOND_DRAFTER_RESEARCH.md).
+# diag1-trace would repeat it. It trains the pair scores for as long as the second drafter was trained instead (they
+# had 0.6 hours and 1,600 answers against 3.2 hours and 6,400): the comparison of the two was not at equal training.
+diag1-trace: train_pairs.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --save opd-p2 --passes 2 --max-hours 2.0 --check-answers 12
+
+# (November 19, 21:30 UTC) The trace: the pair scores get less far than DDTree in 13% of the rounds and shorten the
+# chain of first choices (5.92 tokens against the first run's 6.03): they move the first run's right choices down. They
+# are not told whether the token before a place was the first run's own sure choice (then its states already expect
+# that token and there is nothing to correct). train_pairs.py --sure tells them (dflash/pair_scores.py). diag5-rows,
+# after its trace, trains that for the same two hours as diag1 trains the scores as they were (opd-p2s against opd-p2),
+# in place of the training with the last two tokens written in (the one with the last token alone, diag2, stays).
+diag5-rows: train_pairs.py --draft opd --data-dir ~/specdec-data/long1 --more-data ~/specdec-data/think1 --sure --save opd-p2s --passes 2 --max-hours 2.0 --check-answers 12

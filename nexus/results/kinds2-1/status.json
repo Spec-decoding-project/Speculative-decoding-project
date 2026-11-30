@@ -1,0 +1,152 @@
+{
+ "done": true,
+ "answers": 25,
+ "answers_in_this_job": 25,
+ "part": "validation",
+ "hours": 0.404,
+ "rank": 16,
+ "stride": 1,
+ "settings": "plain,frozen@off-e,frozen@off-f",
+ "settings_from": "nexus/settings/kinds2.txt",
+ "saved_adapters_used": {
+  "off-e": {
+   "rank": 16,
+   "answers": 111,
+   "updates": 104869,
+   "labels": "immediate",
+   "loss": "ce",
+   "rate": 0.0001,
+   "stride": 1,
+   "kinds": "longwriter,ultrachat"
+  },
+  "off-f": {
+   "rank": 16,
+   "answers": 49,
+   "updates": 98563,
+   "labels": "immediate",
+   "loss": "ce",
+   "rate": 0.0001,
+   "stride": 1,
+   "kinds": "aime-before-2024,math-train-level5"
+  }
+ },
+ "adapter_parameters": 4014080,
+ "groups": [
+  "0-2k",
+  "2k+",
+  "8k+",
+  "everything",
+  "16k+",
+  "24k+"
+ ],
+ "by_setting": {
+  "plain": {
+   "0-2k": {
+    "rounds": 16747,
+    "tokens_per_round": 2.870125992715113,
+    "more_tokens_per_round_than_plain": 0.0
+   },
+   "2k+": {
+    "rounds": 27392,
+    "tokens_per_round": 3.223605432242991,
+    "more_tokens_per_round_than_plain": 0.0
+   },
+   "8k+": {
+    "rounds": 9390,
+    "tokens_per_round": 2.7270500532481363,
+    "more_tokens_per_round_than_plain": 0.0
+   },
+   "everything": {
+    "rounds": 44139,
+    "tokens_per_round": 3.089490020163574,
+    "more_tokens_per_round_than_plain": 0.0
+   },
+   "16k+": {
+    "rounds": 342,
+    "tokens_per_round": 2.2339181286549707,
+    "more_tokens_per_round_than_plain": 0.0
+   }
+  },
+  "frozen@off-e": {
+   "0-2k": {
+    "rounds": 16234,
+    "tokens_per_round": 2.962855734877418,
+    "more_tokens_per_round_than_plain": 0.03230859634652594
+   },
+   "2k+": {
+    "rounds": 21446,
+    "tokens_per_round": 4.116012309987877,
+    "more_tokens_per_round_than_plain": 0.2768350210664423
+   },
+   "8k+": {
+    "rounds": 5923,
+    "tokens_per_round": 4.323653553942259,
+    "more_tokens_per_round_than_plain": 0.5854690854656077
+   },
+   "everything": {
+    "rounds": 37680,
+    "tokens_per_round": 3.619187898089172,
+    "more_tokens_per_round_than_plain": 0.17145155817579005
+   },
+   "16k+": {
+    "rounds": 184,
+    "tokens_per_round": 4.0978260869565215,
+    "more_tokens_per_round_than_plain": 0.8343671750512178
+   }
+  },
+  "frozen@off-f": {
+   "0-2k": {
+    "rounds": 16047,
+    "tokens_per_round": 2.99744500529694,
+    "more_tokens_per_round_than_plain": 0.04436007788681939
+   },
+   "2k+": {
+    "rounds": 19590,
+    "tokens_per_round": 4.505513016845329,
+    "more_tokens_per_round_than_plain": 0.39766268283968764
+   },
+   "8k+": {
+    "rounds": 5217,
+    "tokens_per_round": 4.908951504696185,
+    "more_tokens_per_round_than_plain": 0.8000958577380084
+   },
+   "everything": {
+    "rounds": 35637,
+    "tokens_per_round": 3.8264444257372956,
+    "more_tokens_per_round_than_plain": 0.23853593983601962
+   },
+   "16k+": {
+    "rounds": 152,
+    "tokens_per_round": 4.993421052631579,
+    "more_tokens_per_round_than_plain": 1.2352748691099475
+   }
+  }
+ },
+ "cost": {
+  "plain": {
+   "drafting_ms_per_round": 11.399422501165661,
+   "training_ms_per_round": 0.0,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 0.0,
+   "updates_per_round": 0.0,
+   "positions_per_update": 0.0
+  },
+  "frozen@off-e": {
+   "drafting_ms_per_round": 11.399337130383826,
+   "training_ms_per_round": 0.0,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 0.0,
+   "updates_per_round": 0.0,
+   "positions_per_update": 0.0
+  },
+  "frozen@off-f": {
+   "drafting_ms_per_round": 11.404693945774234,
+   "training_ms_per_round": 0.0,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 0.0,
+   "updates_per_round": 0.0,
+   "positions_per_update": 0.0
+  }
+ },
+ "gpu_memory_peak_gb": 11.92
+}

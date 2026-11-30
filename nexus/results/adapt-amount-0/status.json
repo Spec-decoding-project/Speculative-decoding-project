@@ -1,0 +1,488 @@
+{
+ "done": true,
+ "block": 16,
+ "fresh_tokens_per_round": 4,
+ "positions_learned_from": 4,
+ "repeats": 40,
+ "rank": 16,
+ "text_tokens_before_repeating": 19132,
+ "milliseconds": [
+  {
+   "tokens_before": 1000,
+   "target_check": 48.221668461337686,
+   "draft_plain": 8.107600500807166,
+   "draft_with_extra_weights": 11.296337470412254,
+   "all": {
+    "draft_keeping_gradients": 13.931568479165435,
+    "update_from_that_draft": 17.9593195207417,
+    "update_in_two_passes": 31.890887999907136,
+    "trained_parameters": 4014080,
+    "fast": {
+     "draft_keeping_gradients": 13.961233664304018,
+     "update_from_that_draft": 18.025079043582082
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 61.07469298876822,
+     "update_alone": 17.077859956771135,
+     "one_after_the_other": 78.15255294553936,
+     "at_the_same_time": 66.16349099203944,
+     "added_to_the_round": 5.088798003271222
+    }
+   },
+   "last2": {
+    "draft_keeping_gradients": 13.009945396333933,
+    "update_from_that_draft": 7.3921410366892815,
+    "update_in_two_passes": 20.402086433023214,
+    "trained_parameters": 1605632,
+    "fast": {
+     "draft_keeping_gradients": 12.146192137151957,
+     "update_from_that_draft": 7.405120879411697
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 58.78044501878321,
+     "update_alone": 7.496710168197751,
+     "one_after_the_other": 66.27715518698096,
+     "at_the_same_time": 62.23519006744027,
+     "added_to_the_round": 3.4547450486570597
+    }
+   },
+   "last1": {
+    "draft_keeping_gradients": 12.66676327213645,
+    "update_from_that_draft": 3.837422002106905,
+    "update_in_two_passes": 16.504185274243355,
+    "trained_parameters": 802816,
+    "fast": {
+     "draft_keeping_gradients": 11.472746031358838,
+     "update_from_that_draft": 3.825082676485181
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 58.51204204373062,
+     "update_alone": 4.07506013289094,
+     "one_after_the_other": 62.587102176621556,
+     "at_the_same_time": 60.89872890152037,
+     "added_to_the_round": 2.386686857789755
+    }
+   },
+   "attn": {
+    "draft_keeping_gradients": 14.018653193488717,
+    "update_from_that_draft": 16.11072290688753,
+    "update_in_two_passes": 30.12937610037625,
+    "trained_parameters": 1064960,
+    "fast": {
+     "draft_keeping_gradients": 12.950995936989784,
+     "update_from_that_draft": 15.250904019922018
+    }
+   },
+   "draft_with_extra_weights_fast": 9.98057727701962
+  },
+  {
+   "tokens_before": 2000,
+   "target_check": 48.291509272530675,
+   "draft_plain": 8.19780514575541,
+   "draft_with_extra_weights": 11.239243438467383,
+   "all": {
+    "draft_keeping_gradients": 13.919923454523087,
+    "update_from_that_draft": 18.004884012043476,
+    "update_in_two_passes": 31.924807466566563,
+    "trained_parameters": 4014080,
+    "fast": {
+     "draft_keeping_gradients": 13.963248347863555,
+     "update_from_that_draft": 17.98351388424635
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 61.38642551377416,
+     "update_alone": 17.111189430579543,
+     "one_after_the_other": 78.4976149443537,
+     "at_the_same_time": 66.27969490364194,
+     "added_to_the_round": 4.893269389867783
+    }
+   },
+   "last2": {
+    "draft_keeping_gradients": 12.961240718141198,
+    "update_from_that_draft": 7.336515933275223,
+    "update_in_two_passes": 20.29775665141642,
+    "trained_parameters": 1605632,
+    "fast": {
+     "draft_keeping_gradients": 12.121461797505617,
+     "update_from_that_draft": 7.379930932074785
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 58.89440863393247,
+     "update_alone": 7.4984056409448385,
+     "one_after_the_other": 66.39281427487731,
+     "at_the_same_time": 62.349644023925066,
+     "added_to_the_round": 3.4552353899925947
+    }
+   },
+   "last1": {
+    "draft_keeping_gradients": 12.587723089382052,
+    "update_from_that_draft": 3.824356710538268,
+    "update_in_two_passes": 16.41207979992032,
+    "trained_parameters": 802816,
+    "fast": {
+     "draft_keeping_gradients": 11.466342024505138,
+     "update_from_that_draft": 3.8295970298349857
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 58.612200897186995,
+     "update_alone": 4.124014871194959,
+     "one_after_the_other": 62.73621576838195,
+     "at_the_same_time": 61.027343617752194,
+     "added_to_the_round": 2.4151427205652
+    }
+   },
+   "attn": {
+    "draft_keeping_gradients": 13.9754933770746,
+    "update_from_that_draft": 16.164327040314674,
+    "update_in_two_passes": 30.139820417389274,
+    "trained_parameters": 1064960,
+    "fast": {
+     "draft_keeping_gradients": 12.975110672414303,
+     "update_from_that_draft": 15.254808589816093
+    }
+   },
+   "draft_with_extra_weights_fast": 9.928912622854114
+  },
+  {
+   "tokens_before": 4000,
+   "target_check": 48.55449660681188,
+   "draft_plain": 8.304599905386567,
+   "draft_with_extra_weights": 11.337487492710352,
+   "all": {
+    "draft_keeping_gradients": 13.965428108349442,
+    "update_from_that_draft": 18.06421368382871,
+    "update_in_two_passes": 32.029641792178154,
+    "trained_parameters": 4014080,
+    "fast": {
+     "draft_keeping_gradients": 13.982628472149372,
+     "update_from_that_draft": 18.049462931230664
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 61.22975656762719,
+     "update_alone": 17.117499373853207,
+     "one_after_the_other": 78.3472559414804,
+     "at_the_same_time": 66.2218441721052,
+     "added_to_the_round": 4.992087604478002
+    }
+   },
+   "last2": {
+    "draft_keeping_gradients": 12.984265573322773,
+    "update_from_that_draft": 7.396440953016281,
+    "update_in_two_passes": 20.380706526339054,
+    "trained_parameters": 1605632,
+    "fast": {
+     "draft_keeping_gradients": 12.166247004643083,
+     "update_from_that_draft": 7.39788101054728
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 58.43634228222072,
+     "update_alone": 7.510950090363622,
+     "one_after_the_other": 65.94729237258434,
+     "at_the_same_time": 61.95728597231209,
+     "added_to_the_round": 3.5209436900913715
+    }
+   },
+   "last1": {
+    "draft_keeping_gradients": 12.72659795358777,
+    "update_from_that_draft": 3.8431568536907434,
+    "update_in_two_passes": 16.569754807278514,
+    "trained_parameters": 802816,
+    "fast": {
+     "draft_keeping_gradients": 11.467116884887218,
+     "update_from_that_draft": 3.832401940599084
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 58.256223099306226,
+     "update_alone": 4.11258963868022,
+     "one_after_the_other": 62.368812737986445,
+     "at_the_same_time": 60.75658951885998,
+     "added_to_the_round": 2.5003664195537567
+    }
+   },
+   "attn": {
+    "draft_keeping_gradients": 14.035392319783568,
+    "update_from_that_draft": 16.145386965945363,
+    "update_in_two_passes": 30.18077928572893,
+    "trained_parameters": 1064960,
+    "fast": {
+     "draft_keeping_gradients": 13.030090369284153,
+     "update_from_that_draft": 15.252553625032306
+    }
+   },
+   "draft_with_extra_weights_fast": 9.994812542572618
+  },
+  {
+   "tokens_before": 8000,
+   "target_check": 55.20526203326881,
+   "draft_plain": 8.285635150969028,
+   "draft_with_extra_weights": 11.2964971922338,
+   "all": {
+    "draft_keeping_gradients": 13.932883040979505,
+    "update_from_that_draft": 18.056882778182626,
+    "update_in_two_passes": 31.98976581916213,
+    "trained_parameters": 4014080,
+    "fast": {
+     "draft_keeping_gradients": 13.685060199350119,
+     "update_from_that_draft": 16.857126960530877
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 67.21563707105815,
+     "update_alone": 17.41418265737593,
+     "one_after_the_other": 84.62981972843409,
+     "at_the_same_time": 71.95802289061248,
+     "added_to_the_round": 4.742385819554329
+    }
+   },
+   "last2": {
+    "draft_keeping_gradients": 12.982344953343272,
+    "update_from_that_draft": 7.38826091401279,
+    "update_in_two_passes": 20.370605867356062,
+    "trained_parameters": 1605632,
+    "fast": {
+     "draft_keeping_gradients": 11.971467174589634,
+     "update_from_that_draft": 6.869639968499541
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 65.13606733642519,
+     "update_alone": 7.527889451012015,
+     "one_after_the_other": 72.6639567874372,
+     "at_the_same_time": 68.4276835527271,
+     "added_to_the_round": 3.291616216301918
+    }
+   },
+   "last1": {
+    "draft_keeping_gradients": 12.58120290003717,
+    "update_from_that_draft": 3.572594141587615,
+    "update_in_two_passes": 16.153797041624784,
+    "trained_parameters": 802816,
+    "fast": {
+     "draft_keeping_gradients": 11.34575717151165,
+     "update_from_that_draft": 3.5408090334385633
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 64.82339953072369,
+     "update_alone": 4.154864931479096,
+     "one_after_the_other": 68.97826446220279,
+     "at_the_same_time": 67.10966280661523,
+     "added_to_the_round": 2.2862632758915424
+    }
+   },
+   "attn": {
+    "draft_keeping_gradients": 13.690000167116523,
+    "update_from_that_draft": 15.23643359541893,
+    "update_in_two_passes": 28.926433762535453,
+    "trained_parameters": 1064960,
+    "fast": {
+     "draft_keeping_gradients": 12.700932333245873,
+     "update_from_that_draft": 14.36790474690497
+    }
+   },
+   "draft_with_extra_weights_fast": 9.959497023373842
+  },
+  {
+   "tokens_before": 16000,
+   "target_check": 97.73709485307336,
+   "draft_plain": 8.555321954190731,
+   "draft_with_extra_weights": 11.309767607599497,
+   "all": {
+    "draft_keeping_gradients": 13.649225002154708,
+    "update_from_that_draft": 17.18963892199099,
+    "update_in_two_passes": 30.8388639241457,
+    "trained_parameters": 4014080,
+    "fast": {
+     "draft_keeping_gradients": 13.722620205953717,
+     "update_from_that_draft": 17.20685907639563
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 110.17773812636733,
+     "update_alone": 17.76758022606373,
+     "one_after_the_other": 127.94531835243106,
+     "at_the_same_time": 118.46301704645157,
+     "added_to_the_round": 8.285278920084238
+    }
+   },
+   "last2": {
+    "draft_keeping_gradients": 12.848086189478636,
+    "update_from_that_draft": 7.40371597930789,
+    "update_in_two_passes": 20.251802168786526,
+    "trained_parameters": 1605632,
+    "fast": {
+     "draft_keeping_gradients": 11.99918263591826,
+     "update_from_that_draft": 7.42711522616446
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 108.09514066204429,
+     "update_alone": 8.026715833693743,
+     "one_after_the_other": 116.12185649573803,
+     "at_the_same_time": 111.798788420856,
+     "added_to_the_round": 3.7036477588117123
+    }
+   },
+   "last1": {
+    "draft_keeping_gradients": 12.5693678855896,
+    "update_from_that_draft": 4.171159351244569,
+    "update_in_two_passes": 16.74052723683417,
+    "trained_parameters": 802816,
+    "fast": {
+     "draft_keeping_gradients": 11.411116225644946,
+     "update_from_that_draft": 4.170384258031845
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 107.87545214407146,
+     "update_alone": 4.724470432847738,
+     "one_after_the_other": 112.5999225769192,
+     "at_the_same_time": 110.41659861803055,
+     "added_to_the_round": 2.5411464739590883
+    }
+   },
+   "attn": {
+    "draft_keeping_gradients": 13.708884594962,
+    "update_from_that_draft": 15.736499102786183,
+    "update_in_two_passes": 29.445383697748184,
+    "trained_parameters": 1064960,
+    "fast": {
+     "draft_keeping_gradients": 12.70001195371151,
+     "update_from_that_draft": 14.813091373071074
+    }
+   },
+   "draft_with_extra_weights_fast": 10.060891043394804
+  },
+  {
+   "tokens_before": 24000,
+   "target_check": 137.0423522312194,
+   "draft_plain": 9.493330493569374,
+   "draft_with_extra_weights": 11.609364999458194,
+   "all": {
+    "draft_keeping_gradients": 13.797499006614089,
+    "update_from_that_draft": 18.213686998933554,
+    "update_in_two_passes": 32.01118600554764,
+    "trained_parameters": 4014080,
+    "fast": {
+     "draft_keeping_gradients": 13.833363773301244,
+     "update_from_that_draft": 18.242331920191646
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 149.39689706079662,
+     "update_alone": 19.07746959477663,
+     "one_after_the_other": 168.47436665557325,
+     "at_the_same_time": 164.1983485314995,
+     "added_to_the_round": 14.801451470702887
+    }
+   },
+   "last2": {
+    "draft_keeping_gradients": 12.89577060379088,
+    "update_from_that_draft": 8.231744868680835,
+    "update_in_two_passes": 21.127515472471714,
+    "trained_parameters": 1605632,
+    "fast": {
+     "draft_keeping_gradients": 12.043642112985253,
+     "update_from_that_draft": 8.225029800087214
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 147.73556496948004,
+     "update_alone": 8.939633844420314,
+     "one_after_the_other": 156.67519881390035,
+     "at_the_same_time": 155.09597049094737,
+     "added_to_the_round": 7.360405521467328
+    }
+   },
+   "last1": {
+    "draft_keeping_gradients": 12.605763040482998,
+    "update_from_that_draft": 4.940913990139961,
+    "update_in_two_passes": 17.54667703062296,
+    "trained_parameters": 802816,
+    "fast": {
+     "draft_keeping_gradients": 11.41488621942699,
+     "update_from_that_draft": 4.946879111230373
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 147.79142010957003,
+     "update_alone": 5.527504021301866,
+     "one_after_the_other": 153.3189241308719,
+     "at_the_same_time": 151.87797439284623,
+     "added_to_the_round": 4.0865542832762
+    }
+   },
+   "attn": {
+    "draft_keeping_gradients": 13.866448542103171,
+    "update_from_that_draft": 17.578705912455916,
+    "update_in_two_passes": 31.445154454559088,
+    "trained_parameters": 1064960,
+    "fast": {
+     "draft_keeping_gradients": 12.965225614607334,
+     "update_from_that_draft": 17.37206825055182
+    }
+   },
+   "draft_with_extra_weights_fast": 10.383633896708488
+  },
+  {
+   "tokens_before": 32000,
+   "target_check": 176.7587864305824,
+   "draft_plain": 11.044863844290376,
+   "draft_with_extra_weights": 12.168875895440578,
+   "all": {
+    "draft_keeping_gradients": 14.047077158465981,
+    "update_from_that_draft": 22.273726761341095,
+    "update_in_two_passes": 36.32080391980708,
+    "trained_parameters": 4014080,
+    "fast": {
+     "draft_keeping_gradients": 14.100446365773678,
+     "update_from_that_draft": 22.29115692898631
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 188.71551821939647,
+     "update_alone": 22.847700864076614,
+     "one_after_the_other": 211.5632190834731,
+     "at_the_same_time": 210.00667568296194,
+     "added_to_the_round": 21.29115746356547
+    }
+   },
+   "last2": {
+    "draft_keeping_gradients": 13.243382796645164,
+    "update_from_that_draft": 9.84340300783515,
+    "update_in_two_passes": 23.086785804480314,
+    "trained_parameters": 1605632,
+    "fast": {
+     "draft_keeping_gradients": 12.276365188881755,
+     "update_from_that_draft": 9.867592947557569
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 188.59064113348722,
+     "update_alone": 10.534242494031787,
+     "one_after_the_other": 199.124883627519,
+     "at_the_same_time": 197.67591427080333,
+     "added_to_the_round": 9.085273137316108
+    }
+   },
+   "last1": {
+    "draft_keeping_gradients": 12.914380058646202,
+    "update_from_that_draft": 5.712643498554826,
+    "update_in_two_passes": 18.627023557201028,
+    "trained_parameters": 802816,
+    "fast": {
+     "draft_keeping_gradients": 11.91656244918704,
+     "update_from_that_draft": 5.7498731184750795
+    },
+    "at_the_same_time_as_the_next_round": {
+     "round_alone": 188.59439250081778,
+     "update_alone": 6.153325084596872,
+     "one_after_the_other": 194.74771758541465,
+     "at_the_same_time": 193.94878624007106,
+     "added_to_the_round": 5.3543937392532825
+    }
+   },
+   "attn": {
+    "draft_keeping_gradients": 14.14561690762639,
+    "update_from_that_draft": 21.664386615157127,
+    "update_in_two_passes": 35.81000352278352,
+    "trained_parameters": 1064960,
+    "fast": {
+     "draft_keeping_gradients": 13.236133614555001,
+     "update_from_that_draft": 21.521947346627712
+    }
+   },
+   "draft_with_extra_weights_fast": 11.70638925395906
+  }
+ ],
+ "gpu_memory_peak_gb": 14.63
+}

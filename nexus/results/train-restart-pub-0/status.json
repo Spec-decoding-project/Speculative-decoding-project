@@ -1,0 +1,6091 @@
+{
+ "done": true,
+ "answers": 366,
+ "answers_to_learn_from": 366,
+ "part": "train",
+ "hours": 1.788,
+ "draft": "z-lab/Qwen3-4B-DFlash-b16",
+ "fixed": "",
+ "sharp": false,
+ "saved_adapters_used": {},
+ "save": "pub-v0",
+ "rate": 0.0003,
+ "loss": "tokens",
+ "every": 8,
+ "parameters": 11024896,
+ "curve": [
+  {
+   "answers": 1,
+   "rounds": 234,
+   "examples": 724,
+   "steps": 29,
+   "loss_by_tokens": 3.1437,
+   "loss": 1.38728,
+   "likeness_to_the_real_vector": 0.0042,
+   "tokens_right_after_the_restart": 1.457,
+   "on_the_same_rounds": {
+    "rounds": 58,
+    "predicted": 1.431,
+    "real": 3.741,
+    "none": 1.276
+   }
+  },
+  {
+   "answers": 2,
+   "rounds": 317,
+   "examples": 947,
+   "steps": 39,
+   "loss_by_tokens": 5.2252,
+   "loss": 1.40864,
+   "likeness_to_the_real_vector": 0.0011,
+   "tokens_right_after_the_restart": 0.614,
+   "on_the_same_rounds": {
+    "rounds": 21,
+    "predicted": 0.333,
+    "real": 1.81,
+    "none": 0.333
+   }
+  },
+  {
+   "answers": 3,
+   "rounds": 402,
+   "examples": 1195,
+   "steps": 50,
+   "loss_by_tokens": 3.7007,
+   "loss": 1.37422,
+   "likeness_to_the_real_vector": 0.003,
+   "tokens_right_after_the_restart": 1.506,
+   "on_the_same_rounds": {
+    "rounds": 21,
+    "predicted": 1.048,
+    "real": 2.429,
+    "none": 1.048
+   }
+  },
+  {
+   "answers": 4,
+   "rounds": 676,
+   "examples": 2022,
+   "steps": 84,
+   "loss_by_tokens": 2.9039,
+   "loss": 1.32959,
+   "likeness_to_the_real_vector": 0.0105,
+   "tokens_right_after_the_restart": 2.088,
+   "on_the_same_rounds": {
+    "rounds": 69,
+    "predicted": 1.594,
+    "real": 4.971,
+    "none": 1.681
+   }
+  },
+  {
+   "answers": 5,
+   "rounds": 791,
+   "examples": 2345,
+   "steps": 98,
+   "loss_by_tokens": 4.1502,
+   "loss": 1.34228,
+   "likeness_to_the_real_vector": 0.0101,
+   "tokens_right_after_the_restart": 1.252,
+   "on_the_same_rounds": {
+    "rounds": 28,
+    "predicted": 1.464,
+    "real": 2.643,
+    "none": 1.536
+   }
+  },
+  {
+   "answers": 6,
+   "rounds": 1205,
+   "examples": 3550,
+   "steps": 150,
+   "loss_by_tokens": 2.9056,
+   "loss": 1.29068,
+   "likeness_to_the_real_vector": 0.0126,
+   "tokens_right_after_the_restart": 1.896,
+   "on_the_same_rounds": {
+    "rounds": 104,
+    "predicted": 2.125,
+    "real": 4.606,
+    "none": 2.048
+   }
+  },
+  {
+   "answers": 7,
+   "rounds": 1402,
+   "examples": 4120,
+   "steps": 175,
+   "loss_by_tokens": 2.7776,
+   "loss": 1.25402,
+   "likeness_to_the_real_vector": 0.0145,
+   "tokens_right_after_the_restart": 2.152,
+   "on_the_same_rounds": {
+    "rounds": 49,
+    "predicted": 1.857,
+    "real": 5.612,
+    "none": 2.163
+   }
+  },
+  {
+   "answers": 8,
+   "rounds": 1567,
+   "examples": 4651,
+   "steps": 195,
+   "loss_by_tokens": 3.4718,
+   "loss": 1.26411,
+   "likeness_to_the_real_vector": 0.0241,
+   "tokens_right_after_the_restart": 1.127,
+   "on_the_same_rounds": {
+    "rounds": 41,
+    "predicted": 1.049,
+    "real": 3.561,
+    "none": 0.854
+   }
+  },
+  {
+   "answers": 9,
+   "rounds": 1842,
+   "examples": 5448,
+   "steps": 230,
+   "loss_by_tokens": 2.8384,
+   "loss": 1.2331,
+   "likeness_to_the_real_vector": 0.0153,
+   "tokens_right_after_the_restart": 2.28,
+   "on_the_same_rounds": {
+    "rounds": 69,
+    "predicted": 2.188,
+    "real": 4.275,
+    "none": 1.884
+   }
+  },
+  {
+   "answers": 10,
+   "rounds": 2127,
+   "examples": 6231,
+   "steps": 265,
+   "loss_by_tokens": 2.8846,
+   "loss": 1.20533,
+   "likeness_to_the_real_vector": 0.0189,
+   "tokens_right_after_the_restart": 1.744,
+   "on_the_same_rounds": {
+    "rounds": 71,
+    "predicted": 1.521,
+    "real": 3.915,
+    "none": 1.437
+   }
+  },
+  {
+   "answers": 11,
+   "rounds": 2448,
+   "examples": 7152,
+   "steps": 306,
+   "loss_by_tokens": 3.054,
+   "loss": 1.1853,
+   "likeness_to_the_real_vector": 0.0294,
+   "tokens_right_after_the_restart": 1.564,
+   "on_the_same_rounds": {
+    "rounds": 81,
+    "predicted": 1.395,
+    "real": 4.148,
+    "none": 1.259
+   }
+  },
+  {
+   "answers": 12,
+   "rounds": 2702,
+   "examples": 7893,
+   "steps": 337,
+   "loss_by_tokens": 3.0776,
+   "loss": 1.1854,
+   "likeness_to_the_real_vector": 0.0345,
+   "tokens_right_after_the_restart": 1.594,
+   "on_the_same_rounds": {
+    "rounds": 63,
+    "predicted": 1.841,
+    "real": 3.921,
+    "none": 1.397
+   }
+  },
+  {
+   "answers": 13,
+   "rounds": 2865,
+   "examples": 8417,
+   "steps": 358,
+   "loss_by_tokens": 4.2391,
+   "loss": 1.20275,
+   "likeness_to_the_real_vector": 0.0216,
+   "tokens_right_after_the_restart": 1.27,
+   "on_the_same_rounds": {
+    "rounds": 41,
+    "predicted": 0.683,
+    "real": 2.341,
+    "none": 0.683
+   }
+  },
+  {
+   "answers": 14,
+   "rounds": 2940,
+   "examples": 8615,
+   "steps": 367,
+   "loss_by_tokens": 5.0852,
+   "loss": 1.21793,
+   "likeness_to_the_real_vector": 0.0413,
+   "tokens_right_after_the_restart": 0.373,
+   "on_the_same_rounds": {
+    "rounds": 19,
+    "predicted": 0.474,
+    "real": 0.895,
+    "none": 0.579
+   }
+  },
+  {
+   "answers": 15,
+   "rounds": 3540,
+   "examples": 10336,
+   "steps": 442,
+   "loss_by_tokens": 1.7796,
+   "loss": 1.13386,
+   "likeness_to_the_real_vector": 0.0286,
+   "tokens_right_after_the_restart": 3.12,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.893,
+    "real": 5.48,
+    "none": 2.24
+   }
+  },
+  {
+   "answers": 16,
+   "rounds": 3602,
+   "examples": 10508,
+   "steps": 450,
+   "loss_by_tokens": 4.2188,
+   "loss": 1.14762,
+   "likeness_to_the_real_vector": 0.0324,
+   "tokens_right_after_the_restart": 0.694,
+   "on_the_same_rounds": {
+    "rounds": 15,
+    "predicted": 0.4,
+    "real": 0.933,
+    "none": 0.267
+   }
+  },
+  {
+   "answers": 17,
+   "rounds": 4016,
+   "examples": 11717,
+   "steps": 502,
+   "loss_by_tokens": 3.0338,
+   "loss": 1.1001,
+   "likeness_to_the_real_vector": 0.0357,
+   "tokens_right_after_the_restart": 1.703,
+   "on_the_same_rounds": {
+    "rounds": 104,
+    "predicted": 2.019,
+    "real": 3.654,
+    "none": 1.423
+   }
+  },
+  {
+   "answers": 18,
+   "rounds": 4272,
+   "examples": 12451,
+   "steps": 534,
+   "loss_by_tokens": 3.1586,
+   "loss": 1.11225,
+   "likeness_to_the_real_vector": 0.0297,
+   "tokens_right_after_the_restart": 2.699,
+   "on_the_same_rounds": {
+    "rounds": 64,
+    "predicted": 2.094,
+    "real": 5.016,
+    "none": 1.766
+   }
+  },
+  {
+   "answers": 19,
+   "rounds": 4341,
+   "examples": 12682,
+   "steps": 542,
+   "loss_by_tokens": 5.147,
+   "loss": 1.14006,
+   "likeness_to_the_real_vector": 0.0414,
+   "tokens_right_after_the_restart": 0.406,
+   "on_the_same_rounds": {
+    "rounds": 17,
+    "predicted": 0.412,
+    "real": 1.882,
+    "none": 0.412
+   }
+  },
+  {
+   "answers": 20,
+   "rounds": 4941,
+   "examples": 14402,
+   "steps": 617,
+   "loss_by_tokens": 2.9959,
+   "loss": 1.07312,
+   "likeness_to_the_real_vector": 0.041,
+   "tokens_right_after_the_restart": 1.772,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 1.587,
+    "real": 3.533,
+    "none": 1.1
+   }
+  },
+  {
+   "answers": 21,
+   "rounds": 5085,
+   "examples": 14804,
+   "steps": 635,
+   "loss_by_tokens": 4.1994,
+   "loss": 1.06631,
+   "likeness_to_the_real_vector": 0.0442,
+   "tokens_right_after_the_restart": 0.771,
+   "on_the_same_rounds": {
+    "rounds": 36,
+    "predicted": 0.889,
+    "real": 1.861,
+    "none": 0.806
+   }
+  },
+  {
+   "answers": 22,
+   "rounds": 5149,
+   "examples": 14984,
+   "steps": 643,
+   "loss_by_tokens": 5.2848,
+   "loss": 1.10224,
+   "likeness_to_the_real_vector": 0.0431,
+   "tokens_right_after_the_restart": 0.672,
+   "on_the_same_rounds": {
+    "rounds": 16,
+    "predicted": 0.5,
+    "real": 0.875,
+    "none": 0.375
+   }
+  },
+  {
+   "answers": 23,
+   "rounds": 5749,
+   "examples": 16648,
+   "steps": 718,
+   "loss_by_tokens": 1.4498,
+   "loss": 1.01799,
+   "likeness_to_the_real_vector": 0.0476,
+   "tokens_right_after_the_restart": 7.085,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 7.247,
+    "real": 9.713,
+    "none": 3.807
+   }
+  },
+  {
+   "answers": 24,
+   "rounds": 5839,
+   "examples": 16885,
+   "steps": 729,
+   "loss_by_tokens": 4.388,
+   "loss": 1.0893,
+   "likeness_to_the_real_vector": 0.0407,
+   "tokens_right_after_the_restart": 0.811,
+   "on_the_same_rounds": {
+    "rounds": 22,
+    "predicted": 0.545,
+    "real": 1.409,
+    "none": 0.636
+   }
+  },
+  {
+   "answers": 25,
+   "rounds": 6439,
+   "examples": 18591,
+   "steps": 804,
+   "loss_by_tokens": 1.2151,
+   "loss": 1.01897,
+   "likeness_to_the_real_vector": 0.0631,
+   "tokens_right_after_the_restart": 7.367,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 7.347,
+    "real": 10.1,
+    "none": 4.92
+   }
+  },
+  {
+   "answers": 26,
+   "rounds": 6776,
+   "examples": 19602,
+   "steps": 847,
+   "loss_by_tokens": 2.4954,
+   "loss": 1.00201,
+   "likeness_to_the_real_vector": 0.0615,
+   "tokens_right_after_the_restart": 2.169,
+   "on_the_same_rounds": {
+    "rounds": 85,
+    "predicted": 2.506,
+    "real": 4.082,
+    "none": 1.882
+   }
+  },
+  {
+   "answers": 27,
+   "rounds": 6861,
+   "examples": 19856,
+   "steps": 857,
+   "loss_by_tokens": 4.6418,
+   "loss": 1.06161,
+   "likeness_to_the_real_vector": 0.0452,
+   "tokens_right_after_the_restart": 0.741,
+   "on_the_same_rounds": {
+    "rounds": 21,
+    "predicted": 0.429,
+    "real": 1.095,
+    "none": 0.429
+   }
+  },
+  {
+   "answers": 28,
+   "rounds": 7217,
+   "examples": 20901,
+   "steps": 902,
+   "loss_by_tokens": 2.4367,
+   "loss": 1.01815,
+   "likeness_to_the_real_vector": 0.0508,
+   "tokens_right_after_the_restart": 2.744,
+   "on_the_same_rounds": {
+    "rounds": 89,
+    "predicted": 2.742,
+    "real": 4.674,
+    "none": 2.202
+   }
+  },
+  {
+   "answers": 29,
+   "rounds": 7514,
+   "examples": 21720,
+   "steps": 939,
+   "loss_by_tokens": 2.3055,
+   "loss": 0.9969,
+   "likeness_to_the_real_vector": 0.0481,
+   "tokens_right_after_the_restart": 3.327,
+   "on_the_same_rounds": {
+    "rounds": 74,
+    "predicted": 3.459,
+    "real": 5.378,
+    "none": 2.419
+   }
+  },
+  {
+   "answers": 30,
+   "rounds": 7702,
+   "examples": 22251,
+   "steps": 962,
+   "loss_by_tokens": 2.4072,
+   "loss": 0.99781,
+   "likeness_to_the_real_vector": 0.0451,
+   "tokens_right_after_the_restart": 2.851,
+   "on_the_same_rounds": {
+    "rounds": 47,
+    "predicted": 2.553,
+    "real": 3.979,
+    "none": 1.511
+   }
+  },
+  {
+   "answers": 31,
+   "rounds": 7796,
+   "examples": 22520,
+   "steps": 974,
+   "loss_by_tokens": 4.4607,
+   "loss": 1.06333,
+   "likeness_to_the_real_vector": 0.053,
+   "tokens_right_after_the_restart": 0.894,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 0.792,
+    "real": 2.0,
+    "none": 0.458
+   }
+  },
+  {
+   "answers": 32,
+   "rounds": 7855,
+   "examples": 22671,
+   "steps": 981,
+   "loss_by_tokens": 4.599,
+   "loss": 1.02896,
+   "likeness_to_the_real_vector": 0.0599,
+   "tokens_right_after_the_restart": 0.78,
+   "on_the_same_rounds": {
+    "rounds": 14,
+    "predicted": 1.143,
+    "real": 1.143,
+    "none": 0.571
+   }
+  },
+  {
+   "answers": 33,
+   "rounds": 7960,
+   "examples": 22976,
+   "steps": 995,
+   "loss_by_tokens": 4.2841,
+   "loss": 1.05161,
+   "likeness_to_the_real_vector": 0.0505,
+   "tokens_right_after_the_restart": 0.829,
+   "on_the_same_rounds": {
+    "rounds": 27,
+    "predicted": 0.519,
+    "real": 1.741,
+    "none": 0.407
+   }
+  },
+  {
+   "answers": 34,
+   "rounds": 8027,
+   "examples": 23165,
+   "steps": 1003,
+   "loss_by_tokens": 4.8728,
+   "loss": 1.03677,
+   "likeness_to_the_real_vector": 0.0543,
+   "tokens_right_after_the_restart": 0.716,
+   "on_the_same_rounds": {
+    "rounds": 16,
+    "predicted": 0.875,
+    "real": 1.375,
+    "none": 0.125
+   }
+  },
+  {
+   "answers": 35,
+   "rounds": 8601,
+   "examples": 24829,
+   "steps": 1075,
+   "loss_by_tokens": 2.026,
+   "loss": 0.9722,
+   "likeness_to_the_real_vector": 0.0551,
+   "tokens_right_after_the_restart": 3.913,
+   "on_the_same_rounds": {
+    "rounds": 144,
+    "predicted": 3.667,
+    "real": 5.375,
+    "none": 2.438
+   }
+  },
+  {
+   "answers": 36,
+   "rounds": 8716,
+   "examples": 25164,
+   "steps": 1089,
+   "loss_by_tokens": 4.6049,
+   "loss": 1.00692,
+   "likeness_to_the_real_vector": 0.0595,
+   "tokens_right_after_the_restart": 0.539,
+   "on_the_same_rounds": {
+    "rounds": 29,
+    "predicted": 0.69,
+    "real": 1.138,
+    "none": 0.448
+   }
+  },
+  {
+   "answers": 37,
+   "rounds": 8725,
+   "examples": 25189,
+   "steps": 1090,
+   "loss_by_tokens": 4.5197,
+   "loss": 1.01395,
+   "likeness_to_the_real_vector": 0.0431,
+   "tokens_right_after_the_restart": 0.556,
+   "on_the_same_rounds": {
+    "rounds": 2,
+    "predicted": 0.0,
+    "real": 1.5,
+    "none": 0.0
+   }
+  },
+  {
+   "answers": 38,
+   "rounds": 8817,
+   "examples": 25460,
+   "steps": 1102,
+   "loss_by_tokens": 4.54,
+   "loss": 1.0225,
+   "likeness_to_the_real_vector": 0.056,
+   "tokens_right_after_the_restart": 0.826,
+   "on_the_same_rounds": {
+    "rounds": 23,
+    "predicted": 0.304,
+    "real": 1.348,
+    "none": 0.609
+   }
+  },
+  {
+   "answers": 39,
+   "rounds": 8977,
+   "examples": 25915,
+   "steps": 1122,
+   "loss_by_tokens": 2.8377,
+   "loss": 0.98435,
+   "likeness_to_the_real_vector": 0.0473,
+   "tokens_right_after_the_restart": 2.294,
+   "on_the_same_rounds": {
+    "rounds": 40,
+    "predicted": 1.925,
+    "real": 4.3,
+    "none": 1.4
+   }
+  },
+  {
+   "answers": 40,
+   "rounds": 9529,
+   "examples": 27499,
+   "steps": 1191,
+   "loss_by_tokens": 2.4302,
+   "loss": 0.94537,
+   "likeness_to_the_real_vector": 0.059,
+   "tokens_right_after_the_restart": 2.534,
+   "on_the_same_rounds": {
+    "rounds": 138,
+    "predicted": 2.739,
+    "real": 5.051,
+    "none": 1.464
+   }
+  },
+  {
+   "answers": 41,
+   "rounds": 9838,
+   "examples": 28402,
+   "steps": 1229,
+   "loss_by_tokens": 2.7422,
+   "loss": 0.95168,
+   "likeness_to_the_real_vector": 0.0582,
+   "tokens_right_after_the_restart": 2.453,
+   "on_the_same_rounds": {
+    "rounds": 77,
+    "predicted": 3.195,
+    "real": 5.052,
+    "none": 2.026
+   }
+  },
+  {
+   "answers": 42,
+   "rounds": 10438,
+   "examples": 30176,
+   "steps": 1304,
+   "loss_by_tokens": 2.6436,
+   "loss": 0.9467,
+   "likeness_to_the_real_vector": 0.0666,
+   "tokens_right_after_the_restart": 2.535,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 1.987,
+    "real": 3.607,
+    "none": 1.353
+   }
+  },
+  {
+   "answers": 43,
+   "rounds": 10560,
+   "examples": 30505,
+   "steps": 1320,
+   "loss_by_tokens": 2.2503,
+   "loss": 0.92948,
+   "likeness_to_the_real_vector": 0.0599,
+   "tokens_right_after_the_restart": 3.377,
+   "on_the_same_rounds": {
+    "rounds": 31,
+    "predicted": 2.226,
+    "real": 3.871,
+    "none": 1.097
+   }
+  },
+  {
+   "answers": 44,
+   "rounds": 10706,
+   "examples": 30956,
+   "steps": 1338,
+   "loss_by_tokens": 3.5719,
+   "loss": 0.96262,
+   "likeness_to_the_real_vector": 0.0592,
+   "tokens_right_after_the_restart": 1.562,
+   "on_the_same_rounds": {
+    "rounds": 36,
+    "predicted": 1.917,
+    "real": 2.694,
+    "none": 2.278
+   }
+  },
+  {
+   "answers": 45,
+   "rounds": 10946,
+   "examples": 31677,
+   "steps": 1368,
+   "loss_by_tokens": 2.7758,
+   "loss": 0.93044,
+   "likeness_to_the_real_vector": 0.0581,
+   "tokens_right_after_the_restart": 2.242,
+   "on_the_same_rounds": {
+    "rounds": 60,
+    "predicted": 2.2,
+    "real": 4.267,
+    "none": 1.767
+   }
+  },
+  {
+   "answers": 46,
+   "rounds": 11546,
+   "examples": 33399,
+   "steps": 1443,
+   "loss_by_tokens": 2.5653,
+   "loss": 0.91075,
+   "likeness_to_the_real_vector": 0.0626,
+   "tokens_right_after_the_restart": 2.583,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.807,
+    "real": 4.3,
+    "none": 1.98
+   }
+  },
+  {
+   "answers": 47,
+   "rounds": 12146,
+   "examples": 35104,
+   "steps": 1518,
+   "loss_by_tokens": 2.5321,
+   "loss": 0.89726,
+   "likeness_to_the_real_vector": 0.0686,
+   "tokens_right_after_the_restart": 2.478,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.547,
+    "real": 3.747,
+    "none": 1.707
+   }
+  },
+  {
+   "answers": 48,
+   "rounds": 12577,
+   "examples": 36274,
+   "steps": 1572,
+   "loss_by_tokens": 2.1656,
+   "loss": 0.88463,
+   "likeness_to_the_real_vector": 0.0663,
+   "tokens_right_after_the_restart": 3.093,
+   "on_the_same_rounds": {
+    "rounds": 108,
+    "predicted": 2.87,
+    "real": 4.833,
+    "none": 1.861
+   }
+  },
+  {
+   "answers": 49,
+   "rounds": 12777,
+   "examples": 36881,
+   "steps": 1597,
+   "loss_by_tokens": 2.6489,
+   "loss": 0.89106,
+   "likeness_to_the_real_vector": 0.0652,
+   "tokens_right_after_the_restart": 2.6,
+   "on_the_same_rounds": {
+    "rounds": 50,
+    "predicted": 1.98,
+    "real": 3.6,
+    "none": 1.18
+   }
+  },
+  {
+   "answers": 50,
+   "rounds": 13377,
+   "examples": 38656,
+   "steps": 1672,
+   "loss_by_tokens": 0.8779,
+   "loss": 0.86298,
+   "likeness_to_the_real_vector": 0.0596,
+   "tokens_right_after_the_restart": 9.405,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 9.113,
+    "real": 11.82,
+    "none": 5.533
+   }
+  },
+  {
+   "answers": 51,
+   "rounds": 13714,
+   "examples": 39657,
+   "steps": 1714,
+   "loss_by_tokens": 3.042,
+   "loss": 0.8836,
+   "likeness_to_the_real_vector": 0.0659,
+   "tokens_right_after_the_restart": 1.7,
+   "on_the_same_rounds": {
+    "rounds": 84,
+    "predicted": 1.976,
+    "real": 2.988,
+    "none": 1.048
+   }
+  },
+  {
+   "answers": 52,
+   "rounds": 13835,
+   "examples": 40017,
+   "steps": 1729,
+   "loss_by_tokens": 4.128,
+   "loss": 0.90704,
+   "likeness_to_the_real_vector": 0.0657,
+   "tokens_right_after_the_restart": 1.248,
+   "on_the_same_rounds": {
+    "rounds": 30,
+    "predicted": 0.867,
+    "real": 2.1,
+    "none": 0.5
+   }
+  },
+  {
+   "answers": 53,
+   "rounds": 13911,
+   "examples": 40236,
+   "steps": 1738,
+   "loss_by_tokens": 4.3596,
+   "loss": 0.89906,
+   "likeness_to_the_real_vector": 0.0588,
+   "tokens_right_after_the_restart": 0.645,
+   "on_the_same_rounds": {
+    "rounds": 19,
+    "predicted": 0.684,
+    "real": 1.263,
+    "none": 0.632
+   }
+  },
+  {
+   "answers": 54,
+   "rounds": 14215,
+   "examples": 41136,
+   "steps": 1776,
+   "loss_by_tokens": 2.5472,
+   "loss": 0.88266,
+   "likeness_to_the_real_vector": 0.0697,
+   "tokens_right_after_the_restart": 2.993,
+   "on_the_same_rounds": {
+    "rounds": 76,
+    "predicted": 3.132,
+    "real": 5.395,
+    "none": 1.987
+   }
+  },
+  {
+   "answers": 55,
+   "rounds": 14341,
+   "examples": 41504,
+   "steps": 1792,
+   "loss_by_tokens": 3.7943,
+   "loss": 0.89295,
+   "likeness_to_the_real_vector": 0.0676,
+   "tokens_right_after_the_restart": 1.532,
+   "on_the_same_rounds": {
+    "rounds": 32,
+    "predicted": 1.719,
+    "real": 2.156,
+    "none": 1.219
+   }
+  },
+  {
+   "answers": 56,
+   "rounds": 14941,
+   "examples": 43274,
+   "steps": 1867,
+   "loss_by_tokens": 0.2544,
+   "loss": 0.81477,
+   "likeness_to_the_real_vector": 0.0643,
+   "tokens_right_after_the_restart": 11.97,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 12.113,
+    "real": 13.873,
+    "none": 5.34
+   }
+  },
+  {
+   "answers": 57,
+   "rounds": 15195,
+   "examples": 44022,
+   "steps": 1899,
+   "loss_by_tokens": 2.3444,
+   "loss": 0.8324,
+   "likeness_to_the_real_vector": 0.0722,
+   "tokens_right_after_the_restart": 3.118,
+   "on_the_same_rounds": {
+    "rounds": 63,
+    "predicted": 2.492,
+    "real": 4.794,
+    "none": 1.73
+   }
+  },
+  {
+   "answers": 58,
+   "rounds": 15707,
+   "examples": 45466,
+   "steps": 1963,
+   "loss_by_tokens": 1.6997,
+   "loss": 0.81488,
+   "likeness_to_the_real_vector": 0.0706,
+   "tokens_right_after_the_restart": 4.381,
+   "on_the_same_rounds": {
+    "rounds": 128,
+    "predicted": 4.453,
+    "real": 6.492,
+    "none": 2.367
+   }
+  },
+  {
+   "answers": 59,
+   "rounds": 16186,
+   "examples": 46784,
+   "steps": 2023,
+   "loss_by_tokens": 2.9097,
+   "loss": 0.82314,
+   "likeness_to_the_real_vector": 0.0728,
+   "tokens_right_after_the_restart": 1.72,
+   "on_the_same_rounds": {
+    "rounds": 120,
+    "predicted": 1.617,
+    "real": 2.808,
+    "none": 1.175
+   }
+  },
+  {
+   "answers": 60,
+   "rounds": 16307,
+   "examples": 47125,
+   "steps": 2038,
+   "loss_by_tokens": 4.1911,
+   "loss": 0.85307,
+   "likeness_to_the_real_vector": 0.0711,
+   "tokens_right_after_the_restart": 0.917,
+   "on_the_same_rounds": {
+    "rounds": 30,
+    "predicted": 0.6,
+    "real": 1.7,
+    "none": 0.6
+   }
+  },
+  {
+   "answers": 61,
+   "rounds": 16907,
+   "examples": 48856,
+   "steps": 2113,
+   "loss_by_tokens": 0.4317,
+   "loss": 0.76313,
+   "likeness_to_the_real_vector": 0.0893,
+   "tokens_right_after_the_restart": 12.193,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 12.253,
+    "real": 13.187,
+    "none": 6.167
+   }
+  },
+  {
+   "answers": 62,
+   "rounds": 17287,
+   "examples": 49918,
+   "steps": 2160,
+   "loss_by_tokens": 2.3577,
+   "loss": 0.80983,
+   "likeness_to_the_real_vector": 0.0734,
+   "tokens_right_after_the_restart": 2.774,
+   "on_the_same_rounds": {
+    "rounds": 95,
+    "predicted": 2.495,
+    "real": 3.874,
+    "none": 1.747
+   }
+  },
+  {
+   "answers": 63,
+   "rounds": 17887,
+   "examples": 51572,
+   "steps": 2235,
+   "loss_by_tokens": 2.549,
+   "loss": 0.82406,
+   "likeness_to_the_real_vector": 0.0762,
+   "tokens_right_after_the_restart": 2.488,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.007,
+    "real": 3.433,
+    "none": 1.02
+   }
+  },
+  {
+   "answers": 64,
+   "rounds": 17926,
+   "examples": 51663,
+   "steps": 2240,
+   "loss_by_tokens": 4.3051,
+   "loss": 0.87064,
+   "likeness_to_the_real_vector": 0.0748,
+   "tokens_right_after_the_restart": 1.077,
+   "on_the_same_rounds": {
+    "rounds": 10,
+    "predicted": 1.4,
+    "real": 1.7,
+    "none": 0.9
+   }
+  },
+  {
+   "answers": 65,
+   "rounds": 17968,
+   "examples": 51778,
+   "steps": 2246,
+   "loss_by_tokens": 4.7358,
+   "loss": 0.8396,
+   "likeness_to_the_real_vector": 0.0708,
+   "tokens_right_after_the_restart": 0.952,
+   "on_the_same_rounds": {
+    "rounds": 11,
+    "predicted": 1.182,
+    "real": 1.455,
+    "none": 0.818
+   }
+  },
+  {
+   "answers": 66,
+   "rounds": 18270,
+   "examples": 52627,
+   "steps": 2283,
+   "loss_by_tokens": 1.6848,
+   "loss": 0.81139,
+   "likeness_to_the_real_vector": 0.0738,
+   "tokens_right_after_the_restart": 4.57,
+   "on_the_same_rounds": {
+    "rounds": 75,
+    "predicted": 4.147,
+    "real": 6.067,
+    "none": 2.493
+   }
+  },
+  {
+   "answers": 67,
+   "rounds": 18323,
+   "examples": 52796,
+   "steps": 2290,
+   "loss_by_tokens": 4.9412,
+   "loss": 0.81707,
+   "likeness_to_the_real_vector": 0.0763,
+   "tokens_right_after_the_restart": 0.83,
+   "on_the_same_rounds": {
+    "rounds": 13,
+    "predicted": 1.308,
+    "real": 1.462,
+    "none": 0.923
+   }
+  },
+  {
+   "answers": 68,
+   "rounds": 18638,
+   "examples": 53688,
+   "steps": 2329,
+   "loss_by_tokens": 2.4099,
+   "loss": 0.81037,
+   "likeness_to_the_real_vector": 0.0713,
+   "tokens_right_after_the_restart": 2.892,
+   "on_the_same_rounds": {
+    "rounds": 79,
+    "predicted": 3.291,
+    "real": 5.076,
+    "none": 2.329
+   }
+  },
+  {
+   "answers": 69,
+   "rounds": 18681,
+   "examples": 53799,
+   "steps": 2335,
+   "loss_by_tokens": 4.3171,
+   "loss": 0.8557,
+   "likeness_to_the_real_vector": 0.0649,
+   "tokens_right_after_the_restart": 0.674,
+   "on_the_same_rounds": {
+    "rounds": 11,
+    "predicted": 0.818,
+    "real": 1.273,
+    "none": 0.545
+   }
+  },
+  {
+   "answers": 70,
+   "rounds": 18903,
+   "examples": 54437,
+   "steps": 2362,
+   "loss_by_tokens": 2.3577,
+   "loss": 0.79685,
+   "likeness_to_the_real_vector": 0.0725,
+   "tokens_right_after_the_restart": 2.896,
+   "on_the_same_rounds": {
+    "rounds": 55,
+    "predicted": 2.927,
+    "real": 4.091,
+    "none": 1.4
+   }
+  },
+  {
+   "answers": 71,
+   "rounds": 19100,
+   "examples": 54973,
+   "steps": 2387,
+   "loss_by_tokens": 2.7005,
+   "loss": 0.80745,
+   "likeness_to_the_real_vector": 0.0684,
+   "tokens_right_after_the_restart": 2.421,
+   "on_the_same_rounds": {
+    "rounds": 50,
+    "predicted": 2.54,
+    "real": 4.14,
+    "none": 0.96
+   }
+  },
+  {
+   "answers": 72,
+   "rounds": 19635,
+   "examples": 56527,
+   "steps": 2454,
+   "loss_by_tokens": 2.2448,
+   "loss": 0.79031,
+   "likeness_to_the_real_vector": 0.0765,
+   "tokens_right_after_the_restart": 3.462,
+   "on_the_same_rounds": {
+    "rounds": 133,
+    "predicted": 3.248,
+    "real": 4.699,
+    "none": 2.353
+   }
+  },
+  {
+   "answers": 73,
+   "rounds": 19720,
+   "examples": 56771,
+   "steps": 2465,
+   "loss_by_tokens": 2.2059,
+   "loss": 0.80967,
+   "likeness_to_the_real_vector": 0.0644,
+   "tokens_right_after_the_restart": 4.835,
+   "on_the_same_rounds": {
+    "rounds": 22,
+    "predicted": 4.909,
+    "real": 5.227,
+    "none": 3.273
+   }
+  },
+  {
+   "answers": 74,
+   "rounds": 20320,
+   "examples": 58512,
+   "steps": 2540,
+   "loss_by_tokens": 2.3385,
+   "loss": 0.78972,
+   "likeness_to_the_real_vector": 0.0846,
+   "tokens_right_after_the_restart": 2.845,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.48,
+    "real": 3.893,
+    "none": 1.32
+   }
+  },
+  {
+   "answers": 75,
+   "rounds": 20920,
+   "examples": 60236,
+   "steps": 2615,
+   "loss_by_tokens": 2.6916,
+   "loss": 0.76717,
+   "likeness_to_the_real_vector": 0.089,
+   "tokens_right_after_the_restart": 2.483,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.753,
+    "real": 4.38,
+    "none": 1.887
+   }
+  },
+  {
+   "answers": 76,
+   "rounds": 21008,
+   "examples": 60440,
+   "steps": 2626,
+   "loss_by_tokens": 4.3057,
+   "loss": 0.82985,
+   "likeness_to_the_real_vector": 0.0699,
+   "tokens_right_after_the_restart": 0.886,
+   "on_the_same_rounds": {
+    "rounds": 22,
+    "predicted": 0.773,
+    "real": 1.136,
+    "none": 0.273
+   }
+  },
+  {
+   "answers": 77,
+   "rounds": 21422,
+   "examples": 61606,
+   "steps": 2677,
+   "loss_by_tokens": 2.2757,
+   "loss": 0.76864,
+   "likeness_to_the_real_vector": 0.0818,
+   "tokens_right_after_the_restart": 3.126,
+   "on_the_same_rounds": {
+    "rounds": 103,
+    "predicted": 3.709,
+    "real": 5.165,
+    "none": 2.165
+   }
+  },
+  {
+   "answers": 78,
+   "rounds": 21702,
+   "examples": 62422,
+   "steps": 2712,
+   "loss_by_tokens": 2.7021,
+   "loss": 0.7672,
+   "likeness_to_the_real_vector": 0.0818,
+   "tokens_right_after_the_restart": 2.264,
+   "on_the_same_rounds": {
+    "rounds": 70,
+    "predicted": 2.014,
+    "real": 3.114,
+    "none": 1.457
+   }
+  },
+  {
+   "answers": 79,
+   "rounds": 22040,
+   "examples": 63355,
+   "steps": 2755,
+   "loss_by_tokens": 2.3517,
+   "loss": 0.7459,
+   "likeness_to_the_real_vector": 0.0832,
+   "tokens_right_after_the_restart": 2.385,
+   "on_the_same_rounds": {
+    "rounds": 85,
+    "predicted": 2.494,
+    "real": 2.988,
+    "none": 1.259
+   }
+  },
+  {
+   "answers": 80,
+   "rounds": 22058,
+   "examples": 63416,
+   "steps": 2757,
+   "loss_by_tokens": 4.6225,
+   "loss": 0.82447,
+   "likeness_to_the_real_vector": 0.0671,
+   "tokens_right_after_the_restart": 1.278,
+   "on_the_same_rounds": {
+    "rounds": 4,
+    "predicted": 0.25,
+    "real": 1.0,
+    "none": 0.25
+   }
+  },
+  {
+   "answers": 81,
+   "rounds": 22278,
+   "examples": 64064,
+   "steps": 2784,
+   "loss_by_tokens": 2.2271,
+   "loss": 0.75867,
+   "likeness_to_the_real_vector": 0.0789,
+   "tokens_right_after_the_restart": 3.314,
+   "on_the_same_rounds": {
+    "rounds": 55,
+    "predicted": 4.018,
+    "real": 4.891,
+    "none": 1.564
+   }
+  },
+  {
+   "answers": 82,
+   "rounds": 22820,
+   "examples": 65677,
+   "steps": 2852,
+   "loss_by_tokens": 2.3552,
+   "loss": 0.7552,
+   "likeness_to_the_real_vector": 0.0927,
+   "tokens_right_after_the_restart": 2.703,
+   "on_the_same_rounds": {
+    "rounds": 136,
+    "predicted": 2.529,
+    "real": 4.081,
+    "none": 1.713
+   }
+  },
+  {
+   "answers": 83,
+   "rounds": 22918,
+   "examples": 65963,
+   "steps": 2864,
+   "loss_by_tokens": 2.4754,
+   "loss": 0.76314,
+   "likeness_to_the_real_vector": 0.0797,
+   "tokens_right_after_the_restart": 2.918,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 3.292,
+    "real": 5.958,
+    "none": 2.625
+   }
+  },
+  {
+   "answers": 84,
+   "rounds": 23387,
+   "examples": 67324,
+   "steps": 2923,
+   "loss_by_tokens": 1.9855,
+   "loss": 0.74145,
+   "likeness_to_the_real_vector": 0.0892,
+   "tokens_right_after_the_restart": 4.33,
+   "on_the_same_rounds": {
+    "rounds": 117,
+    "predicted": 3.735,
+    "real": 5.641,
+    "none": 2.829
+   }
+  },
+  {
+   "answers": 85,
+   "rounds": 23881,
+   "examples": 68706,
+   "steps": 2985,
+   "loss_by_tokens": 2.1555,
+   "loss": 0.7363,
+   "likeness_to_the_real_vector": 0.091,
+   "tokens_right_after_the_restart": 3.569,
+   "on_the_same_rounds": {
+    "rounds": 124,
+    "predicted": 3.234,
+    "real": 5.21,
+    "none": 2.137
+   }
+  },
+  {
+   "answers": 86,
+   "rounds": 24249,
+   "examples": 69760,
+   "steps": 3031,
+   "loss_by_tokens": 2.5122,
+   "loss": 0.75014,
+   "likeness_to_the_real_vector": 0.0892,
+   "tokens_right_after_the_restart": 3.109,
+   "on_the_same_rounds": {
+    "rounds": 92,
+    "predicted": 3.88,
+    "real": 5.457,
+    "none": 2.641
+   }
+  },
+  {
+   "answers": 87,
+   "rounds": 24302,
+   "examples": 69909,
+   "steps": 3037,
+   "loss_by_tokens": 3.1791,
+   "loss": 0.77476,
+   "likeness_to_the_real_vector": 0.0779,
+   "tokens_right_after_the_restart": 3.113,
+   "on_the_same_rounds": {
+    "rounds": 13,
+    "predicted": 2.615,
+    "real": 3.846,
+    "none": 1.692
+   }
+  },
+  {
+   "answers": 88,
+   "rounds": 24317,
+   "examples": 69957,
+   "steps": 3039,
+   "loss_by_tokens": 4.4587,
+   "loss": 0.75713,
+   "likeness_to_the_real_vector": 0.0754,
+   "tokens_right_after_the_restart": 0.667,
+   "on_the_same_rounds": {
+    "rounds": 4,
+    "predicted": 0.0,
+    "real": 0.0,
+    "none": 0.0
+   }
+  },
+  {
+   "answers": 89,
+   "rounds": 24412,
+   "examples": 70229,
+   "steps": 3051,
+   "loss_by_tokens": 4.4563,
+   "loss": 0.77509,
+   "likeness_to_the_real_vector": 0.076,
+   "tokens_right_after_the_restart": 0.642,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 0.583,
+    "real": 2.0,
+    "none": 0.625
+   }
+  },
+  {
+   "answers": 90,
+   "rounds": 24537,
+   "examples": 70624,
+   "steps": 3067,
+   "loss_by_tokens": 3.4608,
+   "loss": 0.75735,
+   "likeness_to_the_real_vector": 0.081,
+   "tokens_right_after_the_restart": 1.928,
+   "on_the_same_rounds": {
+    "rounds": 31,
+    "predicted": 1.613,
+    "real": 2.774,
+    "none": 1.161
+   }
+  },
+  {
+   "answers": 91,
+   "rounds": 24788,
+   "examples": 71328,
+   "steps": 3098,
+   "loss_by_tokens": 2.0494,
+   "loss": 0.73989,
+   "likeness_to_the_real_vector": 0.0743,
+   "tokens_right_after_the_restart": 3.765,
+   "on_the_same_rounds": {
+    "rounds": 63,
+    "predicted": 3.825,
+    "real": 6.302,
+    "none": 2.667
+   }
+  },
+  {
+   "answers": 92,
+   "rounds": 24891,
+   "examples": 71616,
+   "steps": 3111,
+   "loss_by_tokens": 4.4009,
+   "loss": 0.81292,
+   "likeness_to_the_real_vector": 0.0781,
+   "tokens_right_after_the_restart": 0.806,
+   "on_the_same_rounds": {
+    "rounds": 25,
+    "predicted": 0.96,
+    "real": 1.6,
+    "none": 0.52
+   }
+  },
+  {
+   "answers": 93,
+   "rounds": 25200,
+   "examples": 72555,
+   "steps": 3150,
+   "loss_by_tokens": 1.8446,
+   "loss": 0.73898,
+   "likeness_to_the_real_vector": 0.0849,
+   "tokens_right_after_the_restart": 4.197,
+   "on_the_same_rounds": {
+    "rounds": 78,
+    "predicted": 3.333,
+    "real": 5.423,
+    "none": 2.0
+   }
+  },
+  {
+   "answers": 94,
+   "rounds": 25755,
+   "examples": 74094,
+   "steps": 3219,
+   "loss_by_tokens": 2.6044,
+   "loss": 0.73479,
+   "likeness_to_the_real_vector": 0.0791,
+   "tokens_right_after_the_restart": 2.303,
+   "on_the_same_rounds": {
+    "rounds": 138,
+    "predicted": 2.507,
+    "real": 3.493,
+    "none": 1.674
+   }
+  },
+  {
+   "answers": 95,
+   "rounds": 26026,
+   "examples": 74867,
+   "steps": 3253,
+   "loss_by_tokens": 2.3486,
+   "loss": 0.71918,
+   "likeness_to_the_real_vector": 0.0916,
+   "tokens_right_after_the_restart": 2.867,
+   "on_the_same_rounds": {
+    "rounds": 68,
+    "predicted": 2.985,
+    "real": 4.794,
+    "none": 1.515
+   }
+  },
+  {
+   "answers": 96,
+   "rounds": 26132,
+   "examples": 75152,
+   "steps": 3266,
+   "loss_by_tokens": 5.3189,
+   "loss": 0.75374,
+   "likeness_to_the_real_vector": 0.0845,
+   "tokens_right_after_the_restart": 0.434,
+   "on_the_same_rounds": {
+    "rounds": 27,
+    "predicted": 0.407,
+    "real": 0.704,
+    "none": 0.296
+   }
+  },
+  {
+   "answers": 97,
+   "rounds": 26157,
+   "examples": 75231,
+   "steps": 3269,
+   "loss_by_tokens": 3.9659,
+   "loss": 0.78355,
+   "likeness_to_the_real_vector": 0.0689,
+   "tokens_right_after_the_restart": 1.16,
+   "on_the_same_rounds": {
+    "rounds": 6,
+    "predicted": 0.5,
+    "real": 0.667,
+    "none": 0.167
+   }
+  },
+  {
+   "answers": 98,
+   "rounds": 26230,
+   "examples": 75424,
+   "steps": 3278,
+   "loss_by_tokens": 4.0285,
+   "loss": 0.77705,
+   "likeness_to_the_real_vector": 0.0736,
+   "tokens_right_after_the_restart": 1.123,
+   "on_the_same_rounds": {
+    "rounds": 18,
+    "predicted": 1.333,
+    "real": 2.667,
+    "none": 0.333
+   }
+  },
+  {
+   "answers": 99,
+   "rounds": 26360,
+   "examples": 75803,
+   "steps": 3295,
+   "loss_by_tokens": 4.2809,
+   "loss": 0.74743,
+   "likeness_to_the_real_vector": 0.0762,
+   "tokens_right_after_the_restart": 1.1,
+   "on_the_same_rounds": {
+    "rounds": 33,
+    "predicted": 1.273,
+    "real": 2.242,
+    "none": 0.606
+   }
+  },
+  {
+   "answers": 100,
+   "rounds": 26412,
+   "examples": 75972,
+   "steps": 3301,
+   "loss_by_tokens": 4.8402,
+   "loss": 0.77587,
+   "likeness_to_the_real_vector": 0.0762,
+   "tokens_right_after_the_restart": 0.423,
+   "on_the_same_rounds": {
+    "rounds": 13,
+    "predicted": 0.615,
+    "real": 1.462,
+    "none": 0.231
+   }
+  },
+  {
+   "answers": 101,
+   "rounds": 26662,
+   "examples": 76680,
+   "steps": 3332,
+   "loss_by_tokens": 2.3541,
+   "loss": 0.7242,
+   "likeness_to_the_real_vector": 0.0825,
+   "tokens_right_after_the_restart": 2.588,
+   "on_the_same_rounds": {
+    "rounds": 62,
+    "predicted": 3.452,
+    "real": 4.968,
+    "none": 2.323
+   }
+  },
+  {
+   "answers": 102,
+   "rounds": 27262,
+   "examples": 78419,
+   "steps": 3407,
+   "loss_by_tokens": 0.3703,
+   "loss": 0.67796,
+   "likeness_to_the_real_vector": 0.1005,
+   "tokens_right_after_the_restart": 11.66,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 11.293,
+    "real": 12.4,
+    "none": 6.133
+   }
+  },
+  {
+   "answers": 103,
+   "rounds": 27415,
+   "examples": 78874,
+   "steps": 3426,
+   "loss_by_tokens": 4.0996,
+   "loss": 0.7627,
+   "likeness_to_the_real_vector": 0.0807,
+   "tokens_right_after_the_restart": 1.235,
+   "on_the_same_rounds": {
+    "rounds": 38,
+    "predicted": 1.079,
+    "real": 2.789,
+    "none": 0.842
+   }
+  },
+  {
+   "answers": 104,
+   "rounds": 28015,
+   "examples": 80640,
+   "steps": 3501,
+   "loss_by_tokens": 1.9291,
+   "loss": 0.70016,
+   "likeness_to_the_real_vector": 0.0919,
+   "tokens_right_after_the_restart": 4.603,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 4.827,
+    "real": 6.42,
+    "none": 3.4
+   }
+  },
+  {
+   "answers": 105,
+   "rounds": 28084,
+   "examples": 80825,
+   "steps": 3510,
+   "loss_by_tokens": 2.5177,
+   "loss": 0.71503,
+   "likeness_to_the_real_vector": 0.0648,
+   "tokens_right_after_the_restart": 2.928,
+   "on_the_same_rounds": {
+    "rounds": 18,
+    "predicted": 2.889,
+    "real": 5.444,
+    "none": 2.556
+   }
+  },
+  {
+   "answers": 106,
+   "rounds": 28684,
+   "examples": 82538,
+   "steps": 3585,
+   "loss_by_tokens": 2.4648,
+   "loss": 0.69258,
+   "likeness_to_the_real_vector": 0.0946,
+   "tokens_right_after_the_restart": 2.385,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.433,
+    "real": 3.607,
+    "none": 1.113
+   }
+  },
+  {
+   "answers": 107,
+   "rounds": 28796,
+   "examples": 82861,
+   "steps": 3599,
+   "loss_by_tokens": 4.7001,
+   "loss": 0.7447,
+   "likeness_to_the_real_vector": 0.0829,
+   "tokens_right_after_the_restart": 0.67,
+   "on_the_same_rounds": {
+    "rounds": 28,
+    "predicted": 0.714,
+    "real": 1.393,
+    "none": 0.321
+   }
+  },
+  {
+   "answers": 108,
+   "rounds": 29349,
+   "examples": 84522,
+   "steps": 3668,
+   "loss_by_tokens": 2.4245,
+   "loss": 0.72012,
+   "likeness_to_the_real_vector": 0.0905,
+   "tokens_right_after_the_restart": 3.043,
+   "on_the_same_rounds": {
+    "rounds": 138,
+    "predicted": 3.275,
+    "real": 4.594,
+    "none": 1.877
+   }
+  },
+  {
+   "answers": 109,
+   "rounds": 29478,
+   "examples": 84878,
+   "steps": 3684,
+   "loss_by_tokens": 4.6635,
+   "loss": 0.72926,
+   "likeness_to_the_real_vector": 0.0851,
+   "tokens_right_after_the_restart": 0.791,
+   "on_the_same_rounds": {
+    "rounds": 32,
+    "predicted": 0.75,
+    "real": 1.344,
+    "none": 0.344
+   }
+  },
+  {
+   "answers": 110,
+   "rounds": 29561,
+   "examples": 85131,
+   "steps": 3695,
+   "loss_by_tokens": 3.8804,
+   "loss": 0.71221,
+   "likeness_to_the_real_vector": 0.085,
+   "tokens_right_after_the_restart": 1.06,
+   "on_the_same_rounds": {
+    "rounds": 21,
+    "predicted": 0.476,
+    "real": 1.905,
+    "none": 0.143
+   }
+  },
+  {
+   "answers": 111,
+   "rounds": 29901,
+   "examples": 86058,
+   "steps": 3737,
+   "loss_by_tokens": 2.0654,
+   "loss": 0.71054,
+   "likeness_to_the_real_vector": 0.093,
+   "tokens_right_after_the_restart": 3.618,
+   "on_the_same_rounds": {
+    "rounds": 85,
+    "predicted": 3.4,
+    "real": 5.306,
+    "none": 2.212
+   }
+  },
+  {
+   "answers": 112,
+   "rounds": 30134,
+   "examples": 86690,
+   "steps": 3766,
+   "loss_by_tokens": 1.9031,
+   "loss": 0.70066,
+   "likeness_to_the_real_vector": 0.0949,
+   "tokens_right_after_the_restart": 3.768,
+   "on_the_same_rounds": {
+    "rounds": 58,
+    "predicted": 3.638,
+    "real": 4.672,
+    "none": 2.224
+   }
+  },
+  {
+   "answers": 113,
+   "rounds": 30336,
+   "examples": 87188,
+   "steps": 3792,
+   "loss_by_tokens": 2.133,
+   "loss": 0.70588,
+   "likeness_to_the_real_vector": 0.0891,
+   "tokens_right_after_the_restart": 3.861,
+   "on_the_same_rounds": {
+    "rounds": 51,
+    "predicted": 4.078,
+    "real": 5.49,
+    "none": 2.647
+   }
+  },
+  {
+   "answers": 114,
+   "rounds": 30734,
+   "examples": 88351,
+   "steps": 3841,
+   "loss_by_tokens": 1.9833,
+   "loss": 0.70896,
+   "likeness_to_the_real_vector": 0.0909,
+   "tokens_right_after_the_restart": 3.666,
+   "on_the_same_rounds": {
+    "rounds": 99,
+    "predicted": 3.838,
+    "real": 5.131,
+    "none": 2.475
+   }
+  },
+  {
+   "answers": 115,
+   "rounds": 30830,
+   "examples": 88662,
+   "steps": 3853,
+   "loss_by_tokens": 4.6004,
+   "loss": 0.74966,
+   "likeness_to_the_real_vector": 0.0787,
+   "tokens_right_after_the_restart": 0.604,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 0.792,
+    "real": 1.333,
+    "none": 0.583
+   }
+  },
+  {
+   "answers": 116,
+   "rounds": 30879,
+   "examples": 88828,
+   "steps": 3859,
+   "loss_by_tokens": 4.504,
+   "loss": 0.72089,
+   "likeness_to_the_real_vector": 0.0901,
+   "tokens_right_after_the_restart": 1.082,
+   "on_the_same_rounds": {
+    "rounds": 12,
+    "predicted": 0.75,
+    "real": 1.167,
+    "none": 0.167
+   }
+  },
+  {
+   "answers": 117,
+   "rounds": 31146,
+   "examples": 89565,
+   "steps": 3893,
+   "loss_by_tokens": 1.8638,
+   "loss": 0.70593,
+   "likeness_to_the_real_vector": 0.093,
+   "tokens_right_after_the_restart": 4.704,
+   "on_the_same_rounds": {
+    "rounds": 67,
+    "predicted": 4.433,
+    "real": 6.149,
+    "none": 3.104
+   }
+  },
+  {
+   "answers": 118,
+   "rounds": 31236,
+   "examples": 89844,
+   "steps": 3904,
+   "loss_by_tokens": 4.3754,
+   "loss": 0.70948,
+   "likeness_to_the_real_vector": 0.0801,
+   "tokens_right_after_the_restart": 0.689,
+   "on_the_same_rounds": {
+    "rounds": 23,
+    "predicted": 0.217,
+    "real": 1.565,
+    "none": 0.217
+   }
+  },
+  {
+   "answers": 119,
+   "rounds": 31650,
+   "examples": 91059,
+   "steps": 3956,
+   "loss_by_tokens": 1.9541,
+   "loss": 0.71484,
+   "likeness_to_the_real_vector": 0.0864,
+   "tokens_right_after_the_restart": 4.036,
+   "on_the_same_rounds": {
+    "rounds": 103,
+    "predicted": 4.223,
+    "real": 5.689,
+    "none": 3.049
+   }
+  },
+  {
+   "answers": 120,
+   "rounds": 32250,
+   "examples": 92752,
+   "steps": 4031,
+   "loss_by_tokens": 2.028,
+   "loss": 0.68705,
+   "likeness_to_the_real_vector": 0.1004,
+   "tokens_right_after_the_restart": 3.91,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 4.507,
+    "real": 5.993,
+    "none": 3.36
+   }
+  },
+  {
+   "answers": 121,
+   "rounds": 32413,
+   "examples": 93237,
+   "steps": 4051,
+   "loss_by_tokens": 2.1941,
+   "loss": 0.69055,
+   "likeness_to_the_real_vector": 0.0887,
+   "tokens_right_after_the_restart": 3.294,
+   "on_the_same_rounds": {
+    "rounds": 41,
+    "predicted": 2.976,
+    "real": 4.707,
+    "none": 1.22
+   }
+  },
+  {
+   "answers": 122,
+   "rounds": 32675,
+   "examples": 93994,
+   "steps": 4084,
+   "loss_by_tokens": 2.0721,
+   "loss": 0.70736,
+   "likeness_to_the_real_vector": 0.0945,
+   "tokens_right_after_the_restart": 3.855,
+   "on_the_same_rounds": {
+    "rounds": 65,
+    "predicted": 4.4,
+    "real": 5.523,
+    "none": 2.169
+   }
+  },
+  {
+   "answers": 123,
+   "rounds": 32919,
+   "examples": 94674,
+   "steps": 4114,
+   "loss_by_tokens": 2.0834,
+   "loss": 0.67463,
+   "likeness_to_the_real_vector": 0.0919,
+   "tokens_right_after_the_restart": 4.352,
+   "on_the_same_rounds": {
+    "rounds": 61,
+    "predicted": 4.197,
+    "real": 5.754,
+    "none": 2.475
+   }
+  },
+  {
+   "answers": 124,
+   "rounds": 33012,
+   "examples": 94964,
+   "steps": 4126,
+   "loss_by_tokens": 4.4329,
+   "loss": 0.71027,
+   "likeness_to_the_real_vector": 0.0877,
+   "tokens_right_after_the_restart": 0.946,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 0.667,
+    "real": 1.542,
+    "none": 0.208
+   }
+  },
+  {
+   "answers": 125,
+   "rounds": 33227,
+   "examples": 95591,
+   "steps": 4153,
+   "loss_by_tokens": 2.0386,
+   "loss": 0.68724,
+   "likeness_to_the_real_vector": 0.0901,
+   "tokens_right_after_the_restart": 3.865,
+   "on_the_same_rounds": {
+    "rounds": 53,
+    "predicted": 3.585,
+    "real": 5.604,
+    "none": 1.792
+   }
+  },
+  {
+   "answers": 126,
+   "rounds": 33386,
+   "examples": 96020,
+   "steps": 4173,
+   "loss_by_tokens": 2.3344,
+   "loss": 0.67704,
+   "likeness_to_the_real_vector": 0.0886,
+   "tokens_right_after_the_restart": 2.912,
+   "on_the_same_rounds": {
+    "rounds": 40,
+    "predicted": 2.425,
+    "real": 3.675,
+    "none": 1.125
+   }
+  },
+  {
+   "answers": 127,
+   "rounds": 33926,
+   "examples": 97564,
+   "steps": 4240,
+   "loss_by_tokens": 1.774,
+   "loss": 0.65072,
+   "likeness_to_the_real_vector": 0.1084,
+   "tokens_right_after_the_restart": 4.826,
+   "on_the_same_rounds": {
+    "rounds": 135,
+    "predicted": 4.504,
+    "real": 5.407,
+    "none": 2.741
+   }
+  },
+  {
+   "answers": 128,
+   "rounds": 34500,
+   "examples": 99193,
+   "steps": 4312,
+   "loss_by_tokens": 2.4264,
+   "loss": 0.66513,
+   "likeness_to_the_real_vector": 0.0966,
+   "tokens_right_after_the_restart": 2.699,
+   "on_the_same_rounds": {
+    "rounds": 144,
+    "predicted": 2.59,
+    "real": 3.889,
+    "none": 1.729
+   }
+  },
+  {
+   "answers": 129,
+   "rounds": 34565,
+   "examples": 99392,
+   "steps": 4320,
+   "loss_by_tokens": 4.1187,
+   "loss": 0.70696,
+   "likeness_to_the_real_vector": 0.0786,
+   "tokens_right_after_the_restart": 1.015,
+   "on_the_same_rounds": {
+    "rounds": 16,
+    "predicted": 0.625,
+    "real": 1.688,
+    "none": 0.375
+   }
+  },
+  {
+   "answers": 130,
+   "rounds": 35165,
+   "examples": 101119,
+   "steps": 4395,
+   "loss_by_tokens": 2.1278,
+   "loss": 0.66609,
+   "likeness_to_the_real_vector": 0.1098,
+   "tokens_right_after_the_restart": 2.787,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.047,
+    "real": 4.06,
+    "none": 1.887
+   }
+  },
+  {
+   "answers": 131,
+   "rounds": 35253,
+   "examples": 101330,
+   "steps": 4406,
+   "loss_by_tokens": 4.092,
+   "loss": 0.71542,
+   "likeness_to_the_real_vector": 0.0886,
+   "tokens_right_after_the_restart": 0.909,
+   "on_the_same_rounds": {
+    "rounds": 22,
+    "predicted": 0.727,
+    "real": 1.5,
+    "none": 0.591
+   }
+  },
+  {
+   "answers": 132,
+   "rounds": 35703,
+   "examples": 102584,
+   "steps": 4462,
+   "loss_by_tokens": 2.1578,
+   "loss": 0.68428,
+   "likeness_to_the_real_vector": 0.1009,
+   "tokens_right_after_the_restart": 3.351,
+   "on_the_same_rounds": {
+    "rounds": 112,
+    "predicted": 3.384,
+    "real": 4.714,
+    "none": 2.116
+   }
+  },
+  {
+   "answers": 133,
+   "rounds": 35862,
+   "examples": 103044,
+   "steps": 4482,
+   "loss_by_tokens": 3.0704,
+   "loss": 0.70901,
+   "likeness_to_the_real_vector": 0.0853,
+   "tokens_right_after_the_restart": 2.459,
+   "on_the_same_rounds": {
+    "rounds": 40,
+    "predicted": 2.75,
+    "real": 3.25,
+    "none": 1.7
+   }
+  },
+  {
+   "answers": 134,
+   "rounds": 36073,
+   "examples": 103627,
+   "steps": 4509,
+   "loss_by_tokens": 1.9901,
+   "loss": 0.67663,
+   "likeness_to_the_real_vector": 0.0967,
+   "tokens_right_after_the_restart": 3.972,
+   "on_the_same_rounds": {
+    "rounds": 53,
+    "predicted": 3.906,
+    "real": 5.075,
+    "none": 2.604
+   }
+  },
+  {
+   "answers": 135,
+   "rounds": 36673,
+   "examples": 105316,
+   "steps": 4584,
+   "loss_by_tokens": 0.9987,
+   "loss": 0.63248,
+   "likeness_to_the_real_vector": 0.1079,
+   "tokens_right_after_the_restart": 8.368,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 8.68,
+    "real": 10.133,
+    "none": 5.12
+   }
+  },
+  {
+   "answers": 136,
+   "rounds": 37097,
+   "examples": 106530,
+   "steps": 4637,
+   "loss_by_tokens": 2.4029,
+   "loss": 0.67798,
+   "likeness_to_the_real_vector": 0.0939,
+   "tokens_right_after_the_restart": 2.917,
+   "on_the_same_rounds": {
+    "rounds": 106,
+    "predicted": 3.283,
+    "real": 4.783,
+    "none": 1.83
+   }
+  },
+  {
+   "answers": 137,
+   "rounds": 37135,
+   "examples": 106632,
+   "steps": 4641,
+   "loss_by_tokens": 4.2271,
+   "loss": 0.72453,
+   "likeness_to_the_real_vector": 0.0904,
+   "tokens_right_after_the_restart": 1.316,
+   "on_the_same_rounds": {
+    "rounds": 9,
+    "predicted": 0.333,
+    "real": 0.778,
+    "none": 0.222
+   }
+  },
+  {
+   "answers": 138,
+   "rounds": 37216,
+   "examples": 106857,
+   "steps": 4652,
+   "loss_by_tokens": 3.6876,
+   "loss": 0.66652,
+   "likeness_to_the_real_vector": 0.0887,
+   "tokens_right_after_the_restart": 1.148,
+   "on_the_same_rounds": {
+    "rounds": 21,
+    "predicted": 0.952,
+    "real": 1.571,
+    "none": 0.762
+   }
+  },
+  {
+   "answers": 139,
+   "rounds": 37412,
+   "examples": 107413,
+   "steps": 4676,
+   "loss_by_tokens": 2.0867,
+   "loss": 0.67027,
+   "likeness_to_the_real_vector": 0.0908,
+   "tokens_right_after_the_restart": 3.913,
+   "on_the_same_rounds": {
+    "rounds": 49,
+    "predicted": 5.041,
+    "real": 5.735,
+    "none": 2.776
+   }
+  },
+  {
+   "answers": 140,
+   "rounds": 37684,
+   "examples": 108170,
+   "steps": 4710,
+   "loss_by_tokens": 2.1222,
+   "loss": 0.67206,
+   "likeness_to_the_real_vector": 0.0933,
+   "tokens_right_after_the_restart": 4.191,
+   "on_the_same_rounds": {
+    "rounds": 68,
+    "predicted": 4.485,
+    "real": 5.941,
+    "none": 2.897
+   }
+  },
+  {
+   "answers": 141,
+   "rounds": 38284,
+   "examples": 109963,
+   "steps": 4785,
+   "loss_by_tokens": 2.4044,
+   "loss": 0.67746,
+   "likeness_to_the_real_vector": 0.0955,
+   "tokens_right_after_the_restart": 2.763,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.873,
+    "real": 4.547,
+    "none": 1.64
+   }
+  },
+  {
+   "answers": 142,
+   "rounds": 38884,
+   "examples": 111642,
+   "steps": 4860,
+   "loss_by_tokens": 1.2439,
+   "loss": 0.68265,
+   "likeness_to_the_real_vector": 0.1028,
+   "tokens_right_after_the_restart": 5.068,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 5.82,
+    "real": 7.053,
+    "none": 2.76
+   }
+  },
+  {
+   "answers": 143,
+   "rounds": 39121,
+   "examples": 112327,
+   "steps": 4890,
+   "loss_by_tokens": 2.4622,
+   "loss": 0.6592,
+   "likeness_to_the_real_vector": 0.0971,
+   "tokens_right_after_the_restart": 2.418,
+   "on_the_same_rounds": {
+    "rounds": 59,
+    "predicted": 2.593,
+    "real": 4.593,
+    "none": 1.424
+   }
+  },
+  {
+   "answers": 144,
+   "rounds": 39721,
+   "examples": 114002,
+   "steps": 4965,
+   "loss_by_tokens": 2.2997,
+   "loss": 0.6702,
+   "likeness_to_the_real_vector": 0.1046,
+   "tokens_right_after_the_restart": 3.165,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.853,
+    "real": 4.44,
+    "none": 1.487
+   }
+  },
+  {
+   "answers": 145,
+   "rounds": 39815,
+   "examples": 114297,
+   "steps": 4976,
+   "loss_by_tokens": 4.4798,
+   "loss": 0.68137,
+   "likeness_to_the_real_vector": 0.0835,
+   "tokens_right_after_the_restart": 0.872,
+   "on_the_same_rounds": {
+    "rounds": 23,
+    "predicted": 0.652,
+    "real": 1.087,
+    "none": 0.478
+   }
+  },
+  {
+   "answers": 146,
+   "rounds": 39930,
+   "examples": 114628,
+   "steps": 4991,
+   "loss_by_tokens": 4.2612,
+   "loss": 0.69784,
+   "likeness_to_the_real_vector": 0.087,
+   "tokens_right_after_the_restart": 0.8,
+   "on_the_same_rounds": {
+    "rounds": 29,
+    "predicted": 1.034,
+    "real": 1.586,
+    "none": 0.586
+   }
+  },
+  {
+   "answers": 147,
+   "rounds": 40023,
+   "examples": 114890,
+   "steps": 5002,
+   "loss_by_tokens": 3.8431,
+   "loss": 0.69901,
+   "likeness_to_the_real_vector": 0.0828,
+   "tokens_right_after_the_restart": 1.452,
+   "on_the_same_rounds": {
+    "rounds": 23,
+    "predicted": 1.783,
+    "real": 2.913,
+    "none": 1.652
+   }
+  },
+  {
+   "answers": 148,
+   "rounds": 40623,
+   "examples": 116576,
+   "steps": 5077,
+   "loss_by_tokens": 2.7401,
+   "loss": 0.64806,
+   "likeness_to_the_real_vector": 0.1019,
+   "tokens_right_after_the_restart": 2.082,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.173,
+    "real": 3.733,
+    "none": 1.26
+   }
+  },
+  {
+   "answers": 149,
+   "rounds": 40722,
+   "examples": 116861,
+   "steps": 5090,
+   "loss_by_tokens": 3.3247,
+   "loss": 0.66576,
+   "likeness_to_the_real_vector": 0.0909,
+   "tokens_right_after_the_restart": 2.636,
+   "on_the_same_rounds": {
+    "rounds": 25,
+    "predicted": 1.12,
+    "real": 2.0,
+    "none": 0.4
+   }
+  },
+  {
+   "answers": 150,
+   "rounds": 41032,
+   "examples": 117796,
+   "steps": 5129,
+   "loss_by_tokens": 2.4735,
+   "loss": 0.65816,
+   "likeness_to_the_real_vector": 0.1074,
+   "tokens_right_after_the_restart": 2.668,
+   "on_the_same_rounds": {
+    "rounds": 78,
+    "predicted": 2.321,
+    "real": 3.218,
+    "none": 1.526
+   }
+  },
+  {
+   "answers": 151,
+   "rounds": 41632,
+   "examples": 119385,
+   "steps": 5204,
+   "loss_by_tokens": 1.9468,
+   "loss": 0.62792,
+   "likeness_to_the_real_vector": 0.1103,
+   "tokens_right_after_the_restart": 3.98,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 4.213,
+    "real": 5.42,
+    "none": 2.747
+   }
+  },
+  {
+   "answers": 152,
+   "rounds": 41904,
+   "examples": 120146,
+   "steps": 5238,
+   "loss_by_tokens": 2.3442,
+   "loss": 0.64173,
+   "likeness_to_the_real_vector": 0.1064,
+   "tokens_right_after_the_restart": 2.901,
+   "on_the_same_rounds": {
+    "rounds": 68,
+    "predicted": 2.838,
+    "real": 4.265,
+    "none": 1.662
+   }
+  },
+  {
+   "answers": 153,
+   "rounds": 41972,
+   "examples": 120332,
+   "steps": 5246,
+   "loss_by_tokens": 4.85,
+   "loss": 0.67676,
+   "likeness_to_the_real_vector": 0.0947,
+   "tokens_right_after_the_restart": 0.75,
+   "on_the_same_rounds": {
+    "rounds": 17,
+    "predicted": 1.059,
+    "real": 1.588,
+    "none": 1.118
+   }
+  },
+  {
+   "answers": 154,
+   "rounds": 42097,
+   "examples": 120668,
+   "steps": 5262,
+   "loss_by_tokens": 3.1768,
+   "loss": 0.65083,
+   "likeness_to_the_real_vector": 0.0879,
+   "tokens_right_after_the_restart": 1.984,
+   "on_the_same_rounds": {
+    "rounds": 31,
+    "predicted": 2.355,
+    "real": 3.355,
+    "none": 1.613
+   }
+  },
+  {
+   "answers": 155,
+   "rounds": 42697,
+   "examples": 122393,
+   "steps": 5337,
+   "loss_by_tokens": 1.0729,
+   "loss": 0.62515,
+   "likeness_to_the_real_vector": 0.1137,
+   "tokens_right_after_the_restart": 8.453,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 8.24,
+    "real": 10.053,
+    "none": 4.44
+   }
+  },
+  {
+   "answers": 156,
+   "rounds": 42796,
+   "examples": 122637,
+   "steps": 5349,
+   "loss_by_tokens": 4.1962,
+   "loss": 0.68404,
+   "likeness_to_the_real_vector": 0.0842,
+   "tokens_right_after_the_restart": 1.192,
+   "on_the_same_rounds": {
+    "rounds": 25,
+    "predicted": 0.84,
+    "real": 1.08,
+    "none": 0.6
+   }
+  },
+  {
+   "answers": 157,
+   "rounds": 43256,
+   "examples": 123962,
+   "steps": 5407,
+   "loss_by_tokens": 2.5629,
+   "loss": 0.64196,
+   "likeness_to_the_real_vector": 0.1047,
+   "tokens_right_after_the_restart": 2.761,
+   "on_the_same_rounds": {
+    "rounds": 115,
+    "predicted": 2.852,
+    "real": 4.139,
+    "none": 1.852
+   }
+  },
+  {
+   "answers": 158,
+   "rounds": 43374,
+   "examples": 124322,
+   "steps": 5421,
+   "loss_by_tokens": 1.9674,
+   "loss": 0.65173,
+   "likeness_to_the_real_vector": 0.0985,
+   "tokens_right_after_the_restart": 4.017,
+   "on_the_same_rounds": {
+    "rounds": 29,
+    "predicted": 4.276,
+    "real": 6.69,
+    "none": 4.345
+   }
+  },
+  {
+   "answers": 159,
+   "rounds": 43845,
+   "examples": 125683,
+   "steps": 5480,
+   "loss_by_tokens": 1.4003,
+   "loss": 0.60539,
+   "likeness_to_the_real_vector": 0.1087,
+   "tokens_right_after_the_restart": 5.998,
+   "on_the_same_rounds": {
+    "rounds": 118,
+    "predicted": 5.873,
+    "real": 7.864,
+    "none": 3.831
+   }
+  },
+  {
+   "answers": 160,
+   "rounds": 44084,
+   "examples": 126329,
+   "steps": 5510,
+   "loss_by_tokens": 2.2061,
+   "loss": 0.63821,
+   "likeness_to_the_real_vector": 0.0978,
+   "tokens_right_after_the_restart": 3.87,
+   "on_the_same_rounds": {
+    "rounds": 60,
+    "predicted": 3.55,
+    "real": 4.533,
+    "none": 2.333
+   }
+  },
+  {
+   "answers": 161,
+   "rounds": 44150,
+   "examples": 126502,
+   "steps": 5518,
+   "loss_by_tokens": 4.7519,
+   "loss": 0.6738,
+   "likeness_to_the_real_vector": 0.1044,
+   "tokens_right_after_the_restart": 0.5,
+   "on_the_same_rounds": {
+    "rounds": 16,
+    "predicted": 0.25,
+    "real": 1.0,
+    "none": 0.188
+   }
+  },
+  {
+   "answers": 162,
+   "rounds": 44499,
+   "examples": 127501,
+   "steps": 5562,
+   "loss_by_tokens": 1.9216,
+   "loss": 0.67306,
+   "likeness_to_the_real_vector": 0.1051,
+   "tokens_right_after_the_restart": 3.639,
+   "on_the_same_rounds": {
+    "rounds": 87,
+    "predicted": 3.644,
+    "real": 5.575,
+    "none": 2.103
+   }
+  },
+  {
+   "answers": 163,
+   "rounds": 44944,
+   "examples": 128816,
+   "steps": 5618,
+   "loss_by_tokens": 2.3563,
+   "loss": 0.65144,
+   "likeness_to_the_real_vector": 0.1008,
+   "tokens_right_after_the_restart": 2.984,
+   "on_the_same_rounds": {
+    "rounds": 112,
+    "predicted": 2.634,
+    "real": 3.527,
+    "none": 1.321
+   }
+  },
+  {
+   "answers": 164,
+   "rounds": 44969,
+   "examples": 128871,
+   "steps": 5621,
+   "loss_by_tokens": 4.7713,
+   "loss": 0.67286,
+   "likeness_to_the_real_vector": 0.0842,
+   "tokens_right_after_the_restart": 0.8,
+   "on_the_same_rounds": {
+    "rounds": 6,
+    "predicted": 0.667,
+    "real": 0.667,
+    "none": 0.333
+   }
+  },
+  {
+   "answers": 165,
+   "rounds": 45045,
+   "examples": 129063,
+   "steps": 5630,
+   "loss_by_tokens": 4.1559,
+   "loss": 0.67357,
+   "likeness_to_the_real_vector": 0.0822,
+   "tokens_right_after_the_restart": 1.197,
+   "on_the_same_rounds": {
+    "rounds": 19,
+    "predicted": 1.684,
+    "real": 1.632,
+    "none": 1.105
+   }
+  },
+  {
+   "answers": 166,
+   "rounds": 45286,
+   "examples": 129740,
+   "steps": 5660,
+   "loss_by_tokens": 2.0992,
+   "loss": 0.65716,
+   "likeness_to_the_real_vector": 0.0959,
+   "tokens_right_after_the_restart": 3.718,
+   "on_the_same_rounds": {
+    "rounds": 60,
+    "predicted": 3.183,
+    "real": 4.3,
+    "none": 2.35
+   }
+  },
+  {
+   "answers": 167,
+   "rounds": 45671,
+   "examples": 130861,
+   "steps": 5708,
+   "loss_by_tokens": 2.4445,
+   "loss": 0.65616,
+   "likeness_to_the_real_vector": 0.0982,
+   "tokens_right_after_the_restart": 3.125,
+   "on_the_same_rounds": {
+    "rounds": 96,
+    "predicted": 2.906,
+    "real": 3.708,
+    "none": 1.531
+   }
+  },
+  {
+   "answers": 168,
+   "rounds": 45969,
+   "examples": 131764,
+   "steps": 5746,
+   "loss_by_tokens": 2.2577,
+   "loss": 0.64397,
+   "likeness_to_the_real_vector": 0.1007,
+   "tokens_right_after_the_restart": 3.54,
+   "on_the_same_rounds": {
+    "rounds": 75,
+    "predicted": 3.227,
+    "real": 4.76,
+    "none": 1.667
+   }
+  },
+  {
+   "answers": 169,
+   "rounds": 46569,
+   "examples": 133446,
+   "steps": 5821,
+   "loss_by_tokens": 0.457,
+   "loss": 0.55984,
+   "likeness_to_the_real_vector": 0.1159,
+   "tokens_right_after_the_restart": 10.537,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 10.293,
+    "real": 11.147,
+    "none": 5.087
+   }
+  },
+  {
+   "answers": 170,
+   "rounds": 46734,
+   "examples": 133914,
+   "steps": 5841,
+   "loss_by_tokens": 2.0413,
+   "loss": 0.62412,
+   "likeness_to_the_real_vector": 0.1046,
+   "tokens_right_after_the_restart": 3.497,
+   "on_the_same_rounds": {
+    "rounds": 41,
+    "predicted": 3.0,
+    "real": 5.244,
+    "none": 2.122
+   }
+  },
+  {
+   "answers": 171,
+   "rounds": 46969,
+   "examples": 134562,
+   "steps": 5871,
+   "loss_by_tokens": 3.0256,
+   "loss": 0.66303,
+   "likeness_to_the_real_vector": 0.0934,
+   "tokens_right_after_the_restart": 2.204,
+   "on_the_same_rounds": {
+    "rounds": 59,
+    "predicted": 2.0,
+    "real": 2.441,
+    "none": 1.407
+   }
+  },
+  {
+   "answers": 172,
+   "rounds": 47281,
+   "examples": 135463,
+   "steps": 5910,
+   "loss_by_tokens": 2.5604,
+   "loss": 0.63494,
+   "likeness_to_the_real_vector": 0.1032,
+   "tokens_right_after_the_restart": 2.519,
+   "on_the_same_rounds": {
+    "rounds": 78,
+    "predicted": 2.808,
+    "real": 3.41,
+    "none": 1.269
+   }
+  },
+  {
+   "answers": 173,
+   "rounds": 47377,
+   "examples": 135740,
+   "steps": 5922,
+   "loss_by_tokens": 4.9369,
+   "loss": 0.67471,
+   "likeness_to_the_real_vector": 0.0889,
+   "tokens_right_after_the_restart": 0.344,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 0.292,
+    "real": 0.833,
+    "none": 0.292
+   }
+  },
+  {
+   "answers": 174,
+   "rounds": 47436,
+   "examples": 135909,
+   "steps": 5929,
+   "loss_by_tokens": 4.3435,
+   "loss": 0.65519,
+   "likeness_to_the_real_vector": 0.0939,
+   "tokens_right_after_the_restart": 0.78,
+   "on_the_same_rounds": {
+    "rounds": 15,
+    "predicted": 0.933,
+    "real": 1.2,
+    "none": 0.4
+   }
+  },
+  {
+   "answers": 175,
+   "rounds": 47842,
+   "examples": 137081,
+   "steps": 5980,
+   "loss_by_tokens": 1.8722,
+   "loss": 0.64515,
+   "likeness_to_the_real_vector": 0.1004,
+   "tokens_right_after_the_restart": 4.236,
+   "on_the_same_rounds": {
+    "rounds": 101,
+    "predicted": 4.396,
+    "real": 6.297,
+    "none": 2.436
+   }
+  },
+  {
+   "answers": 176,
+   "rounds": 48442,
+   "examples": 138895,
+   "steps": 6055,
+   "loss_by_tokens": 2.6836,
+   "loss": 0.62504,
+   "likeness_to_the_real_vector": 0.1004,
+   "tokens_right_after_the_restart": 2.107,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.08,
+    "real": 3.067,
+    "none": 1.247
+   }
+  },
+  {
+   "answers": 177,
+   "rounds": 48538,
+   "examples": 139189,
+   "steps": 6067,
+   "loss_by_tokens": 3.4425,
+   "loss": 0.65173,
+   "likeness_to_the_real_vector": 0.0994,
+   "tokens_right_after_the_restart": 2.229,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 2.708,
+    "real": 4.167,
+    "none": 1.417
+   }
+  },
+  {
+   "answers": 178,
+   "rounds": 49138,
+   "examples": 140848,
+   "steps": 6142,
+   "loss_by_tokens": 0.4832,
+   "loss": 0.58558,
+   "likeness_to_the_real_vector": 0.0986,
+   "tokens_right_after_the_restart": 10.61,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 10.88,
+    "real": 12.787,
+    "none": 6.493
+   }
+  },
+  {
+   "answers": 179,
+   "rounds": 49219,
+   "examples": 141103,
+   "steps": 6152,
+   "loss_by_tokens": 4.3898,
+   "loss": 0.64755,
+   "likeness_to_the_real_vector": 0.0953,
+   "tokens_right_after_the_restart": 0.827,
+   "on_the_same_rounds": {
+    "rounds": 20,
+    "predicted": 1.15,
+    "real": 1.6,
+    "none": 1.05
+   }
+  },
+  {
+   "answers": 180,
+   "rounds": 49458,
+   "examples": 141756,
+   "steps": 6182,
+   "loss_by_tokens": 2.9021,
+   "loss": 0.64589,
+   "likeness_to_the_real_vector": 0.1009,
+   "tokens_right_after_the_restart": 2.519,
+   "on_the_same_rounds": {
+    "rounds": 60,
+    "predicted": 2.367,
+    "real": 3.833,
+    "none": 1.583
+   }
+  },
+  {
+   "answers": 181,
+   "rounds": 49752,
+   "examples": 142614,
+   "steps": 6219,
+   "loss_by_tokens": 2.1112,
+   "loss": 0.63778,
+   "likeness_to_the_real_vector": 0.1018,
+   "tokens_right_after_the_restart": 3.752,
+   "on_the_same_rounds": {
+    "rounds": 74,
+    "predicted": 3.878,
+    "real": 5.486,
+    "none": 2.649
+   }
+  },
+  {
+   "answers": 182,
+   "rounds": 49873,
+   "examples": 142967,
+   "steps": 6234,
+   "loss_by_tokens": 4.0085,
+   "loss": 0.6582,
+   "likeness_to_the_real_vector": 0.0915,
+   "tokens_right_after_the_restart": 1.14,
+   "on_the_same_rounds": {
+    "rounds": 30,
+    "predicted": 0.7,
+    "real": 1.3,
+    "none": 0.633
+   }
+  },
+  {
+   "answers": 183,
+   "rounds": 50040,
+   "examples": 143445,
+   "steps": 6255,
+   "loss_by_tokens": 4.2885,
+   "loss": 0.63377,
+   "likeness_to_the_real_vector": 0.1127,
+   "tokens_right_after_the_restart": 0.91,
+   "on_the_same_rounds": {
+    "rounds": 42,
+    "predicted": 1.143,
+    "real": 1.69,
+    "none": 0.643
+   }
+  },
+  {
+   "answers": 184,
+   "rounds": 50640,
+   "examples": 145197,
+   "steps": 6330,
+   "loss_by_tokens": 2.0682,
+   "loss": 0.62829,
+   "likeness_to_the_real_vector": 0.1102,
+   "tokens_right_after_the_restart": 3.722,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.72,
+    "real": 4.86,
+    "none": 2.08
+   }
+  },
+  {
+   "answers": 185,
+   "rounds": 50819,
+   "examples": 145706,
+   "steps": 6352,
+   "loss_by_tokens": 2.8731,
+   "loss": 0.63853,
+   "likeness_to_the_real_vector": 0.1062,
+   "tokens_right_after_the_restart": 2.05,
+   "on_the_same_rounds": {
+    "rounds": 44,
+    "predicted": 1.773,
+    "real": 2.705,
+    "none": 0.682
+   }
+  },
+  {
+   "answers": 186,
+   "rounds": 51190,
+   "examples": 146762,
+   "steps": 6398,
+   "loss_by_tokens": 1.9735,
+   "loss": 0.62906,
+   "likeness_to_the_real_vector": 0.0994,
+   "tokens_right_after_the_restart": 4.092,
+   "on_the_same_rounds": {
+    "rounds": 93,
+    "predicted": 3.946,
+    "real": 4.892,
+    "none": 2.333
+   }
+  },
+  {
+   "answers": 187,
+   "rounds": 51276,
+   "examples": 147024,
+   "steps": 6409,
+   "loss_by_tokens": 4.3905,
+   "loss": 0.63866,
+   "likeness_to_the_real_vector": 0.0923,
+   "tokens_right_after_the_restart": 0.57,
+   "on_the_same_rounds": {
+    "rounds": 22,
+    "predicted": 0.409,
+    "real": 1.318,
+    "none": 0.182
+   }
+  },
+  {
+   "answers": 188,
+   "rounds": 51375,
+   "examples": 147293,
+   "steps": 6421,
+   "loss_by_tokens": 3.9121,
+   "loss": 0.65276,
+   "likeness_to_the_real_vector": 0.0881,
+   "tokens_right_after_the_restart": 1.071,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 0.667,
+    "real": 1.458,
+    "none": 0.375
+   }
+  },
+  {
+   "answers": 189,
+   "rounds": 51563,
+   "examples": 147874,
+   "steps": 6445,
+   "loss_by_tokens": 1.8583,
+   "loss": 0.6387,
+   "likeness_to_the_real_vector": 0.1048,
+   "tokens_right_after_the_restart": 4.457,
+   "on_the_same_rounds": {
+    "rounds": 47,
+    "predicted": 5.34,
+    "real": 7.915,
+    "none": 2.723
+   }
+  },
+  {
+   "answers": 190,
+   "rounds": 51677,
+   "examples": 148192,
+   "steps": 6459,
+   "loss_by_tokens": 4.3644,
+   "loss": 0.66361,
+   "likeness_to_the_real_vector": 0.0946,
+   "tokens_right_after_the_restart": 0.684,
+   "on_the_same_rounds": {
+    "rounds": 29,
+    "predicted": 1.31,
+    "real": 1.172,
+    "none": 0.759
+   }
+  },
+  {
+   "answers": 191,
+   "rounds": 52023,
+   "examples": 149153,
+   "steps": 6502,
+   "loss_by_tokens": 2.4008,
+   "loss": 0.61436,
+   "likeness_to_the_real_vector": 0.1176,
+   "tokens_right_after_the_restart": 2.815,
+   "on_the_same_rounds": {
+    "rounds": 86,
+    "predicted": 2.57,
+    "real": 4.105,
+    "none": 1.07
+   }
+  },
+  {
+   "answers": 192,
+   "rounds": 52623,
+   "examples": 150861,
+   "steps": 6577,
+   "loss_by_tokens": 0.3747,
+   "loss": 0.5733,
+   "likeness_to_the_real_vector": 0.1037,
+   "tokens_right_after_the_restart": 10.835,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 10.82,
+    "real": 8.34,
+    "none": 2.7
+   }
+  },
+  {
+   "answers": 193,
+   "rounds": 52979,
+   "examples": 151878,
+   "steps": 6622,
+   "loss_by_tokens": 1.9763,
+   "loss": 0.6168,
+   "likeness_to_the_real_vector": 0.0996,
+   "tokens_right_after_the_restart": 3.98,
+   "on_the_same_rounds": {
+    "rounds": 89,
+    "predicted": 3.865,
+    "real": 5.18,
+    "none": 1.843
+   }
+  },
+  {
+   "answers": 194,
+   "rounds": 53209,
+   "examples": 152531,
+   "steps": 6651,
+   "loss_by_tokens": 2.8196,
+   "loss": 0.63539,
+   "likeness_to_the_real_vector": 0.0979,
+   "tokens_right_after_the_restart": 2.083,
+   "on_the_same_rounds": {
+    "rounds": 58,
+    "predicted": 1.81,
+    "real": 2.879,
+    "none": 0.672
+   }
+  },
+  {
+   "answers": 195,
+   "rounds": 53809,
+   "examples": 154269,
+   "steps": 6726,
+   "loss_by_tokens": 1.7659,
+   "loss": 0.58981,
+   "likeness_to_the_real_vector": 0.1139,
+   "tokens_right_after_the_restart": 5.42,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 5.153,
+    "real": 6.74,
+    "none": 3.04
+   }
+  },
+  {
+   "answers": 196,
+   "rounds": 53840,
+   "examples": 154359,
+   "steps": 6730,
+   "loss_by_tokens": 3.8169,
+   "loss": 0.66578,
+   "likeness_to_the_real_vector": 0.089,
+   "tokens_right_after_the_restart": 1.677,
+   "on_the_same_rounds": {
+    "rounds": 8,
+    "predicted": 3.625,
+    "real": 3.625,
+    "none": 2.375
+   }
+  },
+  {
+   "answers": 197,
+   "rounds": 53924,
+   "examples": 154605,
+   "steps": 6740,
+   "loss_by_tokens": 2.1672,
+   "loss": 0.61193,
+   "likeness_to_the_real_vector": 0.0909,
+   "tokens_right_after_the_restart": 4.5,
+   "on_the_same_rounds": {
+    "rounds": 21,
+    "predicted": 4.19,
+    "real": 6.19,
+    "none": 3.476
+   }
+  },
+  {
+   "answers": 198,
+   "rounds": 53986,
+   "examples": 154752,
+   "steps": 6748,
+   "loss_by_tokens": 4.4537,
+   "loss": 0.64419,
+   "likeness_to_the_real_vector": 0.0932,
+   "tokens_right_after_the_restart": 0.774,
+   "on_the_same_rounds": {
+    "rounds": 15,
+    "predicted": 0.733,
+    "real": 1.8,
+    "none": 0.8
+   }
+  },
+  {
+   "answers": 199,
+   "rounds": 54237,
+   "examples": 155464,
+   "steps": 6779,
+   "loss_by_tokens": 2.2447,
+   "loss": 0.61429,
+   "likeness_to_the_real_vector": 0.1004,
+   "tokens_right_after_the_restart": 3.004,
+   "on_the_same_rounds": {
+    "rounds": 63,
+    "predicted": 3.698,
+    "real": 5.444,
+    "none": 1.794
+   }
+  },
+  {
+   "answers": 200,
+   "rounds": 54299,
+   "examples": 155631,
+   "steps": 6787,
+   "loss_by_tokens": 4.839,
+   "loss": 0.66697,
+   "likeness_to_the_real_vector": 0.1002,
+   "tokens_right_after_the_restart": 0.468,
+   "on_the_same_rounds": {
+    "rounds": 15,
+    "predicted": 0.533,
+    "real": 0.733,
+    "none": 0.6
+   }
+  },
+  {
+   "answers": 201,
+   "rounds": 54663,
+   "examples": 156710,
+   "steps": 6832,
+   "loss_by_tokens": 2.0302,
+   "loss": 0.62565,
+   "likeness_to_the_real_vector": 0.1041,
+   "tokens_right_after_the_restart": 3.657,
+   "on_the_same_rounds": {
+    "rounds": 91,
+    "predicted": 3.78,
+    "real": 5.187,
+    "none": 1.978
+   }
+  },
+  {
+   "answers": 202,
+   "rounds": 54909,
+   "examples": 157487,
+   "steps": 6863,
+   "loss_by_tokens": 2.2235,
+   "loss": 0.59455,
+   "likeness_to_the_real_vector": 0.1033,
+   "tokens_right_after_the_restart": 3.187,
+   "on_the_same_rounds": {
+    "rounds": 62,
+    "predicted": 2.613,
+    "real": 4.5,
+    "none": 1.274
+   }
+  },
+  {
+   "answers": 203,
+   "rounds": 55509,
+   "examples": 159286,
+   "steps": 6938,
+   "loss_by_tokens": 2.285,
+   "loss": 0.60975,
+   "likeness_to_the_real_vector": 0.1089,
+   "tokens_right_after_the_restart": 3.108,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.68,
+    "real": 4.247,
+    "none": 1.647
+   }
+  },
+  {
+   "answers": 204,
+   "rounds": 55860,
+   "examples": 160249,
+   "steps": 6982,
+   "loss_by_tokens": 1.9435,
+   "loss": 0.6083,
+   "likeness_to_the_real_vector": 0.0974,
+   "tokens_right_after_the_restart": 3.954,
+   "on_the_same_rounds": {
+    "rounds": 88,
+    "predicted": 4.034,
+    "real": 5.261,
+    "none": 2.239
+   }
+  },
+  {
+   "answers": 205,
+   "rounds": 56460,
+   "examples": 161987,
+   "steps": 7057,
+   "loss_by_tokens": 1.7015,
+   "loss": 0.60789,
+   "likeness_to_the_real_vector": 0.1096,
+   "tokens_right_after_the_restart": 4.772,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 5.167,
+    "real": 6.753,
+    "none": 3.04
+   }
+  },
+  {
+   "answers": 206,
+   "rounds": 56471,
+   "examples": 162010,
+   "steps": 7058,
+   "loss_by_tokens": 3.9971,
+   "loss": 0.62548,
+   "likeness_to_the_real_vector": 0.1044,
+   "tokens_right_after_the_restart": 1.727,
+   "on_the_same_rounds": {
+    "rounds": 2,
+    "predicted": 0.5,
+    "real": 0.0,
+    "none": 0.0
+   }
+  },
+  {
+   "answers": 207,
+   "rounds": 56521,
+   "examples": 162148,
+   "steps": 7065,
+   "loss_by_tokens": 4.6324,
+   "loss": 0.66142,
+   "likeness_to_the_real_vector": 0.0939,
+   "tokens_right_after_the_restart": 0.8,
+   "on_the_same_rounds": {
+    "rounds": 13,
+    "predicted": 0.538,
+    "real": 0.769,
+    "none": 0.538
+   }
+  },
+  {
+   "answers": 208,
+   "rounds": 57068,
+   "examples": 163765,
+   "steps": 7133,
+   "loss_by_tokens": 2.0873,
+   "loss": 0.58971,
+   "likeness_to_the_real_vector": 0.1095,
+   "tokens_right_after_the_restart": 3.386,
+   "on_the_same_rounds": {
+    "rounds": 137,
+    "predicted": 3.022,
+    "real": 4.27,
+    "none": 1.847
+   }
+  },
+  {
+   "answers": 209,
+   "rounds": 57214,
+   "examples": 164183,
+   "steps": 7151,
+   "loss_by_tokens": 4.3982,
+   "loss": 0.65125,
+   "likeness_to_the_real_vector": 0.0904,
+   "tokens_right_after_the_restart": 0.836,
+   "on_the_same_rounds": {
+    "rounds": 36,
+    "predicted": 0.639,
+    "real": 1.417,
+    "none": 0.472
+   }
+  },
+  {
+   "answers": 210,
+   "rounds": 57294,
+   "examples": 164403,
+   "steps": 7161,
+   "loss_by_tokens": 3.8356,
+   "loss": 0.64632,
+   "likeness_to_the_real_vector": 0.0994,
+   "tokens_right_after_the_restart": 1.113,
+   "on_the_same_rounds": {
+    "rounds": 20,
+    "predicted": 1.05,
+    "real": 2.4,
+    "none": 0.55
+   }
+  },
+  {
+   "answers": 211,
+   "rounds": 57894,
+   "examples": 166130,
+   "steps": 7236,
+   "loss_by_tokens": 1.9743,
+   "loss": 0.59243,
+   "likeness_to_the_real_vector": 0.1131,
+   "tokens_right_after_the_restart": 3.937,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 4.033,
+    "real": 4.813,
+    "none": 1.733
+   }
+  },
+  {
+   "answers": 212,
+   "rounds": 58366,
+   "examples": 167463,
+   "steps": 7295,
+   "loss_by_tokens": 2.1191,
+   "loss": 0.61301,
+   "likeness_to_the_real_vector": 0.1116,
+   "tokens_right_after_the_restart": 3.261,
+   "on_the_same_rounds": {
+    "rounds": 118,
+    "predicted": 3.61,
+    "real": 4.61,
+    "none": 1.881
+   }
+  },
+  {
+   "answers": 213,
+   "rounds": 58766,
+   "examples": 168674,
+   "steps": 7345,
+   "loss_by_tokens": 2.0846,
+   "loss": 0.60725,
+   "likeness_to_the_real_vector": 0.1049,
+   "tokens_right_after_the_restart": 3.312,
+   "on_the_same_rounds": {
+    "rounds": 100,
+    "predicted": 3.15,
+    "real": 5.01,
+    "none": 1.69
+   }
+  },
+  {
+   "answers": 214,
+   "rounds": 58855,
+   "examples": 168928,
+   "steps": 7356,
+   "loss_by_tokens": 4.0518,
+   "loss": 0.62468,
+   "likeness_to_the_real_vector": 0.0924,
+   "tokens_right_after_the_restart": 1.112,
+   "on_the_same_rounds": {
+    "rounds": 22,
+    "predicted": 0.955,
+    "real": 2.409,
+    "none": 0.636
+   }
+  },
+  {
+   "answers": 215,
+   "rounds": 59237,
+   "examples": 170072,
+   "steps": 7404,
+   "loss_by_tokens": 2.7855,
+   "loss": 0.62871,
+   "likeness_to_the_real_vector": 0.0952,
+   "tokens_right_after_the_restart": 2.694,
+   "on_the_same_rounds": {
+    "rounds": 96,
+    "predicted": 2.792,
+    "real": 4.312,
+    "none": 1.896
+   }
+  },
+  {
+   "answers": 216,
+   "rounds": 59711,
+   "examples": 171422,
+   "steps": 7463,
+   "loss_by_tokens": 2.6055,
+   "loss": 0.59849,
+   "likeness_to_the_real_vector": 0.1149,
+   "tokens_right_after_the_restart": 2.388,
+   "on_the_same_rounds": {
+    "rounds": 118,
+    "predicted": 2.314,
+    "real": 2.915,
+    "none": 1.441
+   }
+  },
+  {
+   "answers": 217,
+   "rounds": 59829,
+   "examples": 171761,
+   "steps": 7478,
+   "loss_by_tokens": 4.1488,
+   "loss": 0.68827,
+   "likeness_to_the_real_vector": 0.0975,
+   "tokens_right_after_the_restart": 1.025,
+   "on_the_same_rounds": {
+    "rounds": 30,
+    "predicted": 1.067,
+    "real": 1.5,
+    "none": 0.6
+   }
+  },
+  {
+   "answers": 218,
+   "rounds": 60084,
+   "examples": 172456,
+   "steps": 7510,
+   "loss_by_tokens": 1.8388,
+   "loss": 0.61575,
+   "likeness_to_the_real_vector": 0.102,
+   "tokens_right_after_the_restart": 4.173,
+   "on_the_same_rounds": {
+    "rounds": 64,
+    "predicted": 4.281,
+    "real": 6.281,
+    "none": 2.922
+   }
+  },
+  {
+   "answers": 219,
+   "rounds": 60478,
+   "examples": 173571,
+   "steps": 7559,
+   "loss_by_tokens": 2.2561,
+   "loss": 0.63489,
+   "likeness_to_the_real_vector": 0.1028,
+   "tokens_right_after_the_restart": 3.025,
+   "on_the_same_rounds": {
+    "rounds": 98,
+    "predicted": 2.704,
+    "real": 4.327,
+    "none": 1.571
+   }
+  },
+  {
+   "answers": 220,
+   "rounds": 61078,
+   "examples": 175342,
+   "steps": 7634,
+   "loss_by_tokens": 2.0543,
+   "loss": 0.59771,
+   "likeness_to_the_real_vector": 0.1141,
+   "tokens_right_after_the_restart": 3.46,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.293,
+    "real": 4.86,
+    "none": 1.927
+   }
+  },
+  {
+   "answers": 221,
+   "rounds": 61678,
+   "examples": 177048,
+   "steps": 7709,
+   "loss_by_tokens": 0.9058,
+   "loss": 0.57785,
+   "likeness_to_the_real_vector": 0.1215,
+   "tokens_right_after_the_restart": 8.278,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 8.08,
+    "real": 9.553,
+    "none": 4.74
+   }
+  },
+  {
+   "answers": 222,
+   "rounds": 62021,
+   "examples": 177995,
+   "steps": 7752,
+   "loss_by_tokens": 2.2328,
+   "loss": 0.59739,
+   "likeness_to_the_real_vector": 0.1118,
+   "tokens_right_after_the_restart": 3.493,
+   "on_the_same_rounds": {
+    "rounds": 86,
+    "predicted": 3.698,
+    "real": 4.977,
+    "none": 1.977
+   }
+  },
+  {
+   "answers": 223,
+   "rounds": 62529,
+   "examples": 179425,
+   "steps": 7816,
+   "loss_by_tokens": 2.3084,
+   "loss": 0.60659,
+   "likeness_to_the_real_vector": 0.1123,
+   "tokens_right_after_the_restart": 2.868,
+   "on_the_same_rounds": {
+    "rounds": 127,
+    "predicted": 2.764,
+    "real": 3.795,
+    "none": 1.394
+   }
+  },
+  {
+   "answers": 224,
+   "rounds": 63129,
+   "examples": 181163,
+   "steps": 7891,
+   "loss_by_tokens": 2.5717,
+   "loss": 0.59859,
+   "likeness_to_the_real_vector": 0.1079,
+   "tokens_right_after_the_restart": 2.438,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.72,
+    "real": 3.787,
+    "none": 1.273
+   }
+  },
+  {
+   "answers": 225,
+   "rounds": 63262,
+   "examples": 181523,
+   "steps": 7907,
+   "loss_by_tokens": 4.7139,
+   "loss": 0.66053,
+   "likeness_to_the_real_vector": 0.0963,
+   "tokens_right_after_the_restart": 0.564,
+   "on_the_same_rounds": {
+    "rounds": 33,
+    "predicted": 0.485,
+    "real": 1.121,
+    "none": 0.303
+   }
+  },
+  {
+   "answers": 226,
+   "rounds": 63862,
+   "examples": 183301,
+   "steps": 7982,
+   "loss_by_tokens": 2.4695,
+   "loss": 0.60733,
+   "likeness_to_the_real_vector": 0.1113,
+   "tokens_right_after_the_restart": 2.73,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.513,
+    "real": 3.807,
+    "none": 1.473
+   }
+  },
+  {
+   "answers": 227,
+   "rounds": 64449,
+   "examples": 184957,
+   "steps": 8056,
+   "loss_by_tokens": 2.3645,
+   "loss": 0.59845,
+   "likeness_to_the_real_vector": 0.1148,
+   "tokens_right_after_the_restart": 2.969,
+   "on_the_same_rounds": {
+    "rounds": 147,
+    "predicted": 2.551,
+    "real": 4.109,
+    "none": 1.381
+   }
+  },
+  {
+   "answers": 228,
+   "rounds": 64513,
+   "examples": 185156,
+   "steps": 8064,
+   "loss_by_tokens": 4.5053,
+   "loss": 0.64546,
+   "likeness_to_the_real_vector": 0.0891,
+   "tokens_right_after_the_restart": 0.625,
+   "on_the_same_rounds": {
+    "rounds": 16,
+    "predicted": 0.688,
+    "real": 1.438,
+    "none": 0.625
+   }
+  },
+  {
+   "answers": 229,
+   "rounds": 64994,
+   "examples": 186484,
+   "steps": 8124,
+   "loss_by_tokens": 2.128,
+   "loss": 0.60001,
+   "likeness_to_the_real_vector": 0.1152,
+   "tokens_right_after_the_restart": 3.443,
+   "on_the_same_rounds": {
+    "rounds": 120,
+    "predicted": 3.458,
+    "real": 4.533,
+    "none": 2.392
+   }
+  },
+  {
+   "answers": 230,
+   "rounds": 65098,
+   "examples": 186787,
+   "steps": 8137,
+   "loss_by_tokens": 4.4066,
+   "loss": 0.63595,
+   "likeness_to_the_real_vector": 0.0956,
+   "tokens_right_after_the_restart": 0.779,
+   "on_the_same_rounds": {
+    "rounds": 26,
+    "predicted": 0.808,
+    "real": 1.538,
+    "none": 0.846
+   }
+  },
+  {
+   "answers": 231,
+   "rounds": 65244,
+   "examples": 187183,
+   "steps": 8155,
+   "loss_by_tokens": 3.254,
+   "loss": 0.58144,
+   "likeness_to_the_real_vector": 0.1145,
+   "tokens_right_after_the_restart": 2.116,
+   "on_the_same_rounds": {
+    "rounds": 37,
+    "predicted": 2.108,
+    "real": 3.838,
+    "none": 1.432
+   }
+  },
+  {
+   "answers": 232,
+   "rounds": 65494,
+   "examples": 187877,
+   "steps": 8186,
+   "loss_by_tokens": 2.7775,
+   "loss": 0.59892,
+   "likeness_to_the_real_vector": 0.1067,
+   "tokens_right_after_the_restart": 2.436,
+   "on_the_same_rounds": {
+    "rounds": 62,
+    "predicted": 1.968,
+    "real": 3.0,
+    "none": 1.161
+   }
+  },
+  {
+   "answers": 233,
+   "rounds": 66007,
+   "examples": 189379,
+   "steps": 8250,
+   "loss_by_tokens": 1.8661,
+   "loss": 0.58461,
+   "likeness_to_the_real_vector": 0.1141,
+   "tokens_right_after_the_restart": 4.136,
+   "on_the_same_rounds": {
+    "rounds": 128,
+    "predicted": 4.43,
+    "real": 5.539,
+    "none": 2.727
+   }
+  },
+  {
+   "answers": 234,
+   "rounds": 66087,
+   "examples": 189598,
+   "steps": 8260,
+   "loss_by_tokens": 4.3896,
+   "loss": 0.62746,
+   "likeness_to_the_real_vector": 0.1084,
+   "tokens_right_after_the_restart": 0.75,
+   "on_the_same_rounds": {
+    "rounds": 20,
+    "predicted": 0.8,
+    "real": 1.15,
+    "none": 0.35
+   }
+  },
+  {
+   "answers": 235,
+   "rounds": 66631,
+   "examples": 191219,
+   "steps": 8328,
+   "loss_by_tokens": 2.4487,
+   "loss": 0.59481,
+   "likeness_to_the_real_vector": 0.115,
+   "tokens_right_after_the_restart": 2.866,
+   "on_the_same_rounds": {
+    "rounds": 136,
+    "predicted": 2.993,
+    "real": 3.919,
+    "none": 1.412
+   }
+  },
+  {
+   "answers": 236,
+   "rounds": 66675,
+   "examples": 191352,
+   "steps": 8334,
+   "loss_by_tokens": 3.7819,
+   "loss": 0.62859,
+   "likeness_to_the_real_vector": 0.1002,
+   "tokens_right_after_the_restart": 1.273,
+   "on_the_same_rounds": {
+    "rounds": 11,
+    "predicted": 1.0,
+    "real": 1.091,
+    "none": 0.364
+   }
+  },
+  {
+   "answers": 237,
+   "rounds": 67275,
+   "examples": 193135,
+   "steps": 8409,
+   "loss_by_tokens": 2.3774,
+   "loss": 0.57705,
+   "likeness_to_the_real_vector": 0.1268,
+   "tokens_right_after_the_restart": 2.925,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.653,
+    "real": 3.78,
+    "none": 1.587
+   }
+  },
+  {
+   "answers": 238,
+   "rounds": 67500,
+   "examples": 193743,
+   "steps": 8437,
+   "loss_by_tokens": 2.3269,
+   "loss": 0.59678,
+   "likeness_to_the_real_vector": 0.1143,
+   "tokens_right_after_the_restart": 3.022,
+   "on_the_same_rounds": {
+    "rounds": 57,
+    "predicted": 2.596,
+    "real": 3.614,
+    "none": 1.825
+   }
+  },
+  {
+   "answers": 239,
+   "rounds": 67895,
+   "examples": 194890,
+   "steps": 8486,
+   "loss_by_tokens": 2.08,
+   "loss": 0.58235,
+   "likeness_to_the_real_vector": 0.1155,
+   "tokens_right_after_the_restart": 3.595,
+   "on_the_same_rounds": {
+    "rounds": 98,
+    "predicted": 3.837,
+    "real": 5.041,
+    "none": 2.133
+   }
+  },
+  {
+   "answers": 240,
+   "rounds": 68145,
+   "examples": 195631,
+   "steps": 8518,
+   "loss_by_tokens": 1.9997,
+   "loss": 0.58672,
+   "likeness_to_the_real_vector": 0.1138,
+   "tokens_right_after_the_restart": 4.112,
+   "on_the_same_rounds": {
+    "rounds": 63,
+    "predicted": 4.492,
+    "real": 5.762,
+    "none": 2.921
+   }
+  },
+  {
+   "answers": 241,
+   "rounds": 68349,
+   "examples": 196202,
+   "steps": 8543,
+   "loss_by_tokens": 2.4639,
+   "loss": 0.58819,
+   "likeness_to_the_real_vector": 0.1166,
+   "tokens_right_after_the_restart": 2.583,
+   "on_the_same_rounds": {
+    "rounds": 51,
+    "predicted": 2.235,
+    "real": 3.725,
+    "none": 1.431
+   }
+  },
+  {
+   "answers": 242,
+   "rounds": 68949,
+   "examples": 197961,
+   "steps": 8618,
+   "loss_by_tokens": 2.1112,
+   "loss": 0.59985,
+   "likeness_to_the_real_vector": 0.116,
+   "tokens_right_after_the_restart": 3.597,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.66,
+    "real": 4.813,
+    "none": 2.113
+   }
+  },
+  {
+   "answers": 243,
+   "rounds": 69428,
+   "examples": 199425,
+   "steps": 8678,
+   "loss_by_tokens": 2.0693,
+   "loss": 0.59979,
+   "likeness_to_the_real_vector": 0.1129,
+   "tokens_right_after_the_restart": 3.405,
+   "on_the_same_rounds": {
+    "rounds": 120,
+    "predicted": 2.742,
+    "real": 4.958,
+    "none": 1.633
+   }
+  },
+  {
+   "answers": 244,
+   "rounds": 69649,
+   "examples": 200033,
+   "steps": 8706,
+   "loss_by_tokens": 1.9364,
+   "loss": 0.58795,
+   "likeness_to_the_real_vector": 0.1107,
+   "tokens_right_after_the_restart": 4.195,
+   "on_the_same_rounds": {
+    "rounds": 55,
+    "predicted": 4.273,
+    "real": 5.8,
+    "none": 3.145
+   }
+  },
+  {
+   "answers": 245,
+   "rounds": 69726,
+   "examples": 200237,
+   "steps": 8715,
+   "loss_by_tokens": 4.2073,
+   "loss": 0.63186,
+   "likeness_to_the_real_vector": 0.1028,
+   "tokens_right_after_the_restart": 0.662,
+   "on_the_same_rounds": {
+    "rounds": 19,
+    "predicted": 0.579,
+    "real": 1.368,
+    "none": 0.474
+   }
+  },
+  {
+   "answers": 246,
+   "rounds": 70326,
+   "examples": 201948,
+   "steps": 8790,
+   "loss_by_tokens": 2.3062,
+   "loss": 0.60802,
+   "likeness_to_the_real_vector": 0.1141,
+   "tokens_right_after_the_restart": 2.988,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.12,
+    "real": 4.02,
+    "none": 1.887
+   }
+  },
+  {
+   "answers": 247,
+   "rounds": 70470,
+   "examples": 202330,
+   "steps": 8808,
+   "loss_by_tokens": 3.8345,
+   "loss": 0.59513,
+   "likeness_to_the_real_vector": 0.1071,
+   "tokens_right_after_the_restart": 1.319,
+   "on_the_same_rounds": {
+    "rounds": 36,
+    "predicted": 1.028,
+    "real": 1.917,
+    "none": 0.611
+   }
+  },
+  {
+   "answers": 248,
+   "rounds": 70569,
+   "examples": 202615,
+   "steps": 8821,
+   "loss_by_tokens": 4.0893,
+   "loss": 0.6262,
+   "likeness_to_the_real_vector": 0.0998,
+   "tokens_right_after_the_restart": 0.99,
+   "on_the_same_rounds": {
+    "rounds": 25,
+    "predicted": 1.12,
+    "real": 2.04,
+    "none": 0.44
+   }
+  },
+  {
+   "answers": 249,
+   "rounds": 70790,
+   "examples": 203221,
+   "steps": 8848,
+   "loss_by_tokens": 2.1008,
+   "loss": 0.58066,
+   "likeness_to_the_real_vector": 0.1119,
+   "tokens_right_after_the_restart": 3.267,
+   "on_the_same_rounds": {
+    "rounds": 55,
+    "predicted": 3.182,
+    "real": 4.927,
+    "none": 2.291
+   }
+  },
+  {
+   "answers": 250,
+   "rounds": 70932,
+   "examples": 203629,
+   "steps": 8866,
+   "loss_by_tokens": 2.2156,
+   "loss": 0.62382,
+   "likeness_to_the_real_vector": 0.1032,
+   "tokens_right_after_the_restart": 3.169,
+   "on_the_same_rounds": {
+    "rounds": 36,
+    "predicted": 2.806,
+    "real": 4.194,
+    "none": 1.611
+   }
+  },
+  {
+   "answers": 251,
+   "rounds": 71318,
+   "examples": 204721,
+   "steps": 8914,
+   "loss_by_tokens": 2.2815,
+   "loss": 0.57675,
+   "likeness_to_the_real_vector": 0.1152,
+   "tokens_right_after_the_restart": 3.106,
+   "on_the_same_rounds": {
+    "rounds": 96,
+    "predicted": 3.125,
+    "real": 3.823,
+    "none": 2.01
+   }
+  },
+  {
+   "answers": 252,
+   "rounds": 71399,
+   "examples": 205004,
+   "steps": 8924,
+   "loss_by_tokens": 3.7567,
+   "loss": 0.59903,
+   "likeness_to_the_real_vector": 0.1093,
+   "tokens_right_after_the_restart": 1.284,
+   "on_the_same_rounds": {
+    "rounds": 20,
+    "predicted": 1.55,
+    "real": 2.6,
+    "none": 1.3
+   }
+  },
+  {
+   "answers": 253,
+   "rounds": 71508,
+   "examples": 205322,
+   "steps": 8938,
+   "loss_by_tokens": 4.3344,
+   "loss": 0.65416,
+   "likeness_to_the_real_vector": 0.0997,
+   "tokens_right_after_the_restart": 1.018,
+   "on_the_same_rounds": {
+    "rounds": 28,
+    "predicted": 1.464,
+    "real": 2.321,
+    "none": 1.107
+   }
+  },
+  {
+   "answers": 254,
+   "rounds": 71849,
+   "examples": 206368,
+   "steps": 8981,
+   "loss_by_tokens": 2.6075,
+   "loss": 0.58436,
+   "likeness_to_the_real_vector": 0.1112,
+   "tokens_right_after_the_restart": 2.372,
+   "on_the_same_rounds": {
+    "rounds": 85,
+    "predicted": 2.647,
+    "real": 3.847,
+    "none": 1.6
+   }
+  },
+  {
+   "answers": 255,
+   "rounds": 72138,
+   "examples": 207207,
+   "steps": 9017,
+   "loss_by_tokens": 2.3557,
+   "loss": 0.57338,
+   "likeness_to_the_real_vector": 0.12,
+   "tokens_right_after_the_restart": 3.26,
+   "on_the_same_rounds": {
+    "rounds": 72,
+    "predicted": 2.861,
+    "real": 4.417,
+    "none": 1.556
+   }
+  },
+  {
+   "answers": 256,
+   "rounds": 72546,
+   "examples": 208378,
+   "steps": 9068,
+   "loss_by_tokens": 1.6525,
+   "loss": 0.58233,
+   "likeness_to_the_real_vector": 0.1176,
+   "tokens_right_after_the_restart": 4.451,
+   "on_the_same_rounds": {
+    "rounds": 102,
+    "predicted": 4.039,
+    "real": 5.765,
+    "none": 2.01
+   }
+  },
+  {
+   "answers": 257,
+   "rounds": 72649,
+   "examples": 208676,
+   "steps": 9081,
+   "loss_by_tokens": 4.7165,
+   "loss": 0.61746,
+   "likeness_to_the_real_vector": 0.1049,
+   "tokens_right_after_the_restart": 0.427,
+   "on_the_same_rounds": {
+    "rounds": 26,
+    "predicted": 0.308,
+    "real": 0.423,
+    "none": 0.115
+   }
+  },
+  {
+   "answers": 258,
+   "rounds": 72863,
+   "examples": 209254,
+   "steps": 9107,
+   "loss_by_tokens": 2.6923,
+   "loss": 0.57782,
+   "likeness_to_the_real_vector": 0.1144,
+   "tokens_right_after_the_restart": 2.579,
+   "on_the_same_rounds": {
+    "rounds": 53,
+    "predicted": 2.585,
+    "real": 3.019,
+    "none": 1.528
+   }
+  },
+  {
+   "answers": 259,
+   "rounds": 73463,
+   "examples": 211056,
+   "steps": 9182,
+   "loss_by_tokens": 1.9624,
+   "loss": 0.58447,
+   "likeness_to_the_real_vector": 0.1164,
+   "tokens_right_after_the_restart": 3.513,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.433,
+    "real": 5.613,
+    "none": 1.653
+   }
+  },
+  {
+   "answers": 260,
+   "rounds": 73575,
+   "examples": 211408,
+   "steps": 9196,
+   "loss_by_tokens": 4.7319,
+   "loss": 0.594,
+   "likeness_to_the_real_vector": 0.1056,
+   "tokens_right_after_the_restart": 0.518,
+   "on_the_same_rounds": {
+    "rounds": 28,
+    "predicted": 0.536,
+    "real": 1.25,
+    "none": 0.429
+   }
+  },
+  {
+   "answers": 261,
+   "rounds": 73599,
+   "examples": 211474,
+   "steps": 9199,
+   "loss_by_tokens": 3.7907,
+   "loss": 0.62094,
+   "likeness_to_the_real_vector": 0.1146,
+   "tokens_right_after_the_restart": 0.667,
+   "on_the_same_rounds": {
+    "rounds": 6,
+    "predicted": 0.167,
+    "real": 1.0,
+    "none": 0.0
+   }
+  },
+  {
+   "answers": 262,
+   "rounds": 74199,
+   "examples": 213181,
+   "steps": 9274,
+   "loss_by_tokens": 0.9747,
+   "loss": 0.5709,
+   "likeness_to_the_real_vector": 0.1092,
+   "tokens_right_after_the_restart": 8.255,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 8.053,
+    "real": 10.553,
+    "none": 5.493
+   }
+  },
+  {
+   "answers": 263,
+   "rounds": 74294,
+   "examples": 213439,
+   "steps": 9286,
+   "loss_by_tokens": 3.9841,
+   "loss": 0.61241,
+   "likeness_to_the_real_vector": 0.0986,
+   "tokens_right_after_the_restart": 0.926,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 0.833,
+    "real": 1.542,
+    "none": 0.833
+   }
+  },
+  {
+   "answers": 264,
+   "rounds": 74516,
+   "examples": 214071,
+   "steps": 9314,
+   "loss_by_tokens": 2.2867,
+   "loss": 0.57689,
+   "likeness_to_the_real_vector": 0.1125,
+   "tokens_right_after_the_restart": 3.694,
+   "on_the_same_rounds": {
+    "rounds": 56,
+    "predicted": 3.214,
+    "real": 4.589,
+    "none": 1.857
+   }
+  },
+  {
+   "answers": 265,
+   "rounds": 75116,
+   "examples": 215778,
+   "steps": 9389,
+   "loss_by_tokens": 2.3768,
+   "loss": 0.55416,
+   "likeness_to_the_real_vector": 0.131,
+   "tokens_right_after_the_restart": 2.807,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.653,
+    "real": 3.16,
+    "none": 1.4
+   }
+  },
+  {
+   "answers": 266,
+   "rounds": 75311,
+   "examples": 216328,
+   "steps": 9413,
+   "loss_by_tokens": 2.3574,
+   "loss": 0.5623,
+   "likeness_to_the_real_vector": 0.12,
+   "tokens_right_after_the_restart": 3.103,
+   "on_the_same_rounds": {
+    "rounds": 48,
+    "predicted": 4.125,
+    "real": 5.646,
+    "none": 2.896
+   }
+  },
+  {
+   "answers": 267,
+   "rounds": 75911,
+   "examples": 218086,
+   "steps": 9488,
+   "loss_by_tokens": 2.0181,
+   "loss": 0.56619,
+   "likeness_to_the_real_vector": 0.1175,
+   "tokens_right_after_the_restart": 3.882,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.953,
+    "real": 5.467,
+    "none": 1.58
+   }
+  },
+  {
+   "answers": 268,
+   "rounds": 76138,
+   "examples": 218782,
+   "steps": 9517,
+   "loss_by_tokens": 1.7144,
+   "loss": 0.56094,
+   "likeness_to_the_real_vector": 0.1178,
+   "tokens_right_after_the_restart": 4.775,
+   "on_the_same_rounds": {
+    "rounds": 57,
+    "predicted": 5.193,
+    "real": 6.509,
+    "none": 3.526
+   }
+  },
+  {
+   "answers": 269,
+   "rounds": 76232,
+   "examples": 219058,
+   "steps": 9529,
+   "loss_by_tokens": 3.7945,
+   "loss": 0.60434,
+   "likeness_to_the_real_vector": 0.1154,
+   "tokens_right_after_the_restart": 1.213,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 0.875,
+    "real": 1.958,
+    "none": 0.75
+   }
+  },
+  {
+   "answers": 270,
+   "rounds": 76832,
+   "examples": 220811,
+   "steps": 9604,
+   "loss_by_tokens": 2.1313,
+   "loss": 0.55523,
+   "likeness_to_the_real_vector": 0.1252,
+   "tokens_right_after_the_restart": 3.27,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.58,
+    "real": 4.9,
+    "none": 2.193
+   }
+  },
+  {
+   "answers": 271,
+   "rounds": 76928,
+   "examples": 221068,
+   "steps": 9616,
+   "loss_by_tokens": 4.7791,
+   "loss": 0.61895,
+   "likeness_to_the_real_vector": 0.1063,
+   "tokens_right_after_the_restart": 0.562,
+   "on_the_same_rounds": {
+    "rounds": 24,
+    "predicted": 0.417,
+    "real": 1.625,
+    "none": 0.542
+   }
+  },
+  {
+   "answers": 272,
+   "rounds": 77528,
+   "examples": 222809,
+   "steps": 9691,
+   "loss_by_tokens": 2.0241,
+   "loss": 0.58745,
+   "likeness_to_the_real_vector": 0.1124,
+   "tokens_right_after_the_restart": 3.768,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.873,
+    "real": 4.973,
+    "none": 1.813
+   }
+  },
+  {
+   "answers": 273,
+   "rounds": 77623,
+   "examples": 223080,
+   "steps": 9702,
+   "loss_by_tokens": 4.2588,
+   "loss": 0.61834,
+   "likeness_to_the_real_vector": 0.1043,
+   "tokens_right_after_the_restart": 1.179,
+   "on_the_same_rounds": {
+    "rounds": 23,
+    "predicted": 0.739,
+    "real": 1.87,
+    "none": 0.739
+   }
+  },
+  {
+   "answers": 274,
+   "rounds": 77768,
+   "examples": 223509,
+   "steps": 9721,
+   "loss_by_tokens": 3.7205,
+   "loss": 0.58712,
+   "likeness_to_the_real_vector": 0.1032,
+   "tokens_right_after_the_restart": 1.29,
+   "on_the_same_rounds": {
+    "rounds": 37,
+    "predicted": 1.243,
+    "real": 1.865,
+    "none": 0.784
+   }
+  },
+  {
+   "answers": 275,
+   "rounds": 78361,
+   "examples": 225290,
+   "steps": 9795,
+   "loss_by_tokens": 2.1279,
+   "loss": 0.56506,
+   "likeness_to_the_real_vector": 0.1244,
+   "tokens_right_after_the_restart": 3.45,
+   "on_the_same_rounds": {
+    "rounds": 148,
+    "predicted": 3.115,
+    "real": 4.514,
+    "none": 1.297
+   }
+  },
+  {
+   "answers": 276,
+   "rounds": 78961,
+   "examples": 227022,
+   "steps": 9870,
+   "loss_by_tokens": 2.1745,
+   "loss": 0.56366,
+   "likeness_to_the_real_vector": 0.1279,
+   "tokens_right_after_the_restart": 3.22,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.047,
+    "real": 3.92,
+    "none": 1.693
+   }
+  },
+  {
+   "answers": 277,
+   "rounds": 79417,
+   "examples": 228297,
+   "steps": 9927,
+   "loss_by_tokens": 2.0216,
+   "loss": 0.56427,
+   "likeness_to_the_real_vector": 0.125,
+   "tokens_right_after_the_restart": 4.452,
+   "on_the_same_rounds": {
+    "rounds": 114,
+    "predicted": 4.272,
+    "real": 5.535,
+    "none": 2.605
+   }
+  },
+  {
+   "answers": 278,
+   "rounds": 79469,
+   "examples": 228439,
+   "steps": 9933,
+   "loss_by_tokens": 4.5339,
+   "loss": 0.62737,
+   "likeness_to_the_real_vector": 0.102,
+   "tokens_right_after_the_restart": 0.904,
+   "on_the_same_rounds": {
+    "rounds": 13,
+    "predicted": 1.231,
+    "real": 1.308,
+    "none": 0.538
+   }
+  },
+  {
+   "answers": 279,
+   "rounds": 79794,
+   "examples": 229380,
+   "steps": 9974,
+   "loss_by_tokens": 3.1307,
+   "loss": 0.56861,
+   "likeness_to_the_real_vector": 0.1203,
+   "tokens_right_after_the_restart": 2.449,
+   "on_the_same_rounds": {
+    "rounds": 81,
+    "predicted": 2.296,
+    "real": 2.778,
+    "none": 1.086
+   }
+  },
+  {
+   "answers": 280,
+   "rounds": 80082,
+   "examples": 230225,
+   "steps": 10010,
+   "loss_by_tokens": 2.4797,
+   "loss": 0.58218,
+   "likeness_to_the_real_vector": 0.1148,
+   "tokens_right_after_the_restart": 2.729,
+   "on_the_same_rounds": {
+    "rounds": 72,
+    "predicted": 2.986,
+    "real": 4.236,
+    "none": 1.764
+   }
+  },
+  {
+   "answers": 281,
+   "rounds": 80414,
+   "examples": 231120,
+   "steps": 10051,
+   "loss_by_tokens": 2.0325,
+   "loss": 0.58537,
+   "likeness_to_the_real_vector": 0.1139,
+   "tokens_right_after_the_restart": 3.831,
+   "on_the_same_rounds": {
+    "rounds": 83,
+    "predicted": 3.988,
+    "real": 5.337,
+    "none": 2.096
+   }
+  },
+  {
+   "answers": 282,
+   "rounds": 80767,
+   "examples": 232148,
+   "steps": 10095,
+   "loss_by_tokens": 2.5167,
+   "loss": 0.56763,
+   "likeness_to_the_real_vector": 0.1161,
+   "tokens_right_after_the_restart": 2.569,
+   "on_the_same_rounds": {
+    "rounds": 88,
+    "predicted": 2.386,
+    "real": 3.227,
+    "none": 1.455
+   }
+  },
+  {
+   "answers": 283,
+   "rounds": 80843,
+   "examples": 232387,
+   "steps": 10105,
+   "loss_by_tokens": 4.57,
+   "loss": 0.61546,
+   "likeness_to_the_real_vector": 0.0994,
+   "tokens_right_after_the_restart": 0.605,
+   "on_the_same_rounds": {
+    "rounds": 19,
+    "predicted": 0.737,
+    "real": 1.105,
+    "none": 0.316
+   }
+  },
+  {
+   "answers": 284,
+   "rounds": 81260,
+   "examples": 233574,
+   "steps": 10157,
+   "loss_by_tokens": 2.461,
+   "loss": 0.56633,
+   "likeness_to_the_real_vector": 0.1171,
+   "tokens_right_after_the_restart": 2.535,
+   "on_the_same_rounds": {
+    "rounds": 105,
+    "predicted": 2.79,
+    "real": 3.943,
+    "none": 1.6
+   }
+  },
+  {
+   "answers": 285,
+   "rounds": 81809,
+   "examples": 235164,
+   "steps": 10226,
+   "loss_by_tokens": 2.518,
+   "loss": 0.57483,
+   "likeness_to_the_real_vector": 0.1185,
+   "tokens_right_after_the_restart": 2.699,
+   "on_the_same_rounds": {
+    "rounds": 137,
+    "predicted": 2.942,
+    "real": 3.635,
+    "none": 1.343
+   }
+  },
+  {
+   "answers": 286,
+   "rounds": 81899,
+   "examples": 235421,
+   "steps": 10237,
+   "loss_by_tokens": 3.6348,
+   "loss": 0.60932,
+   "likeness_to_the_real_vector": 0.1103,
+   "tokens_right_after_the_restart": 1.222,
+   "on_the_same_rounds": {
+    "rounds": 22,
+    "predicted": 1.591,
+    "real": 2.591,
+    "none": 0.727
+   }
+  },
+  {
+   "answers": 287,
+   "rounds": 82499,
+   "examples": 237086,
+   "steps": 10312,
+   "loss_by_tokens": 1.9686,
+   "loss": 0.56231,
+   "likeness_to_the_real_vector": 0.1285,
+   "tokens_right_after_the_restart": 4.237,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 4.153,
+    "real": 5.52,
+    "none": 2.373
+   }
+  },
+  {
+   "answers": 288,
+   "rounds": 82580,
+   "examples": 237341,
+   "steps": 10322,
+   "loss_by_tokens": 4.3299,
+   "loss": 0.62655,
+   "likeness_to_the_real_vector": 0.1073,
+   "tokens_right_after_the_restart": 0.679,
+   "on_the_same_rounds": {
+    "rounds": 21,
+    "predicted": 0.905,
+    "real": 1.286,
+    "none": 0.286
+   }
+  },
+  {
+   "answers": 289,
+   "rounds": 82622,
+   "examples": 237453,
+   "steps": 10327,
+   "loss_by_tokens": 4.3972,
+   "loss": 0.60325,
+   "likeness_to_the_real_vector": 0.1024,
+   "tokens_right_after_the_restart": 0.833,
+   "on_the_same_rounds": {
+    "rounds": 10,
+    "predicted": 0.3,
+    "real": 1.2,
+    "none": 0.1
+   }
+  },
+  {
+   "answers": 290,
+   "rounds": 82994,
+   "examples": 238519,
+   "steps": 10374,
+   "loss_by_tokens": 2.5052,
+   "loss": 0.58585,
+   "likeness_to_the_real_vector": 0.1224,
+   "tokens_right_after_the_restart": 2.425,
+   "on_the_same_rounds": {
+    "rounds": 93,
+    "predicted": 2.323,
+    "real": 3.355,
+    "none": 1.452
+   }
+  },
+  {
+   "answers": 291,
+   "rounds": 83100,
+   "examples": 238821,
+   "steps": 10387,
+   "loss_by_tokens": 2.0017,
+   "loss": 0.56696,
+   "likeness_to_the_real_vector": 0.117,
+   "tokens_right_after_the_restart": 4.057,
+   "on_the_same_rounds": {
+    "rounds": 27,
+    "predicted": 3.815,
+    "real": 4.852,
+    "none": 3.111
+   }
+  },
+  {
+   "answers": 292,
+   "rounds": 83700,
+   "examples": 240554,
+   "steps": 10462,
+   "loss_by_tokens": 0.8271,
+   "loss": 0.55235,
+   "likeness_to_the_real_vector": 0.1076,
+   "tokens_right_after_the_restart": 7.922,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 8.133,
+    "real": 11.047,
+    "none": 4.887
+   }
+  },
+  {
+   "answers": 293,
+   "rounds": 84300,
+   "examples": 242219,
+   "steps": 10537,
+   "loss_by_tokens": 1.8252,
+   "loss": 0.5337,
+   "likeness_to_the_real_vector": 0.1271,
+   "tokens_right_after_the_restart": 4.4,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 4.047,
+    "real": 5.613,
+    "none": 2.153
+   }
+  },
+  {
+   "answers": 294,
+   "rounds": 84375,
+   "examples": 242452,
+   "steps": 10546,
+   "loss_by_tokens": 5.0171,
+   "loss": 0.61015,
+   "likeness_to_the_real_vector": 0.1036,
+   "tokens_right_after_the_restart": 0.4,
+   "on_the_same_rounds": {
+    "rounds": 18,
+    "predicted": 0.444,
+    "real": 1.0,
+    "none": 0.167
+   }
+  },
+  {
+   "answers": 295,
+   "rounds": 84607,
+   "examples": 243104,
+   "steps": 10575,
+   "loss_by_tokens": 2.2808,
+   "loss": 0.5706,
+   "likeness_to_the_real_vector": 0.1207,
+   "tokens_right_after_the_restart": 2.651,
+   "on_the_same_rounds": {
+    "rounds": 58,
+    "predicted": 2.069,
+    "real": 3.483,
+    "none": 1.5
+   }
+  },
+  {
+   "answers": 296,
+   "rounds": 84730,
+   "examples": 243454,
+   "steps": 10591,
+   "loss_by_tokens": 4.3158,
+   "loss": 0.60018,
+   "likeness_to_the_real_vector": 0.1132,
+   "tokens_right_after_the_restart": 0.919,
+   "on_the_same_rounds": {
+    "rounds": 31,
+    "predicted": 1.0,
+    "real": 0.903,
+    "none": 0.516
+   }
+  },
+  {
+   "answers": 297,
+   "rounds": 84810,
+   "examples": 243697,
+   "steps": 10601,
+   "loss_by_tokens": 4.742,
+   "loss": 0.63392,
+   "likeness_to_the_real_vector": 0.1013,
+   "tokens_right_after_the_restart": 0.562,
+   "on_the_same_rounds": {
+    "rounds": 20,
+    "predicted": 0.65,
+    "real": 1.05,
+    "none": 0.6
+   }
+  },
+  {
+   "answers": 298,
+   "rounds": 85065,
+   "examples": 244479,
+   "steps": 10633,
+   "loss_by_tokens": 2.77,
+   "loss": 0.58234,
+   "likeness_to_the_real_vector": 0.1191,
+   "tokens_right_after_the_restart": 2.063,
+   "on_the_same_rounds": {
+    "rounds": 64,
+    "predicted": 2.266,
+    "real": 3.531,
+    "none": 1.625
+   }
+  },
+  {
+   "answers": 299,
+   "rounds": 85417,
+   "examples": 245472,
+   "steps": 10677,
+   "loss_by_tokens": 2.2822,
+   "loss": 0.57829,
+   "likeness_to_the_real_vector": 0.113,
+   "tokens_right_after_the_restart": 2.699,
+   "on_the_same_rounds": {
+    "rounds": 88,
+    "predicted": 2.977,
+    "real": 4.375,
+    "none": 1.989
+   }
+  },
+  {
+   "answers": 300,
+   "rounds": 86017,
+   "examples": 247241,
+   "steps": 10752,
+   "loss_by_tokens": 2.1489,
+   "loss": 0.55893,
+   "likeness_to_the_real_vector": 0.1237,
+   "tokens_right_after_the_restart": 3.502,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.22,
+    "real": 4.54,
+    "none": 1.96
+   }
+  },
+  {
+   "answers": 301,
+   "rounds": 86617,
+   "examples": 249022,
+   "steps": 10827,
+   "loss_by_tokens": 2.1969,
+   "loss": 0.57147,
+   "likeness_to_the_real_vector": 0.1202,
+   "tokens_right_after_the_restart": 3.407,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 4.067,
+    "real": 4.72,
+    "none": 2.147
+   }
+  },
+  {
+   "answers": 302,
+   "rounds": 86739,
+   "examples": 249366,
+   "steps": 10842,
+   "loss_by_tokens": 4.2537,
+   "loss": 0.60098,
+   "likeness_to_the_real_vector": 0.1048,
+   "tokens_right_after_the_restart": 0.893,
+   "on_the_same_rounds": {
+    "rounds": 30,
+    "predicted": 1.3,
+    "real": 1.533,
+    "none": 0.7
+   }
+  },
+  {
+   "answers": 303,
+   "rounds": 87339,
+   "examples": 251103,
+   "steps": 10917,
+   "loss_by_tokens": 2.1236,
+   "loss": 0.57564,
+   "likeness_to_the_real_vector": 0.1273,
+   "tokens_right_after_the_restart": 3.22,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.173,
+    "real": 4.853,
+    "none": 1.573
+   }
+  },
+  {
+   "answers": 304,
+   "rounds": 87455,
+   "examples": 251462,
+   "steps": 10931,
+   "loss_by_tokens": 2.3871,
+   "loss": 0.55484,
+   "likeness_to_the_real_vector": 0.1286,
+   "tokens_right_after_the_restart": 2.491,
+   "on_the_same_rounds": {
+    "rounds": 29,
+    "predicted": 2.655,
+    "real": 4.724,
+    "none": 1.621
+   }
+  },
+  {
+   "answers": 305,
+   "rounds": 87800,
+   "examples": 252419,
+   "steps": 10975,
+   "loss_by_tokens": 2.1532,
+   "loss": 0.59031,
+   "likeness_to_the_real_vector": 0.1197,
+   "tokens_right_after_the_restart": 3.226,
+   "on_the_same_rounds": {
+    "rounds": 87,
+    "predicted": 3.287,
+    "real": 4.471,
+    "none": 1.793
+   }
+  },
+  {
+   "answers": 306,
+   "rounds": 87931,
+   "examples": 252801,
+   "steps": 10991,
+   "loss_by_tokens": 2.1317,
+   "loss": 0.56306,
+   "likeness_to_the_real_vector": 0.1131,
+   "tokens_right_after_the_restart": 4.16,
+   "on_the_same_rounds": {
+    "rounds": 32,
+    "predicted": 4.688,
+    "real": 6.0,
+    "none": 2.875
+   }
+  },
+  {
+   "answers": 307,
+   "rounds": 88190,
+   "examples": 253549,
+   "steps": 11023,
+   "loss_by_tokens": 2.5722,
+   "loss": 0.58987,
+   "likeness_to_the_real_vector": 0.1208,
+   "tokens_right_after_the_restart": 3.297,
+   "on_the_same_rounds": {
+    "rounds": 65,
+    "predicted": 3.262,
+    "real": 4.477,
+    "none": 1.538
+   }
+  },
+  {
+   "answers": 308,
+   "rounds": 88604,
+   "examples": 254713,
+   "steps": 11075,
+   "loss_by_tokens": 2.022,
+   "loss": 0.56081,
+   "likeness_to_the_real_vector": 0.1288,
+   "tokens_right_after_the_restart": 3.471,
+   "on_the_same_rounds": {
+    "rounds": 104,
+    "predicted": 3.615,
+    "real": 4.644,
+    "none": 2.163
+   }
+  },
+  {
+   "answers": 309,
+   "rounds": 88843,
+   "examples": 255355,
+   "steps": 11105,
+   "loss_by_tokens": 2.6787,
+   "loss": 0.55778,
+   "likeness_to_the_real_vector": 0.1109,
+   "tokens_right_after_the_restart": 4.138,
+   "on_the_same_rounds": {
+    "rounds": 59,
+    "predicted": 4.153,
+    "real": 6.288,
+    "none": 2.424
+   }
+  },
+  {
+   "answers": 310,
+   "rounds": 89259,
+   "examples": 256503,
+   "steps": 11157,
+   "loss_by_tokens": 2.3246,
+   "loss": 0.55363,
+   "likeness_to_the_real_vector": 0.131,
+   "tokens_right_after_the_restart": 2.863,
+   "on_the_same_rounds": {
+    "rounds": 104,
+    "predicted": 2.481,
+    "real": 3.644,
+    "none": 1.529
+   }
+  },
+  {
+   "answers": 311,
+   "rounds": 89668,
+   "examples": 257704,
+   "steps": 11208,
+   "loss_by_tokens": 2.1052,
+   "loss": 0.56033,
+   "likeness_to_the_real_vector": 0.1205,
+   "tokens_right_after_the_restart": 3.46,
+   "on_the_same_rounds": {
+    "rounds": 103,
+    "predicted": 3.621,
+    "real": 4.592,
+    "none": 2.165
+   }
+  },
+  {
+   "answers": 312,
+   "rounds": 90065,
+   "examples": 258873,
+   "steps": 11258,
+   "loss_by_tokens": 2.3304,
+   "loss": 0.55366,
+   "likeness_to_the_real_vector": 0.1257,
+   "tokens_right_after_the_restart": 2.839,
+   "on_the_same_rounds": {
+    "rounds": 99,
+    "predicted": 3.091,
+    "real": 4.152,
+    "none": 1.475
+   }
+  },
+  {
+   "answers": 313,
+   "rounds": 90290,
+   "examples": 259518,
+   "steps": 11286,
+   "loss_by_tokens": 1.9028,
+   "loss": 0.5497,
+   "likeness_to_the_real_vector": 0.1258,
+   "tokens_right_after_the_restart": 4.049,
+   "on_the_same_rounds": {
+    "rounds": 56,
+    "predicted": 3.929,
+    "real": 6.339,
+    "none": 2.679
+   }
+  },
+  {
+   "answers": 314,
+   "rounds": 90655,
+   "examples": 260569,
+   "steps": 11331,
+   "loss_by_tokens": 1.9645,
+   "loss": 0.5567,
+   "likeness_to_the_real_vector": 0.1257,
+   "tokens_right_after_the_restart": 3.704,
+   "on_the_same_rounds": {
+    "rounds": 91,
+    "predicted": 4.011,
+    "real": 5.44,
+    "none": 2.505
+   }
+  },
+  {
+   "answers": 315,
+   "rounds": 90776,
+   "examples": 260941,
+   "steps": 11347,
+   "loss_by_tokens": 3.9209,
+   "loss": 0.60269,
+   "likeness_to_the_real_vector": 0.1115,
+   "tokens_right_after_the_restart": 1.347,
+   "on_the_same_rounds": {
+    "rounds": 31,
+    "predicted": 1.29,
+    "real": 1.806,
+    "none": 0.742
+   }
+  },
+  {
+   "answers": 316,
+   "rounds": 90890,
+   "examples": 261269,
+   "steps": 11361,
+   "loss_by_tokens": 4.4829,
+   "loss": 0.60922,
+   "likeness_to_the_real_vector": 0.1147,
+   "tokens_right_after_the_restart": 0.904,
+   "on_the_same_rounds": {
+    "rounds": 28,
+    "predicted": 1.179,
+    "real": 1.571,
+    "none": 0.821
+   }
+  },
+  {
+   "answers": 317,
+   "rounds": 91270,
+   "examples": 262366,
+   "steps": 11408,
+   "loss_by_tokens": 2.2733,
+   "loss": 0.56609,
+   "likeness_to_the_real_vector": 0.1279,
+   "tokens_right_after_the_restart": 2.666,
+   "on_the_same_rounds": {
+    "rounds": 95,
+    "predicted": 3.105,
+    "real": 3.832,
+    "none": 1.232
+   }
+  },
+  {
+   "answers": 318,
+   "rounds": 91565,
+   "examples": 263232,
+   "steps": 11445,
+   "loss_by_tokens": 2.2312,
+   "loss": 0.57674,
+   "likeness_to_the_real_vector": 0.117,
+   "tokens_right_after_the_restart": 3.22,
+   "on_the_same_rounds": {
+    "rounds": 74,
+    "predicted": 2.757,
+    "real": 4.311,
+    "none": 1.554
+   }
+  },
+  {
+   "answers": 319,
+   "rounds": 91618,
+   "examples": 263374,
+   "steps": 11452,
+   "loss_by_tokens": 4.1136,
+   "loss": 0.6093,
+   "likeness_to_the_real_vector": 0.1103,
+   "tokens_right_after_the_restart": 1.113,
+   "on_the_same_rounds": {
+    "rounds": 13,
+    "predicted": 1.154,
+    "real": 2.077,
+    "none": 0.538
+   }
+  },
+  {
+   "answers": 320,
+   "rounds": 92218,
+   "examples": 265139,
+   "steps": 11527,
+   "loss_by_tokens": 0.5849,
+   "loss": 0.51166,
+   "likeness_to_the_real_vector": 0.1336,
+   "tokens_right_after_the_restart": 10.775,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 10.693,
+    "real": 11.547,
+    "none": 6.167
+   }
+  },
+  {
+   "answers": 321,
+   "rounds": 92435,
+   "examples": 265822,
+   "steps": 11554,
+   "loss_by_tokens": 2.0505,
+   "loss": 0.56331,
+   "likeness_to_the_real_vector": 0.1188,
+   "tokens_right_after_the_restart": 3.631,
+   "on_the_same_rounds": {
+    "rounds": 54,
+    "predicted": 4.056,
+    "real": 4.907,
+    "none": 1.741
+   }
+  },
+  {
+   "answers": 322,
+   "rounds": 92519,
+   "examples": 266075,
+   "steps": 11564,
+   "loss_by_tokens": 4.4208,
+   "loss": 0.60227,
+   "likeness_to_the_real_vector": 0.1063,
+   "tokens_right_after_the_restart": 0.75,
+   "on_the_same_rounds": {
+    "rounds": 21,
+    "predicted": 1.238,
+    "real": 2.0,
+    "none": 0.762
+   }
+  },
+  {
+   "answers": 323,
+   "rounds": 93119,
+   "examples": 267815,
+   "steps": 11639,
+   "loss_by_tokens": 0.657,
+   "loss": 0.53126,
+   "likeness_to_the_real_vector": 0.1042,
+   "tokens_right_after_the_restart": 10.61,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 10.54,
+    "real": 12.253,
+    "none": 5.187
+   }
+  },
+  {
+   "answers": 324,
+   "rounds": 93260,
+   "examples": 268200,
+   "steps": 11657,
+   "loss_by_tokens": 2.4064,
+   "loss": 0.56996,
+   "likeness_to_the_real_vector": 0.1175,
+   "tokens_right_after_the_restart": 3.035,
+   "on_the_same_rounds": {
+    "rounds": 36,
+    "predicted": 3.361,
+    "real": 5.056,
+    "none": 1.75
+   }
+  },
+  {
+   "answers": 325,
+   "rounds": 93443,
+   "examples": 268714,
+   "steps": 11680,
+   "loss_by_tokens": 2.2345,
+   "loss": 0.55278,
+   "likeness_to_the_real_vector": 0.127,
+   "tokens_right_after_the_restart": 2.836,
+   "on_the_same_rounds": {
+    "rounds": 45,
+    "predicted": 2.844,
+    "real": 4.844,
+    "none": 1.778
+   }
+  },
+  {
+   "answers": 326,
+   "rounds": 94043,
+   "examples": 270528,
+   "steps": 11755,
+   "loss_by_tokens": 2.393,
+   "loss": 0.58529,
+   "likeness_to_the_real_vector": 0.1231,
+   "tokens_right_after_the_restart": 2.685,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 2.52,
+    "real": 3.253,
+    "none": 1.347
+   }
+  },
+  {
+   "answers": 327,
+   "rounds": 94643,
+   "examples": 272220,
+   "steps": 11830,
+   "loss_by_tokens": 2.4081,
+   "loss": 0.57007,
+   "likeness_to_the_real_vector": 0.1346,
+   "tokens_right_after_the_restart": 3.255,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 3.353,
+    "real": 4.313,
+    "none": 1.8
+   }
+  },
+  {
+   "answers": 328,
+   "rounds": 94720,
+   "examples": 272411,
+   "steps": 11840,
+   "loss_by_tokens": 3.0143,
+   "loss": 0.59506,
+   "likeness_to_the_real_vector": 0.1077,
+   "tokens_right_after_the_restart": 2.039,
+   "on_the_same_rounds": {
+    "rounds": 20,
+    "predicted": 1.6,
+    "real": 2.15,
+    "none": 1.3
+   }
+  },
+  {
+   "answers": 329,
+   "rounds": 94878,
+   "examples": 272863,
+   "steps": 11859,
+   "loss_by_tokens": 2.1294,
+   "loss": 0.55644,
+   "likeness_to_the_real_vector": 0.1223,
+   "tokens_right_after_the_restart": 3.994,
+   "on_the_same_rounds": {
+    "rounds": 39,
+    "predicted": 3.846,
+    "real": 4.718,
+    "none": 2.179
+   }
+  },
+  {
+   "answers": 330,
+   "rounds": 95318,
+   "examples": 274025,
+   "steps": 11914,
+   "loss_by_tokens": 2.0106,
+   "loss": 0.56048,
+   "likeness_to_the_real_vector": 0.1306,
+   "tokens_right_after_the_restart": 3.645,
+   "on_the_same_rounds": {
+    "rounds": 110,
+    "predicted": 3.618,
+    "real": 5.0,
+    "none": 2.536
+   }
+  },
+  {
+   "answers": 331,
+   "rounds": 95425,
+   "examples": 274343,
+   "steps": 11928,
+   "loss_by_tokens": 3.6551,
+   "loss": 0.59521,
+   "likeness_to_the_real_vector": 0.107,
+   "tokens_right_after_the_restart": 1.701,
+   "on_the_same_rounds": {
+    "rounds": 27,
+    "predicted": 2.481,
+    "real": 3.667,
+    "none": 1.185
+   }
+  },
+  {
+   "answers": 332,
+   "rounds": 95461,
+   "examples": 274454,
+   "steps": 11932,
+   "loss_by_tokens": 3.5508,
+   "loss": 0.5902,
+   "likeness_to_the_real_vector": 0.115,
+   "tokens_right_after_the_restart": 1.417,
+   "on_the_same_rounds": {
+    "rounds": 9,
+    "predicted": 1.444,
+    "real": 2.111,
+    "none": 0.333
+   }
+  },
+  {
+   "answers": 333,
+   "rounds": 95565,
+   "examples": 274754,
+   "steps": 11945,
+   "loss_by_tokens": 4.4849,
+   "loss": 0.58959,
+   "likeness_to_the_real_vector": 0.1159,
+   "tokens_right_after_the_restart": 0.76,
+   "on_the_same_rounds": {
+    "rounds": 26,
+    "predicted": 0.692,
+    "real": 1.308,
+    "none": 0.308
+   }
+  },
+  {
+   "answers": 334,
+   "rounds": 95646,
+   "examples": 274987,
+   "steps": 11955,
+   "loss_by_tokens": 4.1408,
+   "loss": 0.5786,
+   "likeness_to_the_real_vector": 0.1143,
+   "tokens_right_after_the_restart": 1.185,
+   "on_the_same_rounds": {
+    "rounds": 20,
+    "predicted": 0.85,
+    "real": 1.15,
+    "none": 0.65
+   }
+  },
+  {
+   "answers": 335,
+   "rounds": 95695,
+   "examples": 275102,
+   "steps": 11961,
+   "loss_by_tokens": 5.0801,
+   "loss": 0.6116,
+   "likeness_to_the_real_vector": 0.1127,
+   "tokens_right_after_the_restart": 0.571,
+   "on_the_same_rounds": {
+    "rounds": 12,
+    "predicted": 0.667,
+    "real": 0.583,
+    "none": 0.5
+   }
+  },
+  {
+   "answers": 336,
+   "rounds": 95895,
+   "examples": 275698,
+   "steps": 11986,
+   "loss_by_tokens": 2.4871,
+   "loss": 0.58143,
+   "likeness_to_the_real_vector": 0.1186,
+   "tokens_right_after_the_restart": 2.46,
+   "on_the_same_rounds": {
+    "rounds": 50,
+    "predicted": 2.56,
+    "real": 4.36,
+    "none": 1.48
+   }
+  },
+  {
+   "answers": 337,
+   "rounds": 96217,
+   "examples": 276618,
+   "steps": 12027,
+   "loss_by_tokens": 3.0631,
+   "loss": 0.59162,
+   "likeness_to_the_real_vector": 0.1074,
+   "tokens_right_after_the_restart": 2.72,
+   "on_the_same_rounds": {
+    "rounds": 81,
+    "predicted": 2.765,
+    "real": 4.333,
+    "none": 1.543
+   }
+  },
+  {
+   "answers": 338,
+   "rounds": 96275,
+   "examples": 276786,
+   "steps": 12034,
+   "loss_by_tokens": 4.0628,
+   "loss": 0.58942,
+   "likeness_to_the_real_vector": 0.1186,
+   "tokens_right_after_the_restart": 1.017,
+   "on_the_same_rounds": {
+    "rounds": 14,
+    "predicted": 1.714,
+    "real": 2.857,
+    "none": 1.0
+   }
+  },
+  {
+   "answers": 339,
+   "rounds": 96455,
+   "examples": 277291,
+   "steps": 12056,
+   "loss_by_tokens": 1.9474,
+   "loss": 0.57068,
+   "likeness_to_the_real_vector": 0.1169,
+   "tokens_right_after_the_restart": 3.778,
+   "on_the_same_rounds": {
+    "rounds": 45,
+    "predicted": 3.4,
+    "real": 5.6,
+    "none": 2.444
+   }
+  },
+  {
+   "answers": 340,
+   "rounds": 96479,
+   "examples": 277368,
+   "steps": 12059,
+   "loss_by_tokens": 5.1513,
+   "loss": 0.60175,
+   "likeness_to_the_real_vector": 0.113,
+   "tokens_right_after_the_restart": 0.292,
+   "on_the_same_rounds": {
+    "rounds": 6,
+    "predicted": 0.0,
+    "real": 1.333,
+    "none": 0.0
+   }
+  },
+  {
+   "answers": 341,
+   "rounds": 96545,
+   "examples": 277555,
+   "steps": 12068,
+   "loss_by_tokens": 4.5383,
+   "loss": 0.60239,
+   "likeness_to_the_real_vector": 0.1035,
+   "tokens_right_after_the_restart": 0.758,
+   "on_the_same_rounds": {
+    "rounds": 17,
+    "predicted": 0.941,
+    "real": 1.059,
+    "none": 0.529
+   }
+  },
+  {
+   "answers": 342,
+   "rounds": 96854,
+   "examples": 278432,
+   "steps": 12106,
+   "loss_by_tokens": 2.1899,
+   "loss": 0.54421,
+   "likeness_to_the_real_vector": 0.1351,
+   "tokens_right_after_the_restart": 3.392,
+   "on_the_same_rounds": {
+    "rounds": 77,
+    "predicted": 3.649,
+    "real": 4.701,
+    "none": 2.104
+   }
+  },
+  {
+   "answers": 343,
+   "rounds": 96935,
+   "examples": 278657,
+   "steps": 12116,
+   "loss_by_tokens": 4.2872,
+   "loss": 0.57253,
+   "likeness_to_the_real_vector": 0.1116,
+   "tokens_right_after_the_restart": 0.827,
+   "on_the_same_rounds": {
+    "rounds": 20,
+    "predicted": 0.6,
+    "real": 1.1,
+    "none": 0.45
+   }
+  },
+  {
+   "answers": 344,
+   "rounds": 96996,
+   "examples": 278854,
+   "steps": 12124,
+   "loss_by_tokens": 3.5454,
+   "loss": 0.56302,
+   "likeness_to_the_real_vector": 0.1082,
+   "tokens_right_after_the_restart": 1.344,
+   "on_the_same_rounds": {
+    "rounds": 16,
+    "predicted": 0.812,
+    "real": 1.625,
+    "none": 1.438
+   }
+  },
+  {
+   "answers": 345,
+   "rounds": 97238,
+   "examples": 279573,
+   "steps": 12154,
+   "loss_by_tokens": 1.7377,
+   "loss": 0.55726,
+   "likeness_to_the_real_vector": 0.1226,
+   "tokens_right_after_the_restart": 5.103,
+   "on_the_same_rounds": {
+    "rounds": 60,
+    "predicted": 5.4,
+    "real": 6.55,
+    "none": 2.917
+   }
+  },
+  {
+   "answers": 346,
+   "rounds": 97476,
+   "examples": 280270,
+   "steps": 12184,
+   "loss_by_tokens": 1.7743,
+   "loss": 0.55561,
+   "likeness_to_the_real_vector": 0.1291,
+   "tokens_right_after_the_restart": 4.559,
+   "on_the_same_rounds": {
+    "rounds": 60,
+    "predicted": 4.383,
+    "real": 5.95,
+    "none": 2.517
+   }
+  },
+  {
+   "answers": 347,
+   "rounds": 97737,
+   "examples": 281016,
+   "steps": 12217,
+   "loss_by_tokens": 1.9729,
+   "loss": 0.56387,
+   "likeness_to_the_real_vector": 0.1216,
+   "tokens_right_after_the_restart": 3.51,
+   "on_the_same_rounds": {
+    "rounds": 65,
+    "predicted": 3.431,
+    "real": 5.6,
+    "none": 2.569
+   }
+  },
+  {
+   "answers": 348,
+   "rounds": 98004,
+   "examples": 281716,
+   "steps": 12250,
+   "loss_by_tokens": 1.843,
+   "loss": 0.56799,
+   "likeness_to_the_real_vector": 0.126,
+   "tokens_right_after_the_restart": 3.944,
+   "on_the_same_rounds": {
+    "rounds": 67,
+    "predicted": 4.373,
+    "real": 4.701,
+    "none": 1.985
+   }
+  },
+  {
+   "answers": 349,
+   "rounds": 98408,
+   "examples": 282861,
+   "steps": 12301,
+   "loss_by_tokens": 2.1181,
+   "loss": 0.56377,
+   "likeness_to_the_real_vector": 0.1206,
+   "tokens_right_after_the_restart": 3.564,
+   "on_the_same_rounds": {
+    "rounds": 101,
+    "predicted": 3.861,
+    "real": 4.871,
+    "none": 2.158
+   }
+  },
+  {
+   "answers": 350,
+   "rounds": 98747,
+   "examples": 283816,
+   "steps": 12343,
+   "loss_by_tokens": 2.35,
+   "loss": 0.54911,
+   "likeness_to_the_real_vector": 0.1295,
+   "tokens_right_after_the_restart": 2.811,
+   "on_the_same_rounds": {
+    "rounds": 84,
+    "predicted": 3.06,
+    "real": 4.214,
+    "none": 1.714
+   }
+  },
+  {
+   "answers": 351,
+   "rounds": 99181,
+   "examples": 285093,
+   "steps": 12397,
+   "loss_by_tokens": 1.6507,
+   "loss": 0.55899,
+   "likeness_to_the_real_vector": 0.1251,
+   "tokens_right_after_the_restart": 5.025,
+   "on_the_same_rounds": {
+    "rounds": 109,
+    "predicted": 5.807,
+    "real": 6.725,
+    "none": 2.229
+   }
+  },
+  {
+   "answers": 352,
+   "rounds": 99575,
+   "examples": 286276,
+   "steps": 12446,
+   "loss_by_tokens": 2.2027,
+   "loss": 0.55376,
+   "likeness_to_the_real_vector": 0.1284,
+   "tokens_right_after_the_restart": 3.236,
+   "on_the_same_rounds": {
+    "rounds": 98,
+    "predicted": 3.296,
+    "real": 4.235,
+    "none": 1.888
+   }
+  },
+  {
+   "answers": 353,
+   "rounds": 100142,
+   "examples": 287853,
+   "steps": 12517,
+   "loss_by_tokens": 1.7294,
+   "loss": 0.54646,
+   "likeness_to_the_real_vector": 0.13,
+   "tokens_right_after_the_restart": 4.557,
+   "on_the_same_rounds": {
+    "rounds": 142,
+    "predicted": 4.028,
+    "real": 5.204,
+    "none": 2.134
+   }
+  },
+  {
+   "answers": 354,
+   "rounds": 100284,
+   "examples": 288252,
+   "steps": 12535,
+   "loss_by_tokens": 2.5336,
+   "loss": 0.56595,
+   "likeness_to_the_real_vector": 0.1236,
+   "tokens_right_after_the_restart": 2.669,
+   "on_the_same_rounds": {
+    "rounds": 36,
+    "predicted": 2.028,
+    "real": 3.111,
+    "none": 1.167
+   }
+  },
+  {
+   "answers": 355,
+   "rounds": 100535,
+   "examples": 288923,
+   "steps": 12566,
+   "loss_by_tokens": 2.7023,
+   "loss": 0.56305,
+   "likeness_to_the_real_vector": 0.1245,
+   "tokens_right_after_the_restart": 2.287,
+   "on_the_same_rounds": {
+    "rounds": 62,
+    "predicted": 2.226,
+    "real": 2.919,
+    "none": 1.0
+   }
+  },
+  {
+   "answers": 356,
+   "rounds": 100670,
+   "examples": 289291,
+   "steps": 12583,
+   "loss_by_tokens": 3.9999,
+   "loss": 0.59092,
+   "likeness_to_the_real_vector": 0.11,
+   "tokens_right_after_the_restart": 1.119,
+   "on_the_same_rounds": {
+    "rounds": 34,
+    "predicted": 1.176,
+    "real": 2.176,
+    "none": 0.647
+   }
+  },
+  {
+   "answers": 357,
+   "rounds": 100747,
+   "examples": 289521,
+   "steps": 12593,
+   "loss_by_tokens": 3.906,
+   "loss": 0.59742,
+   "likeness_to_the_real_vector": 0.1117,
+   "tokens_right_after_the_restart": 1.39,
+   "on_the_same_rounds": {
+    "rounds": 19,
+    "predicted": 1.421,
+    "real": 1.842,
+    "none": 0.526
+   }
+  },
+  {
+   "answers": 358,
+   "rounds": 101347,
+   "examples": 291241,
+   "steps": 12668,
+   "loss_by_tokens": 1.7602,
+   "loss": 0.5567,
+   "likeness_to_the_real_vector": 0.1377,
+   "tokens_right_after_the_restart": 4.463,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 4.647,
+    "real": 5.827,
+    "none": 3.06
+   }
+  },
+  {
+   "answers": 359,
+   "rounds": 101578,
+   "examples": 291908,
+   "steps": 12697,
+   "loss_by_tokens": 2.0172,
+   "loss": 0.56134,
+   "likeness_to_the_real_vector": 0.127,
+   "tokens_right_after_the_restart": 3.823,
+   "on_the_same_rounds": {
+    "rounds": 58,
+    "predicted": 4.5,
+    "real": 5.517,
+    "none": 1.914
+   }
+  },
+  {
+   "answers": 360,
+   "rounds": 101825,
+   "examples": 292615,
+   "steps": 12728,
+   "loss_by_tokens": 2.0079,
+   "loss": 0.54545,
+   "likeness_to_the_real_vector": 0.1354,
+   "tokens_right_after_the_restart": 3.534,
+   "on_the_same_rounds": {
+    "rounds": 62,
+    "predicted": 2.516,
+    "real": 3.661,
+    "none": 1.548
+   }
+  },
+  {
+   "answers": 361,
+   "rounds": 101869,
+   "examples": 292755,
+   "steps": 12733,
+   "loss_by_tokens": 4.3007,
+   "loss": 0.5774,
+   "likeness_to_the_real_vector": 0.1092,
+   "tokens_right_after_the_restart": 0.818,
+   "on_the_same_rounds": {
+    "rounds": 11,
+    "predicted": 0.909,
+    "real": 1.636,
+    "none": 0.455
+   }
+  },
+  {
+   "answers": 362,
+   "rounds": 102424,
+   "examples": 294423,
+   "steps": 12803,
+   "loss_by_tokens": 2.2256,
+   "loss": 0.55655,
+   "likeness_to_the_real_vector": 0.1299,
+   "tokens_right_after_the_restart": 3.265,
+   "on_the_same_rounds": {
+    "rounds": 139,
+    "predicted": 2.849,
+    "real": 4.23,
+    "none": 1.504
+   }
+  },
+  {
+   "answers": 363,
+   "rounds": 103024,
+   "examples": 296119,
+   "steps": 12878,
+   "loss_by_tokens": 1.6765,
+   "loss": 0.54794,
+   "likeness_to_the_real_vector": 0.1284,
+   "tokens_right_after_the_restart": 4.642,
+   "on_the_same_rounds": {
+    "rounds": 150,
+    "predicted": 5.073,
+    "real": 6.233,
+    "none": 2.86
+   }
+  },
+  {
+   "answers": 364,
+   "rounds": 103200,
+   "examples": 296638,
+   "steps": 12900,
+   "loss_by_tokens": 1.7937,
+   "loss": 0.54979,
+   "likeness_to_the_real_vector": 0.1225,
+   "tokens_right_after_the_restart": 4.972,
+   "on_the_same_rounds": {
+    "rounds": 44,
+    "predicted": 4.841,
+    "real": 6.182,
+    "none": 3.409
+   }
+  },
+  {
+   "answers": 365,
+   "rounds": 103345,
+   "examples": 297094,
+   "steps": 12918,
+   "loss_by_tokens": 2.1373,
+   "loss": 0.57062,
+   "likeness_to_the_real_vector": 0.1147,
+   "tokens_right_after_the_restart": 3.897,
+   "on_the_same_rounds": {
+    "rounds": 36,
+    "predicted": 3.722,
+    "real": 5.028,
+    "none": 2.806
+   }
+  },
+  {
+   "answers": 366,
+   "rounds": 103458,
+   "examples": 297419,
+   "steps": 12932,
+   "loss_by_tokens": 4.5149,
+   "loss": 0.59273,
+   "likeness_to_the_real_vector": 0.099,
+   "tokens_right_after_the_restart": 0.575,
+   "on_the_same_rounds": {
+    "rounds": 28,
+    "predicted": 0.393,
+    "real": 1.536,
+    "none": 0.357
+   }
+  }
+ ],
+ "restart_after_the_break": {
+  "answers": 12,
+  "rounds": 31201,
+  "all": {
+   "rounds": 31201,
+   "old_rest": 0.573,
+   "new_rest": 0.632,
+   "real": 2.138,
+   "none": 0.595,
+   "none_shift": 0.386,
+   "last": 0.438,
+   "stale": 0.422,
+   "mean": 0.359,
+   "only_nearest": 1.88,
+   "all_but_nearest": 1.279,
+   "noisy25": 2.113,
+   "noisy50": 2.042,
+   "noisy100": 1.796,
+   "noisy200": 1.104,
+   "predicted": 1.2,
+   "reanchor": 1.168,
+   "reanchor_noisy100": 0.935,
+   "reanchor_predicted": 0.566,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.303,
+     "from_the_last_right_token": 1.168,
+     "the_better_of_the_two": 1.906,
+     "the_last_right_token_gets_the_break_right": 0.363
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.155,
+     "from_the_last_right_token": 0.935,
+     "the_better_of_the_two": 1.645,
+     "the_last_right_token_gets_the_break_right": 0.318
+    },
+    "predicted": {
+     "from_the_second_choice": 0.907,
+     "from_the_last_right_token": 0.566,
+     "the_better_of_the_two": 1.207,
+     "the_last_right_token_gets_the_break_right": 0.223
+    }
+   }
+  },
+  "1 missing": {
+   "rounds": 9699,
+   "old_rest": 0.56,
+   "new_rest": 0.796,
+   "real": 1.488,
+   "none": 0.764,
+   "none_shift": 0.636,
+   "last": 0.704,
+   "stale": 0.705,
+   "mean": 0.394,
+   "only_nearest": 1.493,
+   "all_but_nearest": 0.761,
+   "noisy25": 1.475,
+   "noisy50": 1.422,
+   "noisy100": 1.276,
+   "noisy200": 0.957,
+   "predicted": 1.028,
+   "reanchor": 0.013,
+   "reanchor_noisy100": 0.013,
+   "reanchor_predicted": 0.014,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.073,
+     "from_the_last_right_token": 0.013,
+     "the_better_of_the_two": 1.08,
+     "the_last_right_token_gets_the_break_right": 0.006
+    },
+    "noisy100": {
+     "from_the_second_choice": 0.972,
+     "from_the_last_right_token": 0.013,
+     "the_better_of_the_two": 0.979,
+     "the_last_right_token_gets_the_break_right": 0.006
+    },
+    "predicted": {
+     "from_the_second_choice": 0.866,
+     "from_the_last_right_token": 0.014,
+     "the_better_of_the_two": 0.874,
+     "the_last_right_token_gets_the_break_right": 0.006
+    }
+   }
+  },
+  "2 missing": {
+   "rounds": 7430,
+   "old_rest": 0.484,
+   "new_rest": 0.683,
+   "real": 1.825,
+   "none": 0.597,
+   "none_shift": 0.357,
+   "last": 0.421,
+   "stale": 0.404,
+   "mean": 0.342,
+   "only_nearest": 1.742,
+   "all_but_nearest": 1.049,
+   "noisy25": 1.809,
+   "noisy50": 1.737,
+   "noisy100": 1.555,
+   "noisy200": 1.01,
+   "predicted": 1.118,
+   "reanchor": 0.997,
+   "reanchor_noisy100": 0.776,
+   "reanchor_predicted": 0.533,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.099,
+     "from_the_last_right_token": 0.997,
+     "the_better_of_the_two": 1.603,
+     "the_last_right_token_gets_the_break_right": 0.41
+    },
+    "noisy100": {
+     "from_the_second_choice": 0.992,
+     "from_the_last_right_token": 0.776,
+     "the_better_of_the_two": 1.37,
+     "the_last_right_token_gets_the_break_right": 0.342
+    },
+    "predicted": {
+     "from_the_second_choice": 0.834,
+     "from_the_last_right_token": 0.533,
+     "the_better_of_the_two": 1.099,
+     "the_last_right_token_gets_the_break_right": 0.241
+    }
+   }
+  },
+  "3-4 missing": {
+   "rounds": 7771,
+   "old_rest": 0.588,
+   "new_rest": 0.576,
+   "real": 2.354,
+   "none": 0.516,
+   "none_shift": 0.241,
+   "last": 0.279,
+   "stale": 0.253,
+   "mean": 0.335,
+   "only_nearest": 2.071,
+   "all_but_nearest": 1.391,
+   "noisy25": 2.322,
+   "noisy50": 2.247,
+   "noisy100": 1.958,
+   "noisy200": 1.148,
+   "predicted": 1.318,
+   "reanchor": 1.584,
+   "reanchor_noisy100": 1.27,
+   "reanchor_predicted": 0.883,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.309,
+     "from_the_last_right_token": 1.584,
+     "the_better_of_the_two": 2.146,
+     "the_last_right_token_gets_the_break_right": 0.526
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.139,
+     "from_the_last_right_token": 1.27,
+     "the_better_of_the_two": 1.834,
+     "the_last_right_token_gets_the_break_right": 0.462
+    },
+    "predicted": {
+     "from_the_second_choice": 0.895,
+     "from_the_last_right_token": 0.883,
+     "the_better_of_the_two": 1.377,
+     "the_last_right_token_gets_the_break_right": 0.337
+    }
+   }
+  },
+  "5 or more missing": {
+   "rounds": 6301,
+   "old_rest": 0.68,
+   "new_rest": 0.391,
+   "real": 3.243,
+   "none": 0.432,
+   "none_shift": 0.214,
+   "last": 0.245,
+   "stale": 0.217,
+   "mean": 0.355,
+   "only_nearest": 2.4,
+   "all_but_nearest": 2.208,
+   "noisy25": 3.197,
+   "noisy50": 3.104,
+   "noisy100": 2.68,
+   "noisy200": 1.388,
+   "predicted": 1.417,
+   "reanchor": 2.636,
+   "reanchor_noisy100": 2.129,
+   "reanchor_predicted": 1.065,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.891,
+     "from_the_last_right_token": 2.636,
+     "the_better_of_the_two": 3.237,
+     "the_last_right_token_gets_the_break_right": 0.655
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.647,
+     "from_the_last_right_token": 2.129,
+     "the_better_of_the_two": 2.761,
+     "the_last_right_token_gets_the_break_right": 0.595
+    },
+    "predicted": {
+     "from_the_second_choice": 1.072,
+     "from_the_last_right_token": 1.065,
+     "the_better_of_the_two": 1.64,
+     "the_last_right_token_gets_the_break_right": 0.394
+    }
+   }
+  },
+  "second_choice_right": 0.368,
+  "right_token_is_the_drafters": {
+   "second_choice": 0.392,
+   "third_choice": 0.163,
+   "fourth_choice": 0.091,
+   "fifth_to_tenth": 0.196
+  }
+ },
+ "gpu_memory_peak_gb": 12.49
+}

@@ -1,0 +1,271 @@
+{
+ "done": true,
+ "answers": 25,
+ "answers_in_this_job": 25,
+ "part": "validation",
+ "hours": 1.697,
+ "rank": 16,
+ "stride": 1,
+ "settings": "plain,rejected:3e-4,accepted:3e-4,immediate:3e-4:trigger=2,immediate:3e-4:stride=4,immediate:3e-4:only=last1,immediate:3e-4:onepass",
+ "settings_from": "nexus/settings/cheap-opd.txt",
+ "saved_adapters_used": {},
+ "adapter_parameters": 4014080,
+ "groups": [
+  "0-2k",
+  "2k+",
+  "8k+",
+  "everything",
+  "16k+",
+  "24k+"
+ ],
+ "by_setting": {
+  "plain": {
+   "0-2k": {
+    "rounds": 14229,
+    "tokens_per_round": 3.380912221519432,
+    "more_tokens_per_round_than_plain": 0.0
+   },
+   "2k+": {
+    "rounds": 16470,
+    "tokens_per_round": 5.359319975713419,
+    "more_tokens_per_round_than_plain": 0.0
+   },
+   "8k+": {
+    "rounds": 4730,
+    "tokens_per_round": 5.416490486257928,
+    "more_tokens_per_round_than_plain": 0.0
+   },
+   "everything": {
+    "rounds": 30699,
+    "tokens_per_round": 4.4423271116323,
+    "more_tokens_per_round_than_plain": 0.0
+   },
+   "16k+": {
+    "rounds": 144,
+    "tokens_per_round": 5.277777777777778,
+    "more_tokens_per_round_than_plain": 0.0
+   }
+  },
+  "rejected:3e-4": {
+   "0-2k": {
+    "rounds": 14027,
+    "tokens_per_round": 3.4293148927069224,
+    "more_tokens_per_round_than_plain": 0.014316453080150504
+   },
+   "2k+": {
+    "rounds": 15421,
+    "tokens_per_round": 5.724142403216393,
+    "more_tokens_per_round_than_plain": 0.06807252210284576
+   },
+   "8k+": {
+    "rounds": 4168,
+    "tokens_per_round": 6.144913627639156,
+    "more_tokens_per_round_than_plain": 0.13448249253447342
+   },
+   "everything": {
+    "rounds": 29448,
+    "tokens_per_round": 4.631044553110568,
+    "more_tokens_per_round_than_plain": 0.042481662591687286
+   },
+   "16k+": {
+    "rounds": 121,
+    "tokens_per_round": 6.223140495867769,
+    "more_tokens_per_round_than_plain": 0.17912135711178778
+   }
+  },
+  "accepted:3e-4": {
+   "0-2k": {
+    "rounds": 14506,
+    "tokens_per_round": 3.3159382324555358,
+    "more_tokens_per_round_than_plain": -0.019217887010002266
+   },
+   "2k+": {
+    "rounds": 16473,
+    "tokens_per_round": 5.358708189158016,
+    "more_tokens_per_round_than_plain": -0.00011415376543566502
+   },
+   "8k+": {
+    "rounds": 4435,
+    "tokens_per_round": 5.773844419391207,
+    "more_tokens_per_round_than_plain": 0.06597517969244371
+   },
+   "everything": {
+    "rounds": 30979,
+    "tokens_per_round": 4.402175667387585,
+    "more_tokens_per_round_than_plain": -0.00903838083863262
+   },
+   "16k+": {
+    "rounds": 122,
+    "tokens_per_round": 6.19672131147541,
+    "more_tokens_per_round_than_plain": 0.17411561691113042
+   }
+  },
+  "immediate:3e-4:trigger=2": {
+   "0-2k": {
+    "rounds": 13949,
+    "tokens_per_round": 3.448706000430138,
+    "more_tokens_per_round_than_plain": 0.0200519192658124
+   },
+   "2k+": {
+    "rounds": 15859,
+    "tokens_per_round": 5.565861655842109,
+    "more_tokens_per_round_than_plain": 0.038538784969859075
+   },
+   "8k+": {
+    "rounds": 4602,
+    "tokens_per_round": 5.567144719687093,
+    "more_tokens_per_round_than_plain": 0.02781399391568895
+   },
+   "everything": {
+    "rounds": 29808,
+    "tokens_per_round": 4.575114063338701,
+    "more_tokens_per_round_than_plain": 0.029891304347826164
+   },
+   "16k+": {
+    "rounds": 134,
+    "tokens_per_round": 5.664179104477612,
+    "more_tokens_per_round_than_plain": 0.07321288295365291
+   }
+  },
+  "immediate:3e-4:stride=4": {
+   "0-2k": {
+    "rounds": 14073,
+    "tokens_per_round": 3.4182477083777445,
+    "more_tokens_per_round_than_plain": 0.011043021649800089
+   },
+   "2k+": {
+    "rounds": 15591,
+    "tokens_per_round": 5.661599640818421,
+    "more_tokens_per_round_than_plain": 0.0564026157189399
+   },
+   "8k+": {
+    "rounds": 4247,
+    "tokens_per_round": 6.0324935248410645,
+    "more_tokens_per_round_than_plain": 0.11372733694372505
+   },
+   "everything": {
+    "rounds": 29664,
+    "tokens_per_round": 4.597323354908307,
+    "more_tokens_per_round_than_plain": 0.03489077669902918
+   },
+   "16k+": {
+    "rounds": 116,
+    "tokens_per_round": 6.594827586206897,
+    "more_tokens_per_round_than_plain": 0.24954627949183306
+   }
+  },
+  "immediate:3e-4:only=last1": {
+   "0-2k": {
+    "rounds": 13961,
+    "tokens_per_round": 3.44574170904663,
+    "more_tokens_per_round_than_plain": 0.019175146611189575
+   },
+   "2k+": {
+    "rounds": 15873,
+    "tokens_per_round": 5.560952560952561,
+    "more_tokens_per_round_than_plain": 0.0376227928455235
+   },
+   "8k+": {
+    "rounds": 4591,
+    "tokens_per_round": 5.580483554781093,
+    "more_tokens_per_round_than_plain": 0.030276628185580412
+   },
+   "everything": {
+    "rounds": 29834,
+    "tokens_per_round": 4.5711269021921295,
+    "more_tokens_per_round_than_plain": 0.02899376550244681
+   },
+   "16k+": {
+    "rounds": 133,
+    "tokens_per_round": 5.7368421052631575,
+    "more_tokens_per_round_than_plain": 0.08698060941828256
+   }
+  },
+  "immediate:3e-4:onepass": {
+   "0-2k": {
+    "rounds": 13953,
+    "tokens_per_round": 3.4479323442987173,
+    "more_tokens_per_round_than_plain": 0.01982308867787319
+   },
+   "2k+": {
+    "rounds": 15026,
+    "tokens_per_round": 5.874218022095035,
+    "more_tokens_per_round_than_plain": 0.09607525744216727
+   },
+   "8k+": {
+    "rounds": 4029,
+    "tokens_per_round": 6.353685778108712,
+    "more_tokens_per_round_than_plain": 0.17302629705129635
+   },
+   "everything": {
+    "rounds": 28979,
+    "tokens_per_round": 4.705993995652024,
+    "more_tokens_per_round_than_plain": 0.05935332482142264
+   },
+   "16k+": {
+    "rounds": 107,
+    "tokens_per_round": 7.018691588785047,
+    "more_tokens_per_round_than_plain": 0.3298573536645353
+   }
+  }
+ },
+ "cost": {
+  "plain": {
+   "drafting_ms_per_round": 11.796628883440237,
+   "training_ms_per_round": 0.0,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 0.0,
+   "updates_per_round": 0.0,
+   "positions_per_update": 0.0
+  },
+  "rejected:3e-4": {
+   "drafting_ms_per_round": 11.898582652935827,
+   "training_ms_per_round": 29.13946043838649,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 30.888560672117418,
+   "updates_per_round": 0.9433738511710643,
+   "positions_per_update": 1.0
+  },
+  "accepted:3e-4": {
+   "drafting_ms_per_round": 11.8824143526523,
+   "training_ms_per_round": 22.77150653216492,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 30.904118289879392,
+   "updates_per_round": 0.7368437539155495,
+   "positions_per_update": 4.953662372996642
+  },
+  "immediate:3e-4:trigger=2": {
+   "drafting_ms_per_round": 11.867836821252071,
+   "training_ms_per_round": 15.966018449073724,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 30.84070142902613,
+   "updates_per_round": 0.5176931038944236,
+   "positions_per_update": 1.800812246173071
+  },
+  "immediate:3e-4:stride=4": {
+   "drafting_ms_per_round": 11.849024178275698,
+   "training_ms_per_round": 7.779515271462266,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 31.106876316801085,
+   "updates_per_round": 0.250089889844082,
+   "positions_per_update": 4.841981440334597
+  },
+  "immediate:3e-4:only=last1": {
+   "drafting_ms_per_round": 11.846296976681469,
+   "training_ms_per_round": 15.91959976470829,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 15.932502247821747,
+   "updates_per_round": 0.999190178484662,
+   "positions_per_update": 4.780879206380082
+  },
+  "immediate:3e-4:onepass": {
+   "drafting_ms_per_round": 14.252295824997343,
+   "training_ms_per_round": 17.445805514822315,
+   "target_check_ms_per_round": 0.0,
+   "training_ms_per_update": 17.446389611699065,
+   "updates_per_round": 0.9999665204727309,
+   "positions_per_update": 4.91549484398018
+  }
+ },
+ "gpu_memory_peak_gb": 12.8
+}

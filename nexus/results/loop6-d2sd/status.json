@@ -1,0 +1,4883 @@
+{
+ "done": true,
+ "answers": 7690,
+ "answers_to_learn_from": 3845,
+ "hours": 3.68,
+ "draft": "opd",
+ "recipe": "d2sd",
+ "rank": 0,
+ "full": true,
+ "beta": 0.85,
+ "tau": 7.0,
+ "gamma": 7.0,
+ "rate": 0.0001,
+ "saved_as": "opd-d2sd",
+ "started_from": "opd-d2sd",
+ "curve": [
+  {
+   "answers": 8,
+   "updates": 64,
+   "loss": 1.2345
+  },
+  {
+   "answers": 16,
+   "updates": 128,
+   "loss": 1.7344
+  },
+  {
+   "answers": 24,
+   "updates": 192,
+   "loss": 1.649
+  },
+  {
+   "answers": 32,
+   "updates": 256,
+   "loss": 1.8321
+  },
+  {
+   "answers": 40,
+   "updates": 320,
+   "loss": 1.9498
+  },
+  {
+   "answers": 48,
+   "updates": 384,
+   "loss": 1.8828
+  },
+  {
+   "answers": 56,
+   "updates": 448,
+   "loss": 1.9173
+  },
+  {
+   "answers": 64,
+   "updates": 512,
+   "loss": 1.987
+  },
+  {
+   "answers": 72,
+   "updates": 576,
+   "loss": 1.9808
+  },
+  {
+   "answers": 80,
+   "updates": 640,
+   "loss": 1.8878
+  },
+  {
+   "answers": 88,
+   "updates": 704,
+   "loss": 1.9352
+  },
+  {
+   "answers": 96,
+   "updates": 768,
+   "loss": 1.8981
+  },
+  {
+   "answers": 104,
+   "updates": 832,
+   "loss": 1.858
+  },
+  {
+   "answers": 112,
+   "updates": 896,
+   "loss": 1.7989
+  },
+  {
+   "answers": 120,
+   "updates": 960,
+   "loss": 1.7607
+  },
+  {
+   "answers": 128,
+   "updates": 1024,
+   "loss": 1.7461
+  },
+  {
+   "answers": 136,
+   "updates": 1088,
+   "loss": 1.7557
+  },
+  {
+   "answers": 144,
+   "updates": 1152,
+   "loss": 1.7291
+  },
+  {
+   "answers": 152,
+   "updates": 1216,
+   "loss": 1.6978
+  },
+  {
+   "answers": 160,
+   "updates": 1280,
+   "loss": 1.6942
+  },
+  {
+   "answers": 168,
+   "updates": 1344,
+   "loss": 1.7034
+  },
+  {
+   "answers": 176,
+   "updates": 1408,
+   "loss": 1.7296
+  },
+  {
+   "answers": 184,
+   "updates": 1472,
+   "loss": 1.708
+  },
+  {
+   "answers": 192,
+   "updates": 1536,
+   "loss": 1.7101
+  },
+  {
+   "answers": 200,
+   "updates": 1600,
+   "loss": 1.7081
+  },
+  {
+   "answers": 208,
+   "updates": 1664,
+   "loss": 1.701
+  },
+  {
+   "answers": 216,
+   "updates": 1728,
+   "loss": 1.7023
+  },
+  {
+   "answers": 224,
+   "updates": 1792,
+   "loss": 1.697
+  },
+  {
+   "answers": 232,
+   "updates": 1856,
+   "loss": 1.6975
+  },
+  {
+   "answers": 240,
+   "updates": 1920,
+   "loss": 1.6989
+  },
+  {
+   "answers": 248,
+   "updates": 1984,
+   "loss": 1.6806
+  },
+  {
+   "answers": 256,
+   "updates": 2048,
+   "loss": 1.6925
+  },
+  {
+   "answers": 264,
+   "updates": 2112,
+   "loss": 1.6831
+  },
+  {
+   "answers": 272,
+   "updates": 2176,
+   "loss": 1.6813
+  },
+  {
+   "answers": 280,
+   "updates": 2240,
+   "loss": 1.673
+  },
+  {
+   "answers": 288,
+   "updates": 2304,
+   "loss": 1.6705
+  },
+  {
+   "answers": 296,
+   "updates": 2368,
+   "loss": 1.6626
+  },
+  {
+   "answers": 304,
+   "updates": 2432,
+   "loss": 1.6487
+  },
+  {
+   "answers": 312,
+   "updates": 2496,
+   "loss": 1.6415
+  },
+  {
+   "answers": 320,
+   "updates": 2560,
+   "loss": 1.6316
+  },
+  {
+   "answers": 328,
+   "updates": 2624,
+   "loss": 1.6311
+  },
+  {
+   "answers": 336,
+   "updates": 2688,
+   "loss": 1.6275
+  },
+  {
+   "answers": 344,
+   "updates": 2752,
+   "loss": 1.633
+  },
+  {
+   "answers": 352,
+   "updates": 2816,
+   "loss": 1.6271
+  },
+  {
+   "answers": 360,
+   "updates": 2880,
+   "loss": 1.6286
+  },
+  {
+   "answers": 368,
+   "updates": 2944,
+   "loss": 1.6242
+  },
+  {
+   "answers": 376,
+   "updates": 3008,
+   "loss": 1.6291
+  },
+  {
+   "answers": 384,
+   "updates": 3072,
+   "loss": 1.6152
+  },
+  {
+   "answers": 392,
+   "updates": 3136,
+   "loss": 1.6156
+  },
+  {
+   "answers": 400,
+   "updates": 3200,
+   "loss": 1.6132
+  },
+  {
+   "answers": 408,
+   "updates": 3264,
+   "loss": 1.6133
+  },
+  {
+   "answers": 416,
+   "updates": 3328,
+   "loss": 1.5986
+  },
+  {
+   "answers": 424,
+   "updates": 3392,
+   "loss": 1.5945
+  },
+  {
+   "answers": 432,
+   "updates": 3456,
+   "loss": 1.5894
+  },
+  {
+   "answers": 440,
+   "updates": 3520,
+   "loss": 1.5973
+  },
+  {
+   "answers": 448,
+   "updates": 3584,
+   "loss": 1.592
+  },
+  {
+   "answers": 456,
+   "updates": 3648,
+   "loss": 1.5926
+  },
+  {
+   "answers": 464,
+   "updates": 3712,
+   "loss": 1.5882
+  },
+  {
+   "answers": 472,
+   "updates": 3776,
+   "loss": 1.5871
+  },
+  {
+   "answers": 480,
+   "updates": 3840,
+   "loss": 1.59
+  },
+  {
+   "answers": 488,
+   "updates": 3904,
+   "loss": 1.5932
+  },
+  {
+   "answers": 496,
+   "updates": 3968,
+   "loss": 1.5912
+  },
+  {
+   "answers": 504,
+   "updates": 4032,
+   "loss": 1.5998
+  },
+  {
+   "answers": 512,
+   "updates": 4096,
+   "loss": 1.5984
+  },
+  {
+   "answers": 520,
+   "updates": 4160,
+   "loss": 1.6122
+  },
+  {
+   "answers": 528,
+   "updates": 4224,
+   "loss": 1.62
+  },
+  {
+   "answers": 536,
+   "updates": 4288,
+   "loss": 1.6077
+  },
+  {
+   "answers": 544,
+   "updates": 4352,
+   "loss": 1.6058
+  },
+  {
+   "answers": 552,
+   "updates": 4416,
+   "loss": 1.6175
+  },
+  {
+   "answers": 560,
+   "updates": 4480,
+   "loss": 1.6114
+  },
+  {
+   "answers": 568,
+   "updates": 4544,
+   "loss": 1.613
+  },
+  {
+   "answers": 576,
+   "updates": 4608,
+   "loss": 1.6116
+  },
+  {
+   "answers": 584,
+   "updates": 4672,
+   "loss": 1.6081
+  },
+  {
+   "answers": 592,
+   "updates": 4736,
+   "loss": 1.6038
+  },
+  {
+   "answers": 600,
+   "updates": 4800,
+   "loss": 1.5939
+  },
+  {
+   "answers": 608,
+   "updates": 4864,
+   "loss": 1.5915
+  },
+  {
+   "answers": 616,
+   "updates": 4928,
+   "loss": 1.5908
+  },
+  {
+   "answers": 624,
+   "updates": 4992,
+   "loss": 1.5863
+  },
+  {
+   "answers": 632,
+   "updates": 5056,
+   "loss": 1.5812
+  },
+  {
+   "answers": 640,
+   "updates": 5120,
+   "loss": 1.5813
+  },
+  {
+   "answers": 648,
+   "updates": 5184,
+   "loss": 1.5859
+  },
+  {
+   "answers": 656,
+   "updates": 5248,
+   "loss": 1.5834
+  },
+  {
+   "answers": 664,
+   "updates": 5312,
+   "loss": 1.5889
+  },
+  {
+   "answers": 672,
+   "updates": 5376,
+   "loss": 1.5886
+  },
+  {
+   "answers": 680,
+   "updates": 5440,
+   "loss": 1.5875
+  },
+  {
+   "answers": 688,
+   "updates": 5504,
+   "loss": 1.586
+  },
+  {
+   "answers": 696,
+   "updates": 5568,
+   "loss": 1.5811
+  },
+  {
+   "answers": 704,
+   "updates": 5632,
+   "loss": 1.5902
+  },
+  {
+   "answers": 712,
+   "updates": 5696,
+   "loss": 1.5863
+  },
+  {
+   "answers": 720,
+   "updates": 5760,
+   "loss": 1.5857
+  },
+  {
+   "answers": 728,
+   "updates": 5824,
+   "loss": 1.5898
+  },
+  {
+   "answers": 736,
+   "updates": 5888,
+   "loss": 1.5933
+  },
+  {
+   "answers": 744,
+   "updates": 5952,
+   "loss": 1.5953
+  },
+  {
+   "answers": 752,
+   "updates": 6016,
+   "loss": 1.5944
+  },
+  {
+   "answers": 760,
+   "updates": 6080,
+   "loss": 1.5926
+  },
+  {
+   "answers": 768,
+   "updates": 6144,
+   "loss": 1.5941
+  },
+  {
+   "answers": 776,
+   "updates": 6208,
+   "loss": 1.594
+  },
+  {
+   "answers": 784,
+   "updates": 6272,
+   "loss": 1.5962
+  },
+  {
+   "answers": 792,
+   "updates": 6336,
+   "loss": 1.5956
+  },
+  {
+   "answers": 800,
+   "updates": 6400,
+   "loss": 1.601
+  },
+  {
+   "answers": 808,
+   "updates": 6464,
+   "loss": 1.6026
+  },
+  {
+   "answers": 816,
+   "updates": 6528,
+   "loss": 1.5934
+  },
+  {
+   "answers": 824,
+   "updates": 6592,
+   "loss": 1.5932
+  },
+  {
+   "answers": 832,
+   "updates": 6656,
+   "loss": 1.5917
+  },
+  {
+   "answers": 840,
+   "updates": 6720,
+   "loss": 1.5873
+  },
+  {
+   "answers": 848,
+   "updates": 6784,
+   "loss": 1.5871
+  },
+  {
+   "answers": 856,
+   "updates": 6848,
+   "loss": 1.5885
+  },
+  {
+   "answers": 864,
+   "updates": 6912,
+   "loss": 1.5859
+  },
+  {
+   "answers": 872,
+   "updates": 6976,
+   "loss": 1.5857
+  },
+  {
+   "answers": 880,
+   "updates": 7040,
+   "loss": 1.5838
+  },
+  {
+   "answers": 888,
+   "updates": 7104,
+   "loss": 1.5796
+  },
+  {
+   "answers": 896,
+   "updates": 7168,
+   "loss": 1.5826
+  },
+  {
+   "answers": 904,
+   "updates": 7232,
+   "loss": 1.5811
+  },
+  {
+   "answers": 912,
+   "updates": 7296,
+   "loss": 1.5811
+  },
+  {
+   "answers": 920,
+   "updates": 7360,
+   "loss": 1.5756
+  },
+  {
+   "answers": 928,
+   "updates": 7424,
+   "loss": 1.5772
+  },
+  {
+   "answers": 936,
+   "updates": 7488,
+   "loss": 1.5796
+  },
+  {
+   "answers": 944,
+   "updates": 7552,
+   "loss": 1.5832
+  },
+  {
+   "answers": 952,
+   "updates": 7616,
+   "loss": 1.5796
+  },
+  {
+   "answers": 960,
+   "updates": 7680,
+   "loss": 1.5778
+  },
+  {
+   "answers": 968,
+   "updates": 7744,
+   "loss": 1.576
+  },
+  {
+   "answers": 976,
+   "updates": 7808,
+   "loss": 1.5716
+  },
+  {
+   "answers": 984,
+   "updates": 7872,
+   "loss": 1.5724
+  },
+  {
+   "answers": 992,
+   "updates": 7936,
+   "loss": 1.5686
+  },
+  {
+   "answers": 1000,
+   "updates": 8000,
+   "loss": 1.5689
+  },
+  {
+   "answers": 1008,
+   "updates": 8064,
+   "loss": 1.5683
+  },
+  {
+   "answers": 1016,
+   "updates": 8128,
+   "loss": 1.5673
+  },
+  {
+   "answers": 1024,
+   "updates": 8192,
+   "loss": 1.5649
+  },
+  {
+   "answers": 1032,
+   "updates": 8256,
+   "loss": 1.5669
+  },
+  {
+   "answers": 1040,
+   "updates": 8320,
+   "loss": 1.5648
+  },
+  {
+   "answers": 1048,
+   "updates": 8384,
+   "loss": 1.5601
+  },
+  {
+   "answers": 1056,
+   "updates": 8448,
+   "loss": 1.5608
+  },
+  {
+   "answers": 1064,
+   "updates": 8512,
+   "loss": 1.555
+  },
+  {
+   "answers": 1072,
+   "updates": 8576,
+   "loss": 1.5532
+  },
+  {
+   "answers": 1080,
+   "updates": 8640,
+   "loss": 1.5514
+  },
+  {
+   "answers": 1088,
+   "updates": 8704,
+   "loss": 1.5495
+  },
+  {
+   "answers": 1096,
+   "updates": 8768,
+   "loss": 1.5493
+  },
+  {
+   "answers": 1104,
+   "updates": 8832,
+   "loss": 1.5553
+  },
+  {
+   "answers": 1112,
+   "updates": 8896,
+   "loss": 1.5548
+  },
+  {
+   "answers": 1120,
+   "updates": 8960,
+   "loss": 1.5554
+  },
+  {
+   "answers": 1128,
+   "updates": 9024,
+   "loss": 1.5509
+  },
+  {
+   "answers": 1136,
+   "updates": 9088,
+   "loss": 1.5497
+  },
+  {
+   "answers": 1144,
+   "updates": 9152,
+   "loss": 1.5444
+  },
+  {
+   "answers": 1152,
+   "updates": 9216,
+   "loss": 1.5411
+  },
+  {
+   "answers": 1160,
+   "updates": 9280,
+   "loss": 1.5413
+  },
+  {
+   "answers": 1168,
+   "updates": 9344,
+   "loss": 1.5408
+  },
+  {
+   "answers": 1176,
+   "updates": 9408,
+   "loss": 1.5421
+  },
+  {
+   "answers": 1184,
+   "updates": 9472,
+   "loss": 1.5386
+  },
+  {
+   "answers": 1192,
+   "updates": 9536,
+   "loss": 1.5363
+  },
+  {
+   "answers": 1200,
+   "updates": 9600,
+   "loss": 1.535
+  },
+  {
+   "answers": 1208,
+   "updates": 9664,
+   "loss": 1.5385
+  },
+  {
+   "answers": 1216,
+   "updates": 9728,
+   "loss": 1.5374
+  },
+  {
+   "answers": 1224,
+   "updates": 9792,
+   "loss": 1.5361
+  },
+  {
+   "answers": 1232,
+   "updates": 9856,
+   "loss": 1.5343
+  },
+  {
+   "answers": 1240,
+   "updates": 9920,
+   "loss": 1.5397
+  },
+  {
+   "answers": 1248,
+   "updates": 9984,
+   "loss": 1.5399
+  },
+  {
+   "answers": 1256,
+   "updates": 10048,
+   "loss": 1.5367
+  },
+  {
+   "answers": 1264,
+   "updates": 10112,
+   "loss": 1.5354
+  },
+  {
+   "answers": 1272,
+   "updates": 10176,
+   "loss": 1.5356
+  },
+  {
+   "answers": 1280,
+   "updates": 10240,
+   "loss": 1.5365
+  },
+  {
+   "answers": 1288,
+   "updates": 10304,
+   "loss": 1.5391
+  },
+  {
+   "answers": 1296,
+   "updates": 10368,
+   "loss": 1.5393
+  },
+  {
+   "answers": 1304,
+   "updates": 10432,
+   "loss": 1.5399
+  },
+  {
+   "answers": 1312,
+   "updates": 10496,
+   "loss": 1.5419
+  },
+  {
+   "answers": 1320,
+   "updates": 10560,
+   "loss": 1.54
+  },
+  {
+   "answers": 1328,
+   "updates": 10624,
+   "loss": 1.5362
+  },
+  {
+   "answers": 1336,
+   "updates": 10688,
+   "loss": 1.5323
+  },
+  {
+   "answers": 1344,
+   "updates": 10752,
+   "loss": 1.5306
+  },
+  {
+   "answers": 1352,
+   "updates": 10816,
+   "loss": 1.5306
+  },
+  {
+   "answers": 1360,
+   "updates": 10880,
+   "loss": 1.5332
+  },
+  {
+   "answers": 1368,
+   "updates": 10944,
+   "loss": 1.5317
+  },
+  {
+   "answers": 1376,
+   "updates": 11008,
+   "loss": 1.5299
+  },
+  {
+   "answers": 1384,
+   "updates": 11072,
+   "loss": 1.5286
+  },
+  {
+   "answers": 1392,
+   "updates": 11136,
+   "loss": 1.5253
+  },
+  {
+   "answers": 1400,
+   "updates": 11200,
+   "loss": 1.5243
+  },
+  {
+   "answers": 1408,
+   "updates": 11264,
+   "loss": 1.5234
+  },
+  {
+   "answers": 1416,
+   "updates": 11328,
+   "loss": 1.522
+  },
+  {
+   "answers": 1424,
+   "updates": 11392,
+   "loss": 1.5246
+  },
+  {
+   "answers": 1432,
+   "updates": 11456,
+   "loss": 1.5215
+  },
+  {
+   "answers": 1440,
+   "updates": 11520,
+   "loss": 1.522
+  },
+  {
+   "answers": 1448,
+   "updates": 11584,
+   "loss": 1.5248
+  },
+  {
+   "answers": 1456,
+   "updates": 11648,
+   "loss": 1.5222
+  },
+  {
+   "answers": 1464,
+   "updates": 11712,
+   "loss": 1.5214
+  },
+  {
+   "answers": 1472,
+   "updates": 11776,
+   "loss": 1.5236
+  },
+  {
+   "answers": 1480,
+   "updates": 11840,
+   "loss": 1.5231
+  },
+  {
+   "answers": 1488,
+   "updates": 11904,
+   "loss": 1.5245
+  },
+  {
+   "answers": 1496,
+   "updates": 11968,
+   "loss": 1.5233
+  },
+  {
+   "answers": 1504,
+   "updates": 12032,
+   "loss": 1.5278
+  },
+  {
+   "answers": 1512,
+   "updates": 12096,
+   "loss": 1.5263
+  },
+  {
+   "answers": 1520,
+   "updates": 12160,
+   "loss": 1.5223
+  },
+  {
+   "answers": 1528,
+   "updates": 12224,
+   "loss": 1.5229
+  },
+  {
+   "answers": 1536,
+   "updates": 12288,
+   "loss": 1.5217
+  },
+  {
+   "answers": 1544,
+   "updates": 12352,
+   "loss": 1.5193
+  },
+  {
+   "answers": 1552,
+   "updates": 12416,
+   "loss": 1.5186
+  },
+  {
+   "answers": 1560,
+   "updates": 12480,
+   "loss": 1.5183
+  },
+  {
+   "answers": 1568,
+   "updates": 12544,
+   "loss": 1.5183
+  },
+  {
+   "answers": 1576,
+   "updates": 12608,
+   "loss": 1.5176
+  },
+  {
+   "answers": 1584,
+   "updates": 12672,
+   "loss": 1.5174
+  },
+  {
+   "answers": 1592,
+   "updates": 12736,
+   "loss": 1.5173
+  },
+  {
+   "answers": 1600,
+   "updates": 12800,
+   "loss": 1.5148
+  },
+  {
+   "answers": 1608,
+   "updates": 12864,
+   "loss": 1.5145
+  },
+  {
+   "answers": 1616,
+   "updates": 12928,
+   "loss": 1.5135
+  },
+  {
+   "answers": 1624,
+   "updates": 12992,
+   "loss": 1.5134
+  },
+  {
+   "answers": 1632,
+   "updates": 13056,
+   "loss": 1.5139
+  },
+  {
+   "answers": 1640,
+   "updates": 13120,
+   "loss": 1.5149
+  },
+  {
+   "answers": 1648,
+   "updates": 13184,
+   "loss": 1.514
+  },
+  {
+   "answers": 1656,
+   "updates": 13248,
+   "loss": 1.5133
+  },
+  {
+   "answers": 1664,
+   "updates": 13312,
+   "loss": 1.5164
+  },
+  {
+   "answers": 1672,
+   "updates": 13376,
+   "loss": 1.5164
+  },
+  {
+   "answers": 1680,
+   "updates": 13440,
+   "loss": 1.5147
+  },
+  {
+   "answers": 1688,
+   "updates": 13504,
+   "loss": 1.5124
+  },
+  {
+   "answers": 1696,
+   "updates": 13568,
+   "loss": 1.513
+  },
+  {
+   "answers": 1704,
+   "updates": 13632,
+   "loss": 1.5143
+  },
+  {
+   "answers": 1712,
+   "updates": 13696,
+   "loss": 1.5117
+  },
+  {
+   "answers": 1720,
+   "updates": 13760,
+   "loss": 1.5115
+  },
+  {
+   "answers": 1728,
+   "updates": 13824,
+   "loss": 1.5113
+  },
+  {
+   "answers": 1736,
+   "updates": 13888,
+   "loss": 1.5122
+  },
+  {
+   "answers": 1744,
+   "updates": 13952,
+   "loss": 1.5118
+  },
+  {
+   "answers": 1752,
+   "updates": 14016,
+   "loss": 1.5125
+  },
+  {
+   "answers": 1760,
+   "updates": 14080,
+   "loss": 1.5119
+  },
+  {
+   "answers": 1768,
+   "updates": 14144,
+   "loss": 1.5141
+  },
+  {
+   "answers": 1776,
+   "updates": 14208,
+   "loss": 1.5144
+  },
+  {
+   "answers": 1784,
+   "updates": 14272,
+   "loss": 1.5131
+  },
+  {
+   "answers": 1792,
+   "updates": 14336,
+   "loss": 1.5117
+  },
+  {
+   "answers": 1800,
+   "updates": 14400,
+   "loss": 1.5113
+  },
+  {
+   "answers": 1808,
+   "updates": 14464,
+   "loss": 1.5078
+  },
+  {
+   "answers": 1816,
+   "updates": 14528,
+   "loss": 1.5065
+  },
+  {
+   "answers": 1824,
+   "updates": 14592,
+   "loss": 1.5062
+  },
+  {
+   "answers": 1832,
+   "updates": 14656,
+   "loss": 1.5067
+  },
+  {
+   "answers": 1840,
+   "updates": 14720,
+   "loss": 1.5052
+  },
+  {
+   "answers": 1848,
+   "updates": 14784,
+   "loss": 1.5043
+  },
+  {
+   "answers": 1856,
+   "updates": 14848,
+   "loss": 1.5037
+  },
+  {
+   "answers": 1864,
+   "updates": 14912,
+   "loss": 1.5028
+  },
+  {
+   "answers": 1872,
+   "updates": 14976,
+   "loss": 1.5023
+  },
+  {
+   "answers": 1880,
+   "updates": 15040,
+   "loss": 1.501
+  },
+  {
+   "answers": 1888,
+   "updates": 15104,
+   "loss": 1.5001
+  },
+  {
+   "answers": 1896,
+   "updates": 15168,
+   "loss": 1.5009
+  },
+  {
+   "answers": 1904,
+   "updates": 15232,
+   "loss": 1.5006
+  },
+  {
+   "answers": 1912,
+   "updates": 15296,
+   "loss": 1.4975
+  },
+  {
+   "answers": 1920,
+   "updates": 15360,
+   "loss": 1.4992
+  },
+  {
+   "answers": 1928,
+   "updates": 15424,
+   "loss": 1.5006
+  },
+  {
+   "answers": 1936,
+   "updates": 15488,
+   "loss": 1.501
+  },
+  {
+   "answers": 1944,
+   "updates": 15552,
+   "loss": 1.5018
+  },
+  {
+   "answers": 1952,
+   "updates": 15616,
+   "loss": 1.503
+  },
+  {
+   "answers": 1960,
+   "updates": 15680,
+   "loss": 1.5013
+  },
+  {
+   "answers": 1968,
+   "updates": 15744,
+   "loss": 1.5003
+  },
+  {
+   "answers": 1976,
+   "updates": 15808,
+   "loss": 1.4996
+  },
+  {
+   "answers": 1984,
+   "updates": 15872,
+   "loss": 1.4986
+  },
+  {
+   "answers": 1992,
+   "updates": 15936,
+   "loss": 1.4979
+  },
+  {
+   "answers": 2000,
+   "updates": 16000,
+   "loss": 1.4972
+  },
+  {
+   "answers": 2008,
+   "updates": 16064,
+   "loss": 1.5004
+  },
+  {
+   "answers": 2016,
+   "updates": 16128,
+   "loss": 1.4994
+  },
+  {
+   "answers": 2024,
+   "updates": 16192,
+   "loss": 1.4994
+  },
+  {
+   "answers": 2032,
+   "updates": 16256,
+   "loss": 1.5003
+  },
+  {
+   "answers": 2040,
+   "updates": 16320,
+   "loss": 1.5014
+  },
+  {
+   "answers": 2048,
+   "updates": 16384,
+   "loss": 1.5008
+  },
+  {
+   "answers": 2056,
+   "updates": 16448,
+   "loss": 1.4992
+  },
+  {
+   "answers": 2064,
+   "updates": 16512,
+   "loss": 1.4982
+  },
+  {
+   "answers": 2072,
+   "updates": 16576,
+   "loss": 1.4972
+  },
+  {
+   "answers": 2080,
+   "updates": 16640,
+   "loss": 1.4956
+  },
+  {
+   "answers": 2088,
+   "updates": 16704,
+   "loss": 1.4942
+  },
+  {
+   "answers": 2096,
+   "updates": 16768,
+   "loss": 1.4952
+  },
+  {
+   "answers": 2104,
+   "updates": 16832,
+   "loss": 1.4938
+  },
+  {
+   "answers": 2112,
+   "updates": 16896,
+   "loss": 1.4943
+  },
+  {
+   "answers": 2120,
+   "updates": 16960,
+   "loss": 1.4954
+  },
+  {
+   "answers": 2128,
+   "updates": 17024,
+   "loss": 1.495
+  },
+  {
+   "answers": 2136,
+   "updates": 17088,
+   "loss": 1.499
+  },
+  {
+   "answers": 2144,
+   "updates": 17152,
+   "loss": 1.5004
+  },
+  {
+   "answers": 2152,
+   "updates": 17216,
+   "loss": 1.504
+  },
+  {
+   "answers": 2160,
+   "updates": 17280,
+   "loss": 1.5061
+  },
+  {
+   "answers": 2168,
+   "updates": 17344,
+   "loss": 1.5065
+  },
+  {
+   "answers": 2176,
+   "updates": 17408,
+   "loss": 1.5117
+  },
+  {
+   "answers": 2184,
+   "updates": 17472,
+   "loss": 1.5128
+  },
+  {
+   "answers": 2192,
+   "updates": 17536,
+   "loss": 1.516
+  },
+  {
+   "answers": 2200,
+   "updates": 17600,
+   "loss": 1.52
+  },
+  {
+   "answers": 2208,
+   "updates": 17664,
+   "loss": 1.5235
+  },
+  {
+   "answers": 2216,
+   "updates": 17728,
+   "loss": 1.5293
+  },
+  {
+   "answers": 2224,
+   "updates": 17792,
+   "loss": 1.5323
+  },
+  {
+   "answers": 2232,
+   "updates": 17856,
+   "loss": 1.5355
+  },
+  {
+   "answers": 2240,
+   "updates": 17920,
+   "loss": 1.538
+  },
+  {
+   "answers": 2248,
+   "updates": 17984,
+   "loss": 1.5397
+  },
+  {
+   "answers": 2256,
+   "updates": 18048,
+   "loss": 1.5431
+  },
+  {
+   "answers": 2264,
+   "updates": 18112,
+   "loss": 1.545
+  },
+  {
+   "answers": 2272,
+   "updates": 18176,
+   "loss": 1.5469
+  },
+  {
+   "answers": 2280,
+   "updates": 18240,
+   "loss": 1.5502
+  },
+  {
+   "answers": 2288,
+   "updates": 18304,
+   "loss": 1.5527
+  },
+  {
+   "answers": 2296,
+   "updates": 18368,
+   "loss": 1.5558
+  },
+  {
+   "answers": 2304,
+   "updates": 18432,
+   "loss": 1.5619
+  },
+  {
+   "answers": 2312,
+   "updates": 18496,
+   "loss": 1.5633
+  },
+  {
+   "answers": 2320,
+   "updates": 18560,
+   "loss": 1.567
+  },
+  {
+   "answers": 2328,
+   "updates": 18624,
+   "loss": 1.5685
+  },
+  {
+   "answers": 2336,
+   "updates": 18688,
+   "loss": 1.5694
+  },
+  {
+   "answers": 2344,
+   "updates": 18752,
+   "loss": 1.5751
+  },
+  {
+   "answers": 2352,
+   "updates": 18816,
+   "loss": 1.5765
+  },
+  {
+   "answers": 2360,
+   "updates": 18880,
+   "loss": 1.5803
+  },
+  {
+   "answers": 2368,
+   "updates": 18944,
+   "loss": 1.5811
+  },
+  {
+   "answers": 2376,
+   "updates": 19008,
+   "loss": 1.5809
+  },
+  {
+   "answers": 2384,
+   "updates": 19072,
+   "loss": 1.584
+  },
+  {
+   "answers": 2392,
+   "updates": 19136,
+   "loss": 1.5878
+  },
+  {
+   "answers": 2400,
+   "updates": 19200,
+   "loss": 1.5883
+  },
+  {
+   "answers": 2408,
+   "updates": 19264,
+   "loss": 1.5906
+  },
+  {
+   "answers": 2416,
+   "updates": 19328,
+   "loss": 1.5916
+  },
+  {
+   "answers": 2424,
+   "updates": 19392,
+   "loss": 1.598
+  },
+  {
+   "answers": 2432,
+   "updates": 19456,
+   "loss": 1.601
+  },
+  {
+   "answers": 2440,
+   "updates": 19520,
+   "loss": 1.6037
+  },
+  {
+   "answers": 2448,
+   "updates": 19584,
+   "loss": 1.6057
+  },
+  {
+   "answers": 2456,
+   "updates": 19648,
+   "loss": 1.6098
+  },
+  {
+   "answers": 2464,
+   "updates": 19712,
+   "loss": 1.612
+  },
+  {
+   "answers": 2472,
+   "updates": 19776,
+   "loss": 1.6144
+  },
+  {
+   "answers": 2480,
+   "updates": 19840,
+   "loss": 1.6171
+  },
+  {
+   "answers": 2488,
+   "updates": 19904,
+   "loss": 1.6191
+  },
+  {
+   "answers": 2496,
+   "updates": 19968,
+   "loss": 1.6216
+  },
+  {
+   "answers": 2504,
+   "updates": 20032,
+   "loss": 1.6238
+  },
+  {
+   "answers": 2512,
+   "updates": 20096,
+   "loss": 1.6268
+  },
+  {
+   "answers": 2520,
+   "updates": 20160,
+   "loss": 1.6272
+  },
+  {
+   "answers": 2528,
+   "updates": 20224,
+   "loss": 1.6301
+  },
+  {
+   "answers": 2536,
+   "updates": 20288,
+   "loss": 1.6331
+  },
+  {
+   "answers": 2544,
+   "updates": 20352,
+   "loss": 1.6351
+  },
+  {
+   "answers": 2552,
+   "updates": 20416,
+   "loss": 1.6375
+  },
+  {
+   "answers": 2560,
+   "updates": 20480,
+   "loss": 1.6411
+  },
+  {
+   "answers": 2568,
+   "updates": 20544,
+   "loss": 1.6416
+  },
+  {
+   "answers": 2576,
+   "updates": 20608,
+   "loss": 1.6455
+  },
+  {
+   "answers": 2584,
+   "updates": 20672,
+   "loss": 1.6486
+  },
+  {
+   "answers": 2592,
+   "updates": 20736,
+   "loss": 1.6508
+  },
+  {
+   "answers": 2600,
+   "updates": 20800,
+   "loss": 1.654
+  },
+  {
+   "answers": 2608,
+   "updates": 20864,
+   "loss": 1.6572
+  },
+  {
+   "answers": 2616,
+   "updates": 20928,
+   "loss": 1.6588
+  },
+  {
+   "answers": 2624,
+   "updates": 20992,
+   "loss": 1.6621
+  },
+  {
+   "answers": 2632,
+   "updates": 21056,
+   "loss": 1.6624
+  },
+  {
+   "answers": 2640,
+   "updates": 21120,
+   "loss": 1.6671
+  },
+  {
+   "answers": 2648,
+   "updates": 21184,
+   "loss": 1.6695
+  },
+  {
+   "answers": 2656,
+   "updates": 21248,
+   "loss": 1.6729
+  },
+  {
+   "answers": 2664,
+   "updates": 21312,
+   "loss": 1.673
+  },
+  {
+   "answers": 2672,
+   "updates": 21376,
+   "loss": 1.6774
+  },
+  {
+   "answers": 2680,
+   "updates": 21440,
+   "loss": 1.6806
+  },
+  {
+   "answers": 2688,
+   "updates": 21504,
+   "loss": 1.6817
+  },
+  {
+   "answers": 2696,
+   "updates": 21568,
+   "loss": 1.6824
+  },
+  {
+   "answers": 2704,
+   "updates": 21632,
+   "loss": 1.6855
+  },
+  {
+   "answers": 2712,
+   "updates": 21696,
+   "loss": 1.6886
+  },
+  {
+   "answers": 2720,
+   "updates": 21760,
+   "loss": 1.691
+  },
+  {
+   "answers": 2728,
+   "updates": 21824,
+   "loss": 1.6933
+  },
+  {
+   "answers": 2736,
+   "updates": 21888,
+   "loss": 1.6954
+  },
+  {
+   "answers": 2744,
+   "updates": 21952,
+   "loss": 1.6981
+  },
+  {
+   "answers": 2752,
+   "updates": 22016,
+   "loss": 1.6998
+  },
+  {
+   "answers": 2760,
+   "updates": 22080,
+   "loss": 1.7021
+  },
+  {
+   "answers": 2768,
+   "updates": 22144,
+   "loss": 1.7038
+  },
+  {
+   "answers": 2776,
+   "updates": 22208,
+   "loss": 1.7057
+  },
+  {
+   "answers": 2784,
+   "updates": 22272,
+   "loss": 1.7063
+  },
+  {
+   "answers": 2792,
+   "updates": 22336,
+   "loss": 1.7089
+  },
+  {
+   "answers": 2800,
+   "updates": 22400,
+   "loss": 1.7124
+  },
+  {
+   "answers": 2808,
+   "updates": 22464,
+   "loss": 1.7136
+  },
+  {
+   "answers": 2816,
+   "updates": 22528,
+   "loss": 1.7168
+  },
+  {
+   "answers": 2824,
+   "updates": 22592,
+   "loss": 1.7176
+  },
+  {
+   "answers": 2832,
+   "updates": 22656,
+   "loss": 1.7173
+  },
+  {
+   "answers": 2840,
+   "updates": 22720,
+   "loss": 1.7169
+  },
+  {
+   "answers": 2848,
+   "updates": 22784,
+   "loss": 1.7212
+  },
+  {
+   "answers": 2856,
+   "updates": 22848,
+   "loss": 1.7223
+  },
+  {
+   "answers": 2864,
+   "updates": 22912,
+   "loss": 1.7242
+  },
+  {
+   "answers": 2872,
+   "updates": 22976,
+   "loss": 1.7272
+  },
+  {
+   "answers": 2880,
+   "updates": 23040,
+   "loss": 1.7299
+  },
+  {
+   "answers": 2888,
+   "updates": 23104,
+   "loss": 1.7335
+  },
+  {
+   "answers": 2896,
+   "updates": 23168,
+   "loss": 1.734
+  },
+  {
+   "answers": 2904,
+   "updates": 23232,
+   "loss": 1.7345
+  },
+  {
+   "answers": 2912,
+   "updates": 23296,
+   "loss": 1.7369
+  },
+  {
+   "answers": 2920,
+   "updates": 23360,
+   "loss": 1.7373
+  },
+  {
+   "answers": 2928,
+   "updates": 23424,
+   "loss": 1.7401
+  },
+  {
+   "answers": 2936,
+   "updates": 23488,
+   "loss": 1.7418
+  },
+  {
+   "answers": 2944,
+   "updates": 23552,
+   "loss": 1.7445
+  },
+  {
+   "answers": 2952,
+   "updates": 23616,
+   "loss": 1.746
+  },
+  {
+   "answers": 2960,
+   "updates": 23680,
+   "loss": 1.7479
+  },
+  {
+   "answers": 2968,
+   "updates": 23744,
+   "loss": 1.7484
+  },
+  {
+   "answers": 2976,
+   "updates": 23808,
+   "loss": 1.7493
+  },
+  {
+   "answers": 2984,
+   "updates": 23872,
+   "loss": 1.7523
+  },
+  {
+   "answers": 2992,
+   "updates": 23936,
+   "loss": 1.754
+  },
+  {
+   "answers": 3000,
+   "updates": 24000,
+   "loss": 1.7556
+  },
+  {
+   "answers": 3008,
+   "updates": 24064,
+   "loss": 1.7567
+  },
+  {
+   "answers": 3016,
+   "updates": 24128,
+   "loss": 1.7591
+  },
+  {
+   "answers": 3024,
+   "updates": 24192,
+   "loss": 1.7609
+  },
+  {
+   "answers": 3032,
+   "updates": 24256,
+   "loss": 1.7618
+  },
+  {
+   "answers": 3040,
+   "updates": 24320,
+   "loss": 1.7651
+  },
+  {
+   "answers": 3048,
+   "updates": 24384,
+   "loss": 1.7664
+  },
+  {
+   "answers": 3056,
+   "updates": 24448,
+   "loss": 1.7674
+  },
+  {
+   "answers": 3064,
+   "updates": 24512,
+   "loss": 1.7685
+  },
+  {
+   "answers": 3072,
+   "updates": 24576,
+   "loss": 1.7701
+  },
+  {
+   "answers": 3080,
+   "updates": 24640,
+   "loss": 1.7716
+  },
+  {
+   "answers": 3088,
+   "updates": 24704,
+   "loss": 1.7727
+  },
+  {
+   "answers": 3096,
+   "updates": 24768,
+   "loss": 1.7744
+  },
+  {
+   "answers": 3104,
+   "updates": 24832,
+   "loss": 1.7751
+  },
+  {
+   "answers": 3112,
+   "updates": 24896,
+   "loss": 1.7783
+  },
+  {
+   "answers": 3120,
+   "updates": 24960,
+   "loss": 1.7815
+  },
+  {
+   "answers": 3128,
+   "updates": 25024,
+   "loss": 1.7811
+  },
+  {
+   "answers": 3136,
+   "updates": 25088,
+   "loss": 1.7812
+  },
+  {
+   "answers": 3144,
+   "updates": 25152,
+   "loss": 1.7821
+  },
+  {
+   "answers": 3152,
+   "updates": 25216,
+   "loss": 1.7824
+  },
+  {
+   "answers": 3160,
+   "updates": 25280,
+   "loss": 1.7835
+  },
+  {
+   "answers": 3168,
+   "updates": 25344,
+   "loss": 1.7858
+  },
+  {
+   "answers": 3176,
+   "updates": 25408,
+   "loss": 1.7878
+  },
+  {
+   "answers": 3184,
+   "updates": 25472,
+   "loss": 1.7906
+  },
+  {
+   "answers": 3192,
+   "updates": 25536,
+   "loss": 1.7924
+  },
+  {
+   "answers": 3200,
+   "updates": 25600,
+   "loss": 1.7948
+  },
+  {
+   "answers": 3208,
+   "updates": 25664,
+   "loss": 1.7962
+  },
+  {
+   "answers": 3216,
+   "updates": 25728,
+   "loss": 1.7977
+  },
+  {
+   "answers": 3224,
+   "updates": 25792,
+   "loss": 1.799
+  },
+  {
+   "answers": 3232,
+   "updates": 25856,
+   "loss": 1.7984
+  },
+  {
+   "answers": 3240,
+   "updates": 25920,
+   "loss": 1.7987
+  },
+  {
+   "answers": 3248,
+   "updates": 25984,
+   "loss": 1.8004
+  },
+  {
+   "answers": 3256,
+   "updates": 26048,
+   "loss": 1.8029
+  },
+  {
+   "answers": 3264,
+   "updates": 26112,
+   "loss": 1.8036
+  },
+  {
+   "answers": 3272,
+   "updates": 26176,
+   "loss": 1.8049
+  },
+  {
+   "answers": 3280,
+   "updates": 26240,
+   "loss": 1.8083
+  },
+  {
+   "answers": 3288,
+   "updates": 26304,
+   "loss": 1.8086
+  },
+  {
+   "answers": 3296,
+   "updates": 26368,
+   "loss": 1.8105
+  },
+  {
+   "answers": 3304,
+   "updates": 26432,
+   "loss": 1.8129
+  },
+  {
+   "answers": 3312,
+   "updates": 26496,
+   "loss": 1.8136
+  },
+  {
+   "answers": 3320,
+   "updates": 26560,
+   "loss": 1.8155
+  },
+  {
+   "answers": 3328,
+   "updates": 26624,
+   "loss": 1.817
+  },
+  {
+   "answers": 3336,
+   "updates": 26688,
+   "loss": 1.8178
+  },
+  {
+   "answers": 3344,
+   "updates": 26752,
+   "loss": 1.8188
+  },
+  {
+   "answers": 3352,
+   "updates": 26816,
+   "loss": 1.82
+  },
+  {
+   "answers": 3360,
+   "updates": 26880,
+   "loss": 1.8224
+  },
+  {
+   "answers": 3368,
+   "updates": 26944,
+   "loss": 1.8233
+  },
+  {
+   "answers": 3376,
+   "updates": 27008,
+   "loss": 1.8244
+  },
+  {
+   "answers": 3384,
+   "updates": 27072,
+   "loss": 1.8247
+  },
+  {
+   "answers": 3392,
+   "updates": 27136,
+   "loss": 1.8257
+  },
+  {
+   "answers": 3400,
+   "updates": 27200,
+   "loss": 1.8264
+  },
+  {
+   "answers": 3408,
+   "updates": 27264,
+   "loss": 1.8264
+  },
+  {
+   "answers": 3416,
+   "updates": 27328,
+   "loss": 1.8274
+  },
+  {
+   "answers": 3424,
+   "updates": 27392,
+   "loss": 1.8287
+  },
+  {
+   "answers": 3432,
+   "updates": 27456,
+   "loss": 1.8315
+  },
+  {
+   "answers": 3440,
+   "updates": 27520,
+   "loss": 1.8329
+  },
+  {
+   "answers": 3448,
+   "updates": 27584,
+   "loss": 1.8369
+  },
+  {
+   "answers": 3456,
+   "updates": 27648,
+   "loss": 1.8401
+  },
+  {
+   "answers": 3464,
+   "updates": 27712,
+   "loss": 1.8416
+  },
+  {
+   "answers": 3472,
+   "updates": 27776,
+   "loss": 1.8421
+  },
+  {
+   "answers": 3480,
+   "updates": 27840,
+   "loss": 1.8456
+  },
+  {
+   "answers": 3488,
+   "updates": 27904,
+   "loss": 1.8467
+  },
+  {
+   "answers": 3496,
+   "updates": 27968,
+   "loss": 1.8477
+  },
+  {
+   "answers": 3504,
+   "updates": 28032,
+   "loss": 1.8481
+  },
+  {
+   "answers": 3512,
+   "updates": 28096,
+   "loss": 1.8497
+  },
+  {
+   "answers": 3520,
+   "updates": 28160,
+   "loss": 1.8506
+  },
+  {
+   "answers": 3528,
+   "updates": 28224,
+   "loss": 1.851
+  },
+  {
+   "answers": 3536,
+   "updates": 28288,
+   "loss": 1.8518
+  },
+  {
+   "answers": 3544,
+   "updates": 28352,
+   "loss": 1.8516
+  },
+  {
+   "answers": 3552,
+   "updates": 28416,
+   "loss": 1.8525
+  },
+  {
+   "answers": 3560,
+   "updates": 28480,
+   "loss": 1.8526
+  },
+  {
+   "answers": 3568,
+   "updates": 28544,
+   "loss": 1.8538
+  },
+  {
+   "answers": 3576,
+   "updates": 28608,
+   "loss": 1.8549
+  },
+  {
+   "answers": 3584,
+   "updates": 28672,
+   "loss": 1.8561
+  },
+  {
+   "answers": 3592,
+   "updates": 28736,
+   "loss": 1.8583
+  },
+  {
+   "answers": 3600,
+   "updates": 28800,
+   "loss": 1.8599
+  },
+  {
+   "answers": 3608,
+   "updates": 28864,
+   "loss": 1.8613
+  },
+  {
+   "answers": 3616,
+   "updates": 28928,
+   "loss": 1.8623
+  },
+  {
+   "answers": 3624,
+   "updates": 28992,
+   "loss": 1.8657
+  },
+  {
+   "answers": 3632,
+   "updates": 29056,
+   "loss": 1.8673
+  },
+  {
+   "answers": 3640,
+   "updates": 29120,
+   "loss": 1.8674
+  },
+  {
+   "answers": 3648,
+   "updates": 29184,
+   "loss": 1.8694
+  },
+  {
+   "answers": 3656,
+   "updates": 29248,
+   "loss": 1.8709
+  },
+  {
+   "answers": 3664,
+   "updates": 29312,
+   "loss": 1.873
+  },
+  {
+   "answers": 3672,
+   "updates": 29376,
+   "loss": 1.8726
+  },
+  {
+   "answers": 3680,
+   "updates": 29440,
+   "loss": 1.8742
+  },
+  {
+   "answers": 3688,
+   "updates": 29504,
+   "loss": 1.8762
+  },
+  {
+   "answers": 3696,
+   "updates": 29568,
+   "loss": 1.8767
+  },
+  {
+   "answers": 3704,
+   "updates": 29632,
+   "loss": 1.8764
+  },
+  {
+   "answers": 3712,
+   "updates": 29696,
+   "loss": 1.8793
+  },
+  {
+   "answers": 3720,
+   "updates": 29760,
+   "loss": 1.8797
+  },
+  {
+   "answers": 3728,
+   "updates": 29824,
+   "loss": 1.8811
+  },
+  {
+   "answers": 3736,
+   "updates": 29888,
+   "loss": 1.8819
+  },
+  {
+   "answers": 3744,
+   "updates": 29952,
+   "loss": 1.8846
+  },
+  {
+   "answers": 3752,
+   "updates": 30016,
+   "loss": 1.8859
+  },
+  {
+   "answers": 3760,
+   "updates": 30080,
+   "loss": 1.8855
+  },
+  {
+   "answers": 3768,
+   "updates": 30144,
+   "loss": 1.8859
+  },
+  {
+   "answers": 3776,
+   "updates": 30208,
+   "loss": 1.8864
+  },
+  {
+   "answers": 3784,
+   "updates": 30272,
+   "loss": 1.8877
+  },
+  {
+   "answers": 3792,
+   "updates": 30336,
+   "loss": 1.8911
+  },
+  {
+   "answers": 3800,
+   "updates": 30400,
+   "loss": 1.8932
+  },
+  {
+   "answers": 3808,
+   "updates": 30464,
+   "loss": 1.8965
+  },
+  {
+   "answers": 3816,
+   "updates": 30528,
+   "loss": 1.8974
+  },
+  {
+   "answers": 3824,
+   "updates": 30592,
+   "loss": 1.8979
+  },
+  {
+   "answers": 3832,
+   "updates": 30656,
+   "loss": 1.8969
+  },
+  {
+   "answers": 3840,
+   "updates": 30720,
+   "loss": 1.8972
+  },
+  {
+   "answers": 3848,
+   "updates": 30784,
+   "loss": 1.8982
+  },
+  {
+   "answers": 3856,
+   "updates": 30848,
+   "loss": 1.8987
+  },
+  {
+   "answers": 3864,
+   "updates": 30912,
+   "loss": 1.8983
+  },
+  {
+   "answers": 3872,
+   "updates": 30976,
+   "loss": 1.8989
+  },
+  {
+   "answers": 3880,
+   "updates": 31040,
+   "loss": 1.8992
+  },
+  {
+   "answers": 3888,
+   "updates": 31104,
+   "loss": 1.9006
+  },
+  {
+   "answers": 3896,
+   "updates": 31168,
+   "loss": 1.9009
+  },
+  {
+   "answers": 3904,
+   "updates": 31232,
+   "loss": 1.9006
+  },
+  {
+   "answers": 3912,
+   "updates": 31296,
+   "loss": 1.9016
+  },
+  {
+   "answers": 3920,
+   "updates": 31360,
+   "loss": 1.9022
+  },
+  {
+   "answers": 3928,
+   "updates": 31424,
+   "loss": 1.9032
+  },
+  {
+   "answers": 3936,
+   "updates": 31488,
+   "loss": 1.9039
+  },
+  {
+   "answers": 3944,
+   "updates": 31552,
+   "loss": 1.9062
+  },
+  {
+   "answers": 3952,
+   "updates": 31616,
+   "loss": 1.9071
+  },
+  {
+   "answers": 3960,
+   "updates": 31680,
+   "loss": 1.9083
+  },
+  {
+   "answers": 3968,
+   "updates": 31744,
+   "loss": 1.9079
+  },
+  {
+   "answers": 3976,
+   "updates": 31808,
+   "loss": 1.9094
+  },
+  {
+   "answers": 3984,
+   "updates": 31872,
+   "loss": 1.9097
+  },
+  {
+   "answers": 3992,
+   "updates": 31936,
+   "loss": 1.9115
+  },
+  {
+   "answers": 4000,
+   "updates": 32000,
+   "loss": 1.9126
+  },
+  {
+   "answers": 4008,
+   "updates": 32064,
+   "loss": 1.9134
+  },
+  {
+   "answers": 4016,
+   "updates": 32128,
+   "loss": 1.9151
+  },
+  {
+   "answers": 4024,
+   "updates": 32192,
+   "loss": 1.9162
+  },
+  {
+   "answers": 4032,
+   "updates": 32256,
+   "loss": 1.918
+  },
+  {
+   "answers": 4040,
+   "updates": 32320,
+   "loss": 1.9183
+  },
+  {
+   "answers": 4048,
+   "updates": 32384,
+   "loss": 1.9177
+  },
+  {
+   "answers": 4056,
+   "updates": 32448,
+   "loss": 1.9179
+  },
+  {
+   "answers": 4064,
+   "updates": 32512,
+   "loss": 1.9181
+  },
+  {
+   "answers": 4072,
+   "updates": 32576,
+   "loss": 1.9194
+  },
+  {
+   "answers": 4080,
+   "updates": 32640,
+   "loss": 1.9192
+  },
+  {
+   "answers": 4088,
+   "updates": 32704,
+   "loss": 1.9204
+  },
+  {
+   "answers": 4096,
+   "updates": 32768,
+   "loss": 1.9222
+  },
+  {
+   "answers": 4104,
+   "updates": 32832,
+   "loss": 1.9225
+  },
+  {
+   "answers": 4112,
+   "updates": 32896,
+   "loss": 1.9228
+  },
+  {
+   "answers": 4120,
+   "updates": 32960,
+   "loss": 1.9224
+  },
+  {
+   "answers": 4128,
+   "updates": 33024,
+   "loss": 1.9244
+  },
+  {
+   "answers": 4136,
+   "updates": 33088,
+   "loss": 1.9245
+  },
+  {
+   "answers": 4144,
+   "updates": 33152,
+   "loss": 1.9245
+  },
+  {
+   "answers": 4152,
+   "updates": 33216,
+   "loss": 1.9254
+  },
+  {
+   "answers": 4160,
+   "updates": 33280,
+   "loss": 1.9252
+  },
+  {
+   "answers": 4168,
+   "updates": 33344,
+   "loss": 1.9266
+  },
+  {
+   "answers": 4176,
+   "updates": 33408,
+   "loss": 1.9286
+  },
+  {
+   "answers": 4184,
+   "updates": 33472,
+   "loss": 1.9309
+  },
+  {
+   "answers": 4192,
+   "updates": 33536,
+   "loss": 1.9318
+  },
+  {
+   "answers": 4200,
+   "updates": 33600,
+   "loss": 1.9327
+  },
+  {
+   "answers": 4208,
+   "updates": 33664,
+   "loss": 1.9334
+  },
+  {
+   "answers": 4216,
+   "updates": 33728,
+   "loss": 1.9342
+  },
+  {
+   "answers": 4224,
+   "updates": 33792,
+   "loss": 1.9344
+  },
+  {
+   "answers": 4232,
+   "updates": 33856,
+   "loss": 1.9355
+  },
+  {
+   "answers": 4240,
+   "updates": 33920,
+   "loss": 1.937
+  },
+  {
+   "answers": 4248,
+   "updates": 33984,
+   "loss": 1.9371
+  },
+  {
+   "answers": 4256,
+   "updates": 34048,
+   "loss": 1.938
+  },
+  {
+   "answers": 4264,
+   "updates": 34112,
+   "loss": 1.9394
+  },
+  {
+   "answers": 4272,
+   "updates": 34176,
+   "loss": 1.9409
+  },
+  {
+   "answers": 4280,
+   "updates": 34240,
+   "loss": 1.9417
+  },
+  {
+   "answers": 4288,
+   "updates": 34304,
+   "loss": 1.9421
+  },
+  {
+   "answers": 4296,
+   "updates": 34368,
+   "loss": 1.9432
+  },
+  {
+   "answers": 4304,
+   "updates": 34432,
+   "loss": 1.9444
+  },
+  {
+   "answers": 4312,
+   "updates": 34496,
+   "loss": 1.9437
+  },
+  {
+   "answers": 4320,
+   "updates": 34560,
+   "loss": 1.9455
+  },
+  {
+   "answers": 4328,
+   "updates": 34624,
+   "loss": 1.9467
+  },
+  {
+   "answers": 4336,
+   "updates": 34688,
+   "loss": 1.9472
+  },
+  {
+   "answers": 4344,
+   "updates": 34752,
+   "loss": 1.9478
+  },
+  {
+   "answers": 4352,
+   "updates": 34816,
+   "loss": 1.9478
+  },
+  {
+   "answers": 4360,
+   "updates": 34880,
+   "loss": 1.9488
+  },
+  {
+   "answers": 4368,
+   "updates": 34944,
+   "loss": 1.9495
+  },
+  {
+   "answers": 4376,
+   "updates": 35008,
+   "loss": 1.9506
+  },
+  {
+   "answers": 4384,
+   "updates": 35072,
+   "loss": 1.9509
+  },
+  {
+   "answers": 4392,
+   "updates": 35136,
+   "loss": 1.9507
+  },
+  {
+   "answers": 4400,
+   "updates": 35200,
+   "loss": 1.9519
+  },
+  {
+   "answers": 4408,
+   "updates": 35264,
+   "loss": 1.953
+  },
+  {
+   "answers": 4416,
+   "updates": 35328,
+   "loss": 1.9543
+  },
+  {
+   "answers": 4424,
+   "updates": 35392,
+   "loss": 1.9557
+  },
+  {
+   "answers": 4432,
+   "updates": 35456,
+   "loss": 1.9561
+  },
+  {
+   "answers": 4440,
+   "updates": 35520,
+   "loss": 1.9572
+  },
+  {
+   "answers": 4448,
+   "updates": 35584,
+   "loss": 1.9576
+  },
+  {
+   "answers": 4456,
+   "updates": 35648,
+   "loss": 1.9586
+  },
+  {
+   "answers": 4464,
+   "updates": 35712,
+   "loss": 1.959
+  },
+  {
+   "answers": 4472,
+   "updates": 35776,
+   "loss": 1.9603
+  },
+  {
+   "answers": 4480,
+   "updates": 35840,
+   "loss": 1.9611
+  },
+  {
+   "answers": 4488,
+   "updates": 35904,
+   "loss": 1.964
+  },
+  {
+   "answers": 4496,
+   "updates": 35968,
+   "loss": 1.9651
+  },
+  {
+   "answers": 4504,
+   "updates": 36032,
+   "loss": 1.9669
+  },
+  {
+   "answers": 4512,
+   "updates": 36096,
+   "loss": 1.968
+  },
+  {
+   "answers": 4520,
+   "updates": 36160,
+   "loss": 1.968
+  },
+  {
+   "answers": 4528,
+   "updates": 36224,
+   "loss": 1.9688
+  },
+  {
+   "answers": 4536,
+   "updates": 36288,
+   "loss": 1.9697
+  },
+  {
+   "answers": 4544,
+   "updates": 36352,
+   "loss": 1.9694
+  },
+  {
+   "answers": 4552,
+   "updates": 36416,
+   "loss": 1.9699
+  },
+  {
+   "answers": 4560,
+   "updates": 36480,
+   "loss": 1.9728
+  },
+  {
+   "answers": 4568,
+   "updates": 36544,
+   "loss": 1.9737
+  },
+  {
+   "answers": 4576,
+   "updates": 36608,
+   "loss": 1.9741
+  },
+  {
+   "answers": 4584,
+   "updates": 36672,
+   "loss": 1.9745
+  },
+  {
+   "answers": 4592,
+   "updates": 36736,
+   "loss": 1.9765
+  },
+  {
+   "answers": 4600,
+   "updates": 36800,
+   "loss": 1.9765
+  },
+  {
+   "answers": 4608,
+   "updates": 36864,
+   "loss": 1.9772
+  },
+  {
+   "answers": 4616,
+   "updates": 36928,
+   "loss": 1.9787
+  },
+  {
+   "answers": 4624,
+   "updates": 36992,
+   "loss": 1.9818
+  },
+  {
+   "answers": 4632,
+   "updates": 37056,
+   "loss": 1.984
+  },
+  {
+   "answers": 4640,
+   "updates": 37120,
+   "loss": 1.9843
+  },
+  {
+   "answers": 4648,
+   "updates": 37184,
+   "loss": 1.9845
+  },
+  {
+   "answers": 4656,
+   "updates": 37248,
+   "loss": 1.9872
+  },
+  {
+   "answers": 4664,
+   "updates": 37312,
+   "loss": 1.9871
+  },
+  {
+   "answers": 4672,
+   "updates": 37376,
+   "loss": 1.9874
+  },
+  {
+   "answers": 4680,
+   "updates": 37440,
+   "loss": 1.9887
+  },
+  {
+   "answers": 4688,
+   "updates": 37504,
+   "loss": 1.9886
+  },
+  {
+   "answers": 4696,
+   "updates": 37568,
+   "loss": 1.9887
+  },
+  {
+   "answers": 4704,
+   "updates": 37632,
+   "loss": 1.9889
+  },
+  {
+   "answers": 4712,
+   "updates": 37696,
+   "loss": 1.9894
+  },
+  {
+   "answers": 4720,
+   "updates": 37760,
+   "loss": 1.99
+  },
+  {
+   "answers": 4728,
+   "updates": 37824,
+   "loss": 1.9898
+  },
+  {
+   "answers": 4736,
+   "updates": 37888,
+   "loss": 1.991
+  },
+  {
+   "answers": 4744,
+   "updates": 37952,
+   "loss": 1.992
+  },
+  {
+   "answers": 4752,
+   "updates": 38016,
+   "loss": 1.9929
+  },
+  {
+   "answers": 4760,
+   "updates": 38080,
+   "loss": 1.994
+  },
+  {
+   "answers": 4768,
+   "updates": 38144,
+   "loss": 1.9943
+  },
+  {
+   "answers": 4776,
+   "updates": 38208,
+   "loss": 1.995
+  },
+  {
+   "answers": 4784,
+   "updates": 38272,
+   "loss": 1.9959
+  },
+  {
+   "answers": 4792,
+   "updates": 38336,
+   "loss": 1.9983
+  },
+  {
+   "answers": 4800,
+   "updates": 38400,
+   "loss": 1.9995
+  },
+  {
+   "answers": 4808,
+   "updates": 38464,
+   "loss": 2.0004
+  },
+  {
+   "answers": 4816,
+   "updates": 38528,
+   "loss": 2.0008
+  },
+  {
+   "answers": 4824,
+   "updates": 38592,
+   "loss": 2.0019
+  },
+  {
+   "answers": 4832,
+   "updates": 38656,
+   "loss": 2.0028
+  },
+  {
+   "answers": 4840,
+   "updates": 38720,
+   "loss": 2.0037
+  },
+  {
+   "answers": 4848,
+   "updates": 38784,
+   "loss": 2.0041
+  },
+  {
+   "answers": 4856,
+   "updates": 38848,
+   "loss": 2.0043
+  },
+  {
+   "answers": 4864,
+   "updates": 38912,
+   "loss": 2.0063
+  },
+  {
+   "answers": 4872,
+   "updates": 38976,
+   "loss": 2.0066
+  },
+  {
+   "answers": 4880,
+   "updates": 39040,
+   "loss": 2.0068
+  },
+  {
+   "answers": 4888,
+   "updates": 39104,
+   "loss": 2.007
+  },
+  {
+   "answers": 4896,
+   "updates": 39168,
+   "loss": 2.0069
+  },
+  {
+   "answers": 4904,
+   "updates": 39232,
+   "loss": 2.0066
+  },
+  {
+   "answers": 4912,
+   "updates": 39296,
+   "loss": 2.0065
+  },
+  {
+   "answers": 4920,
+   "updates": 39360,
+   "loss": 2.0073
+  },
+  {
+   "answers": 4928,
+   "updates": 39424,
+   "loss": 2.0082
+  },
+  {
+   "answers": 4936,
+   "updates": 39488,
+   "loss": 2.0093
+  },
+  {
+   "answers": 4944,
+   "updates": 39552,
+   "loss": 2.0098
+  },
+  {
+   "answers": 4952,
+   "updates": 39616,
+   "loss": 2.0106
+  },
+  {
+   "answers": 4960,
+   "updates": 39680,
+   "loss": 2.0111
+  },
+  {
+   "answers": 4968,
+   "updates": 39744,
+   "loss": 2.0113
+  },
+  {
+   "answers": 4976,
+   "updates": 39808,
+   "loss": 2.0126
+  },
+  {
+   "answers": 4984,
+   "updates": 39872,
+   "loss": 2.0117
+  },
+  {
+   "answers": 4992,
+   "updates": 39936,
+   "loss": 2.0125
+  },
+  {
+   "answers": 5000,
+   "updates": 40000,
+   "loss": 2.0134
+  },
+  {
+   "answers": 5008,
+   "updates": 40064,
+   "loss": 2.0147
+  },
+  {
+   "answers": 5016,
+   "updates": 40128,
+   "loss": 2.0149
+  },
+  {
+   "answers": 5024,
+   "updates": 40192,
+   "loss": 2.015
+  },
+  {
+   "answers": 5032,
+   "updates": 40256,
+   "loss": 2.0161
+  },
+  {
+   "answers": 5040,
+   "updates": 40320,
+   "loss": 2.0169
+  },
+  {
+   "answers": 5048,
+   "updates": 40384,
+   "loss": 2.0173
+  },
+  {
+   "answers": 5056,
+   "updates": 40448,
+   "loss": 2.0175
+  },
+  {
+   "answers": 5064,
+   "updates": 40512,
+   "loss": 2.0172
+  },
+  {
+   "answers": 5072,
+   "updates": 40576,
+   "loss": 2.0184
+  },
+  {
+   "answers": 5080,
+   "updates": 40640,
+   "loss": 2.0189
+  },
+  {
+   "answers": 5088,
+   "updates": 40704,
+   "loss": 2.0195
+  },
+  {
+   "answers": 5096,
+   "updates": 40768,
+   "loss": 2.0194
+  },
+  {
+   "answers": 5104,
+   "updates": 40832,
+   "loss": 2.0203
+  },
+  {
+   "answers": 5112,
+   "updates": 40896,
+   "loss": 2.0201
+  },
+  {
+   "answers": 5120,
+   "updates": 40960,
+   "loss": 2.0199
+  },
+  {
+   "answers": 5128,
+   "updates": 41024,
+   "loss": 2.0194
+  },
+  {
+   "answers": 5136,
+   "updates": 41088,
+   "loss": 2.0193
+  },
+  {
+   "answers": 5144,
+   "updates": 41152,
+   "loss": 2.0205
+  },
+  {
+   "answers": 5152,
+   "updates": 41216,
+   "loss": 2.0205
+  },
+  {
+   "answers": 5160,
+   "updates": 41280,
+   "loss": 2.0217
+  },
+  {
+   "answers": 5168,
+   "updates": 41344,
+   "loss": 2.0226
+  },
+  {
+   "answers": 5176,
+   "updates": 41408,
+   "loss": 2.023
+  },
+  {
+   "answers": 5184,
+   "updates": 41472,
+   "loss": 2.0237
+  },
+  {
+   "answers": 5192,
+   "updates": 41536,
+   "loss": 2.0241
+  },
+  {
+   "answers": 5200,
+   "updates": 41600,
+   "loss": 2.0241
+  },
+  {
+   "answers": 5208,
+   "updates": 41664,
+   "loss": 2.0237
+  },
+  {
+   "answers": 5216,
+   "updates": 41728,
+   "loss": 2.0236
+  },
+  {
+   "answers": 5224,
+   "updates": 41792,
+   "loss": 2.0241
+  },
+  {
+   "answers": 5232,
+   "updates": 41856,
+   "loss": 2.024
+  },
+  {
+   "answers": 5240,
+   "updates": 41920,
+   "loss": 2.0243
+  },
+  {
+   "answers": 5248,
+   "updates": 41984,
+   "loss": 2.0251
+  },
+  {
+   "answers": 5256,
+   "updates": 42048,
+   "loss": 2.0264
+  },
+  {
+   "answers": 5264,
+   "updates": 42112,
+   "loss": 2.0268
+  },
+  {
+   "answers": 5272,
+   "updates": 42176,
+   "loss": 2.0268
+  },
+  {
+   "answers": 5280,
+   "updates": 42240,
+   "loss": 2.0282
+  },
+  {
+   "answers": 5288,
+   "updates": 42304,
+   "loss": 2.0284
+  },
+  {
+   "answers": 5296,
+   "updates": 42368,
+   "loss": 2.0296
+  },
+  {
+   "answers": 5304,
+   "updates": 42432,
+   "loss": 2.0295
+  },
+  {
+   "answers": 5312,
+   "updates": 42496,
+   "loss": 2.0297
+  },
+  {
+   "answers": 5320,
+   "updates": 42560,
+   "loss": 2.0296
+  },
+  {
+   "answers": 5328,
+   "updates": 42624,
+   "loss": 2.0299
+  },
+  {
+   "answers": 5336,
+   "updates": 42688,
+   "loss": 2.0315
+  },
+  {
+   "answers": 5344,
+   "updates": 42752,
+   "loss": 2.032
+  },
+  {
+   "answers": 5352,
+   "updates": 42816,
+   "loss": 2.0322
+  },
+  {
+   "answers": 5360,
+   "updates": 42880,
+   "loss": 2.033
+  },
+  {
+   "answers": 5368,
+   "updates": 42944,
+   "loss": 2.0339
+  },
+  {
+   "answers": 5376,
+   "updates": 43008,
+   "loss": 2.0337
+  },
+  {
+   "answers": 5384,
+   "updates": 43072,
+   "loss": 2.0344
+  },
+  {
+   "answers": 5392,
+   "updates": 43136,
+   "loss": 2.0352
+  },
+  {
+   "answers": 5400,
+   "updates": 43200,
+   "loss": 2.0367
+  },
+  {
+   "answers": 5408,
+   "updates": 43264,
+   "loss": 2.0378
+  },
+  {
+   "answers": 5416,
+   "updates": 43328,
+   "loss": 2.0376
+  },
+  {
+   "answers": 5424,
+   "updates": 43392,
+   "loss": 2.0396
+  },
+  {
+   "answers": 5432,
+   "updates": 43456,
+   "loss": 2.0403
+  },
+  {
+   "answers": 5440,
+   "updates": 43520,
+   "loss": 2.0398
+  },
+  {
+   "answers": 5448,
+   "updates": 43584,
+   "loss": 2.0405
+  },
+  {
+   "answers": 5456,
+   "updates": 43648,
+   "loss": 2.0401
+  },
+  {
+   "answers": 5464,
+   "updates": 43712,
+   "loss": 2.0402
+  },
+  {
+   "answers": 5472,
+   "updates": 43776,
+   "loss": 2.0404
+  },
+  {
+   "answers": 5480,
+   "updates": 43840,
+   "loss": 2.0399
+  },
+  {
+   "answers": 5488,
+   "updates": 43904,
+   "loss": 2.0408
+  },
+  {
+   "answers": 5496,
+   "updates": 43968,
+   "loss": 2.0415
+  },
+  {
+   "answers": 5504,
+   "updates": 44032,
+   "loss": 2.0417
+  },
+  {
+   "answers": 5512,
+   "updates": 44096,
+   "loss": 2.0416
+  },
+  {
+   "answers": 5520,
+   "updates": 44160,
+   "loss": 2.0427
+  },
+  {
+   "answers": 5528,
+   "updates": 44224,
+   "loss": 2.0433
+  },
+  {
+   "answers": 5536,
+   "updates": 44288,
+   "loss": 2.0438
+  },
+  {
+   "answers": 5544,
+   "updates": 44352,
+   "loss": 2.0438
+  },
+  {
+   "answers": 5552,
+   "updates": 44416,
+   "loss": 2.045
+  },
+  {
+   "answers": 5560,
+   "updates": 44480,
+   "loss": 2.0457
+  },
+  {
+   "answers": 5568,
+   "updates": 44544,
+   "loss": 2.0453
+  },
+  {
+   "answers": 5576,
+   "updates": 44608,
+   "loss": 2.0449
+  },
+  {
+   "answers": 5584,
+   "updates": 44672,
+   "loss": 2.045
+  },
+  {
+   "answers": 5592,
+   "updates": 44736,
+   "loss": 2.0462
+  },
+  {
+   "answers": 5600,
+   "updates": 44800,
+   "loss": 2.0454
+  },
+  {
+   "answers": 5608,
+   "updates": 44864,
+   "loss": 2.046
+  },
+  {
+   "answers": 5616,
+   "updates": 44928,
+   "loss": 2.0466
+  },
+  {
+   "answers": 5624,
+   "updates": 44992,
+   "loss": 2.0469
+  },
+  {
+   "answers": 5632,
+   "updates": 45056,
+   "loss": 2.0478
+  },
+  {
+   "answers": 5640,
+   "updates": 45120,
+   "loss": 2.0475
+  },
+  {
+   "answers": 5648,
+   "updates": 45184,
+   "loss": 2.0481
+  },
+  {
+   "answers": 5656,
+   "updates": 45248,
+   "loss": 2.0484
+  },
+  {
+   "answers": 5664,
+   "updates": 45312,
+   "loss": 2.0491
+  },
+  {
+   "answers": 5672,
+   "updates": 45376,
+   "loss": 2.0491
+  },
+  {
+   "answers": 5680,
+   "updates": 45440,
+   "loss": 2.0498
+  },
+  {
+   "answers": 5688,
+   "updates": 45504,
+   "loss": 2.0501
+  },
+  {
+   "answers": 5696,
+   "updates": 45568,
+   "loss": 2.0506
+  },
+  {
+   "answers": 5704,
+   "updates": 45632,
+   "loss": 2.0507
+  },
+  {
+   "answers": 5712,
+   "updates": 45696,
+   "loss": 2.0507
+  },
+  {
+   "answers": 5720,
+   "updates": 45760,
+   "loss": 2.0505
+  },
+  {
+   "answers": 5728,
+   "updates": 45824,
+   "loss": 2.0499
+  },
+  {
+   "answers": 5736,
+   "updates": 45888,
+   "loss": 2.0504
+  },
+  {
+   "answers": 5744,
+   "updates": 45952,
+   "loss": 2.0508
+  },
+  {
+   "answers": 5752,
+   "updates": 46016,
+   "loss": 2.0513
+  },
+  {
+   "answers": 5760,
+   "updates": 46080,
+   "loss": 2.0514
+  },
+  {
+   "answers": 5768,
+   "updates": 46144,
+   "loss": 2.0509
+  },
+  {
+   "answers": 5776,
+   "updates": 46208,
+   "loss": 2.0516
+  },
+  {
+   "answers": 5784,
+   "updates": 46272,
+   "loss": 2.0513
+  },
+  {
+   "answers": 5792,
+   "updates": 46336,
+   "loss": 2.0512
+  },
+  {
+   "answers": 5800,
+   "updates": 46400,
+   "loss": 2.0513
+  },
+  {
+   "answers": 5808,
+   "updates": 46464,
+   "loss": 2.0524
+  },
+  {
+   "answers": 5816,
+   "updates": 46528,
+   "loss": 2.0519
+  },
+  {
+   "answers": 5824,
+   "updates": 46592,
+   "loss": 2.0524
+  },
+  {
+   "answers": 5832,
+   "updates": 46656,
+   "loss": 2.0531
+  },
+  {
+   "answers": 5840,
+   "updates": 46720,
+   "loss": 2.0531
+  },
+  {
+   "answers": 5848,
+   "updates": 46784,
+   "loss": 2.0545
+  },
+  {
+   "answers": 5856,
+   "updates": 46848,
+   "loss": 2.054
+  },
+  {
+   "answers": 5864,
+   "updates": 46912,
+   "loss": 2.0544
+  },
+  {
+   "answers": 5872,
+   "updates": 46976,
+   "loss": 2.0543
+  },
+  {
+   "answers": 5880,
+   "updates": 47040,
+   "loss": 2.0554
+  },
+  {
+   "answers": 5888,
+   "updates": 47104,
+   "loss": 2.0561
+  },
+  {
+   "answers": 5896,
+   "updates": 47168,
+   "loss": 2.0565
+  },
+  {
+   "answers": 5904,
+   "updates": 47232,
+   "loss": 2.0575
+  },
+  {
+   "answers": 5912,
+   "updates": 47296,
+   "loss": 2.0579
+  },
+  {
+   "answers": 5920,
+   "updates": 47360,
+   "loss": 2.0579
+  },
+  {
+   "answers": 5928,
+   "updates": 47424,
+   "loss": 2.0572
+  },
+  {
+   "answers": 5936,
+   "updates": 47488,
+   "loss": 2.0575
+  },
+  {
+   "answers": 5944,
+   "updates": 47552,
+   "loss": 2.0585
+  },
+  {
+   "answers": 5952,
+   "updates": 47616,
+   "loss": 2.0589
+  },
+  {
+   "answers": 5960,
+   "updates": 47680,
+   "loss": 2.0603
+  },
+  {
+   "answers": 5968,
+   "updates": 47744,
+   "loss": 2.0616
+  },
+  {
+   "answers": 5976,
+   "updates": 47808,
+   "loss": 2.062
+  },
+  {
+   "answers": 5984,
+   "updates": 47872,
+   "loss": 2.0629
+  },
+  {
+   "answers": 5992,
+   "updates": 47936,
+   "loss": 2.0631
+  },
+  {
+   "answers": 6000,
+   "updates": 48000,
+   "loss": 2.064
+  },
+  {
+   "answers": 6008,
+   "updates": 48064,
+   "loss": 2.0639
+  },
+  {
+   "answers": 6016,
+   "updates": 48128,
+   "loss": 2.0643
+  },
+  {
+   "answers": 6024,
+   "updates": 48192,
+   "loss": 2.0656
+  },
+  {
+   "answers": 6032,
+   "updates": 48256,
+   "loss": 2.0657
+  },
+  {
+   "answers": 6040,
+   "updates": 48320,
+   "loss": 2.0659
+  },
+  {
+   "answers": 6048,
+   "updates": 48384,
+   "loss": 2.0665
+  },
+  {
+   "answers": 6056,
+   "updates": 48448,
+   "loss": 2.0664
+  },
+  {
+   "answers": 6064,
+   "updates": 48512,
+   "loss": 2.0672
+  },
+  {
+   "answers": 6072,
+   "updates": 48576,
+   "loss": 2.0669
+  },
+  {
+   "answers": 6080,
+   "updates": 48640,
+   "loss": 2.0673
+  },
+  {
+   "answers": 6088,
+   "updates": 48704,
+   "loss": 2.0677
+  },
+  {
+   "answers": 6096,
+   "updates": 48768,
+   "loss": 2.0679
+  },
+  {
+   "answers": 6104,
+   "updates": 48832,
+   "loss": 2.0676
+  },
+  {
+   "answers": 6112,
+   "updates": 48896,
+   "loss": 2.0682
+  },
+  {
+   "answers": 6120,
+   "updates": 48960,
+   "loss": 2.0684
+  },
+  {
+   "answers": 6128,
+   "updates": 49024,
+   "loss": 2.0696
+  },
+  {
+   "answers": 6136,
+   "updates": 49088,
+   "loss": 2.07
+  },
+  {
+   "answers": 6144,
+   "updates": 49152,
+   "loss": 2.0704
+  },
+  {
+   "answers": 6152,
+   "updates": 49216,
+   "loss": 2.07
+  },
+  {
+   "answers": 6160,
+   "updates": 49280,
+   "loss": 2.0702
+  },
+  {
+   "answers": 6168,
+   "updates": 49344,
+   "loss": 2.0696
+  },
+  {
+   "answers": 6176,
+   "updates": 49408,
+   "loss": 2.0688
+  },
+  {
+   "answers": 6184,
+   "updates": 49472,
+   "loss": 2.0694
+  },
+  {
+   "answers": 6192,
+   "updates": 49536,
+   "loss": 2.0695
+  },
+  {
+   "answers": 6200,
+   "updates": 49600,
+   "loss": 2.0698
+  },
+  {
+   "answers": 6208,
+   "updates": 49664,
+   "loss": 2.0701
+  },
+  {
+   "answers": 6216,
+   "updates": 49728,
+   "loss": 2.0705
+  },
+  {
+   "answers": 6224,
+   "updates": 49792,
+   "loss": 2.0715
+  },
+  {
+   "answers": 6232,
+   "updates": 49856,
+   "loss": 2.0711
+  },
+  {
+   "answers": 6240,
+   "updates": 49920,
+   "loss": 2.0718
+  },
+  {
+   "answers": 6248,
+   "updates": 49984,
+   "loss": 2.0717
+  },
+  {
+   "answers": 6256,
+   "updates": 50048,
+   "loss": 2.0716
+  },
+  {
+   "answers": 6264,
+   "updates": 50112,
+   "loss": 2.0723
+  },
+  {
+   "answers": 6272,
+   "updates": 50176,
+   "loss": 2.0721
+  },
+  {
+   "answers": 6280,
+   "updates": 50240,
+   "loss": 2.0735
+  },
+  {
+   "answers": 6288,
+   "updates": 50304,
+   "loss": 2.0746
+  },
+  {
+   "answers": 6296,
+   "updates": 50368,
+   "loss": 2.0749
+  },
+  {
+   "answers": 6304,
+   "updates": 50432,
+   "loss": 2.0752
+  },
+  {
+   "answers": 6312,
+   "updates": 50496,
+   "loss": 2.0756
+  },
+  {
+   "answers": 6320,
+   "updates": 50560,
+   "loss": 2.0755
+  },
+  {
+   "answers": 6328,
+   "updates": 50624,
+   "loss": 2.0749
+  },
+  {
+   "answers": 6336,
+   "updates": 50688,
+   "loss": 2.0759
+  },
+  {
+   "answers": 6344,
+   "updates": 50752,
+   "loss": 2.0762
+  },
+  {
+   "answers": 6352,
+   "updates": 50816,
+   "loss": 2.0763
+  },
+  {
+   "answers": 6360,
+   "updates": 50880,
+   "loss": 2.0769
+  },
+  {
+   "answers": 6368,
+   "updates": 50944,
+   "loss": 2.0778
+  },
+  {
+   "answers": 6376,
+   "updates": 51008,
+   "loss": 2.0785
+  },
+  {
+   "answers": 6384,
+   "updates": 51072,
+   "loss": 2.079
+  },
+  {
+   "answers": 6392,
+   "updates": 51136,
+   "loss": 2.0801
+  },
+  {
+   "answers": 6400,
+   "updates": 51200,
+   "loss": 2.0804
+  },
+  {
+   "answers": 6408,
+   "updates": 51264,
+   "loss": 2.0795
+  },
+  {
+   "answers": 6416,
+   "updates": 51328,
+   "loss": 2.0805
+  },
+  {
+   "answers": 6424,
+   "updates": 51392,
+   "loss": 2.0808
+  },
+  {
+   "answers": 6432,
+   "updates": 51456,
+   "loss": 2.081
+  },
+  {
+   "answers": 6440,
+   "updates": 51520,
+   "loss": 2.0811
+  },
+  {
+   "answers": 6448,
+   "updates": 51584,
+   "loss": 2.0817
+  },
+  {
+   "answers": 6456,
+   "updates": 51648,
+   "loss": 2.0823
+  },
+  {
+   "answers": 6464,
+   "updates": 51712,
+   "loss": 2.0823
+  },
+  {
+   "answers": 6472,
+   "updates": 51776,
+   "loss": 2.0832
+  },
+  {
+   "answers": 6480,
+   "updates": 51840,
+   "loss": 2.0832
+  },
+  {
+   "answers": 6488,
+   "updates": 51904,
+   "loss": 2.0833
+  },
+  {
+   "answers": 6496,
+   "updates": 51968,
+   "loss": 2.0844
+  },
+  {
+   "answers": 6504,
+   "updates": 52032,
+   "loss": 2.0846
+  },
+  {
+   "answers": 6512,
+   "updates": 52096,
+   "loss": 2.0848
+  },
+  {
+   "answers": 6520,
+   "updates": 52160,
+   "loss": 2.0847
+  },
+  {
+   "answers": 6528,
+   "updates": 52224,
+   "loss": 2.0854
+  },
+  {
+   "answers": 6536,
+   "updates": 52288,
+   "loss": 2.0857
+  },
+  {
+   "answers": 6544,
+   "updates": 52352,
+   "loss": 2.0857
+  },
+  {
+   "answers": 6552,
+   "updates": 52416,
+   "loss": 2.0863
+  },
+  {
+   "answers": 6560,
+   "updates": 52480,
+   "loss": 2.0861
+  },
+  {
+   "answers": 6568,
+   "updates": 52544,
+   "loss": 2.0866
+  },
+  {
+   "answers": 6576,
+   "updates": 52608,
+   "loss": 2.0871
+  },
+  {
+   "answers": 6584,
+   "updates": 52672,
+   "loss": 2.0877
+  },
+  {
+   "answers": 6592,
+   "updates": 52736,
+   "loss": 2.0886
+  },
+  {
+   "answers": 6600,
+   "updates": 52800,
+   "loss": 2.0894
+  },
+  {
+   "answers": 6608,
+   "updates": 52864,
+   "loss": 2.0895
+  },
+  {
+   "answers": 6616,
+   "updates": 52928,
+   "loss": 2.0893
+  },
+  {
+   "answers": 6624,
+   "updates": 52992,
+   "loss": 2.0893
+  },
+  {
+   "answers": 6632,
+   "updates": 53056,
+   "loss": 2.0901
+  },
+  {
+   "answers": 6640,
+   "updates": 53120,
+   "loss": 2.0903
+  },
+  {
+   "answers": 6648,
+   "updates": 53184,
+   "loss": 2.0907
+  },
+  {
+   "answers": 6656,
+   "updates": 53248,
+   "loss": 2.0912
+  },
+  {
+   "answers": 6664,
+   "updates": 53312,
+   "loss": 2.0921
+  },
+  {
+   "answers": 6672,
+   "updates": 53376,
+   "loss": 2.0925
+  },
+  {
+   "answers": 6680,
+   "updates": 53440,
+   "loss": 2.0926
+  },
+  {
+   "answers": 6688,
+   "updates": 53504,
+   "loss": 2.0929
+  },
+  {
+   "answers": 6696,
+   "updates": 53568,
+   "loss": 2.094
+  },
+  {
+   "answers": 6704,
+   "updates": 53632,
+   "loss": 2.0942
+  },
+  {
+   "answers": 6712,
+   "updates": 53696,
+   "loss": 2.0944
+  },
+  {
+   "answers": 6720,
+   "updates": 53760,
+   "loss": 2.0948
+  },
+  {
+   "answers": 6728,
+   "updates": 53824,
+   "loss": 2.0952
+  },
+  {
+   "answers": 6736,
+   "updates": 53888,
+   "loss": 2.095
+  },
+  {
+   "answers": 6744,
+   "updates": 53952,
+   "loss": 2.0945
+  },
+  {
+   "answers": 6752,
+   "updates": 54016,
+   "loss": 2.0945
+  },
+  {
+   "answers": 6760,
+   "updates": 54080,
+   "loss": 2.0948
+  },
+  {
+   "answers": 6768,
+   "updates": 54144,
+   "loss": 2.095
+  },
+  {
+   "answers": 6776,
+   "updates": 54208,
+   "loss": 2.0948
+  },
+  {
+   "answers": 6784,
+   "updates": 54272,
+   "loss": 2.0943
+  },
+  {
+   "answers": 6792,
+   "updates": 54336,
+   "loss": 2.0942
+  },
+  {
+   "answers": 6800,
+   "updates": 54400,
+   "loss": 2.0946
+  },
+  {
+   "answers": 6808,
+   "updates": 54464,
+   "loss": 2.0943
+  },
+  {
+   "answers": 6816,
+   "updates": 54528,
+   "loss": 2.0945
+  },
+  {
+   "answers": 6824,
+   "updates": 54592,
+   "loss": 2.0947
+  },
+  {
+   "answers": 6832,
+   "updates": 54656,
+   "loss": 2.0945
+  },
+  {
+   "answers": 6840,
+   "updates": 54720,
+   "loss": 2.0943
+  },
+  {
+   "answers": 6848,
+   "updates": 54784,
+   "loss": 2.0947
+  },
+  {
+   "answers": 6856,
+   "updates": 54848,
+   "loss": 2.0945
+  },
+  {
+   "answers": 6864,
+   "updates": 54912,
+   "loss": 2.0952
+  },
+  {
+   "answers": 6872,
+   "updates": 54976,
+   "loss": 2.0944
+  },
+  {
+   "answers": 6880,
+   "updates": 55040,
+   "loss": 2.0938
+  },
+  {
+   "answers": 6888,
+   "updates": 55104,
+   "loss": 2.0936
+  },
+  {
+   "answers": 6896,
+   "updates": 55168,
+   "loss": 2.0949
+  },
+  {
+   "answers": 6904,
+   "updates": 55232,
+   "loss": 2.0952
+  },
+  {
+   "answers": 6912,
+   "updates": 55296,
+   "loss": 2.0956
+  },
+  {
+   "answers": 6920,
+   "updates": 55360,
+   "loss": 2.0951
+  },
+  {
+   "answers": 6928,
+   "updates": 55424,
+   "loss": 2.0959
+  },
+  {
+   "answers": 6936,
+   "updates": 55488,
+   "loss": 2.0962
+  },
+  {
+   "answers": 6944,
+   "updates": 55552,
+   "loss": 2.0964
+  },
+  {
+   "answers": 6952,
+   "updates": 55616,
+   "loss": 2.0963
+  },
+  {
+   "answers": 6960,
+   "updates": 55680,
+   "loss": 2.0962
+  },
+  {
+   "answers": 6968,
+   "updates": 55744,
+   "loss": 2.0966
+  },
+  {
+   "answers": 6976,
+   "updates": 55808,
+   "loss": 2.0969
+  },
+  {
+   "answers": 6984,
+   "updates": 55872,
+   "loss": 2.097
+  },
+  {
+   "answers": 6992,
+   "updates": 55936,
+   "loss": 2.0973
+  },
+  {
+   "answers": 7000,
+   "updates": 56000,
+   "loss": 2.0978
+  },
+  {
+   "answers": 7008,
+   "updates": 56064,
+   "loss": 2.0969
+  },
+  {
+   "answers": 7016,
+   "updates": 56128,
+   "loss": 2.0967
+  },
+  {
+   "answers": 7024,
+   "updates": 56192,
+   "loss": 2.0966
+  },
+  {
+   "answers": 7032,
+   "updates": 56256,
+   "loss": 2.0967
+  },
+  {
+   "answers": 7040,
+   "updates": 56320,
+   "loss": 2.0968
+  },
+  {
+   "answers": 7048,
+   "updates": 56384,
+   "loss": 2.0968
+  },
+  {
+   "answers": 7056,
+   "updates": 56448,
+   "loss": 2.0969
+  },
+  {
+   "answers": 7064,
+   "updates": 56512,
+   "loss": 2.0976
+  },
+  {
+   "answers": 7072,
+   "updates": 56576,
+   "loss": 2.0974
+  },
+  {
+   "answers": 7080,
+   "updates": 56640,
+   "loss": 2.0975
+  },
+  {
+   "answers": 7088,
+   "updates": 56704,
+   "loss": 2.0983
+  },
+  {
+   "answers": 7096,
+   "updates": 56768,
+   "loss": 2.0985
+  },
+  {
+   "answers": 7104,
+   "updates": 56832,
+   "loss": 2.0981
+  },
+  {
+   "answers": 7112,
+   "updates": 56896,
+   "loss": 2.0985
+  },
+  {
+   "answers": 7120,
+   "updates": 56960,
+   "loss": 2.0989
+  },
+  {
+   "answers": 7128,
+   "updates": 57024,
+   "loss": 2.0986
+  },
+  {
+   "answers": 7136,
+   "updates": 57088,
+   "loss": 2.0984
+  },
+  {
+   "answers": 7144,
+   "updates": 57152,
+   "loss": 2.0992
+  },
+  {
+   "answers": 7152,
+   "updates": 57216,
+   "loss": 2.0989
+  },
+  {
+   "answers": 7160,
+   "updates": 57280,
+   "loss": 2.0986
+  },
+  {
+   "answers": 7168,
+   "updates": 57344,
+   "loss": 2.0986
+  },
+  {
+   "answers": 7176,
+   "updates": 57408,
+   "loss": 2.0988
+  },
+  {
+   "answers": 7184,
+   "updates": 57472,
+   "loss": 2.0981
+  },
+  {
+   "answers": 7192,
+   "updates": 57536,
+   "loss": 2.0984
+  },
+  {
+   "answers": 7200,
+   "updates": 57600,
+   "loss": 2.0987
+  },
+  {
+   "answers": 7208,
+   "updates": 57664,
+   "loss": 2.0983
+  },
+  {
+   "answers": 7216,
+   "updates": 57728,
+   "loss": 2.0991
+  },
+  {
+   "answers": 7224,
+   "updates": 57792,
+   "loss": 2.0988
+  },
+  {
+   "answers": 7232,
+   "updates": 57856,
+   "loss": 2.0993
+  },
+  {
+   "answers": 7240,
+   "updates": 57920,
+   "loss": 2.0999
+  },
+  {
+   "answers": 7248,
+   "updates": 57984,
+   "loss": 2.1003
+  },
+  {
+   "answers": 7256,
+   "updates": 58048,
+   "loss": 2.101
+  },
+  {
+   "answers": 7264,
+   "updates": 58112,
+   "loss": 2.1017
+  },
+  {
+   "answers": 7272,
+   "updates": 58176,
+   "loss": 2.1021
+  },
+  {
+   "answers": 7280,
+   "updates": 58240,
+   "loss": 2.1023
+  },
+  {
+   "answers": 7288,
+   "updates": 58304,
+   "loss": 2.1024
+  },
+  {
+   "answers": 7296,
+   "updates": 58368,
+   "loss": 2.103
+  },
+  {
+   "answers": 7304,
+   "updates": 58432,
+   "loss": 2.1033
+  },
+  {
+   "answers": 7312,
+   "updates": 58496,
+   "loss": 2.1038
+  },
+  {
+   "answers": 7320,
+   "updates": 58560,
+   "loss": 2.1035
+  },
+  {
+   "answers": 7328,
+   "updates": 58624,
+   "loss": 2.1043
+  },
+  {
+   "answers": 7336,
+   "updates": 58688,
+   "loss": 2.1042
+  },
+  {
+   "answers": 7344,
+   "updates": 58752,
+   "loss": 2.1044
+  },
+  {
+   "answers": 7352,
+   "updates": 58816,
+   "loss": 2.1043
+  },
+  {
+   "answers": 7360,
+   "updates": 58880,
+   "loss": 2.1041
+  },
+  {
+   "answers": 7368,
+   "updates": 58944,
+   "loss": 2.1043
+  },
+  {
+   "answers": 7376,
+   "updates": 59008,
+   "loss": 2.105
+  },
+  {
+   "answers": 7384,
+   "updates": 59072,
+   "loss": 2.1054
+  },
+  {
+   "answers": 7392,
+   "updates": 59136,
+   "loss": 2.1053
+  },
+  {
+   "answers": 7400,
+   "updates": 59200,
+   "loss": 2.1062
+  },
+  {
+   "answers": 7408,
+   "updates": 59264,
+   "loss": 2.1065
+  },
+  {
+   "answers": 7416,
+   "updates": 59328,
+   "loss": 2.107
+  },
+  {
+   "answers": 7424,
+   "updates": 59392,
+   "loss": 2.1065
+  },
+  {
+   "answers": 7432,
+   "updates": 59456,
+   "loss": 2.1063
+  },
+  {
+   "answers": 7440,
+   "updates": 59520,
+   "loss": 2.106
+  },
+  {
+   "answers": 7448,
+   "updates": 59584,
+   "loss": 2.1061
+  },
+  {
+   "answers": 7456,
+   "updates": 59648,
+   "loss": 2.1065
+  },
+  {
+   "answers": 7464,
+   "updates": 59712,
+   "loss": 2.1058
+  },
+  {
+   "answers": 7472,
+   "updates": 59776,
+   "loss": 2.1062
+  },
+  {
+   "answers": 7480,
+   "updates": 59840,
+   "loss": 2.1063
+  },
+  {
+   "answers": 7488,
+   "updates": 59904,
+   "loss": 2.1063
+  },
+  {
+   "answers": 7496,
+   "updates": 59968,
+   "loss": 2.1062
+  },
+  {
+   "answers": 7504,
+   "updates": 60032,
+   "loss": 2.1059
+  },
+  {
+   "answers": 7512,
+   "updates": 60096,
+   "loss": 2.1052
+  },
+  {
+   "answers": 7520,
+   "updates": 60160,
+   "loss": 2.1049
+  },
+  {
+   "answers": 7528,
+   "updates": 60224,
+   "loss": 2.105
+  },
+  {
+   "answers": 7536,
+   "updates": 60288,
+   "loss": 2.1053
+  },
+  {
+   "answers": 7544,
+   "updates": 60352,
+   "loss": 2.1054
+  },
+  {
+   "answers": 7552,
+   "updates": 60416,
+   "loss": 2.105
+  },
+  {
+   "answers": 7560,
+   "updates": 60480,
+   "loss": 2.1055
+  },
+  {
+   "answers": 7568,
+   "updates": 60544,
+   "loss": 2.1055
+  },
+  {
+   "answers": 7576,
+   "updates": 60608,
+   "loss": 2.1064
+  },
+  {
+   "answers": 7584,
+   "updates": 60672,
+   "loss": 2.1062
+  },
+  {
+   "answers": 7592,
+   "updates": 60736,
+   "loss": 2.1066
+  },
+  {
+   "answers": 7600,
+   "updates": 60800,
+   "loss": 2.107
+  },
+  {
+   "answers": 7608,
+   "updates": 60864,
+   "loss": 2.1069
+  },
+  {
+   "answers": 7616,
+   "updates": 60928,
+   "loss": 2.1071
+  },
+  {
+   "answers": 7624,
+   "updates": 60992,
+   "loss": 2.1079
+  },
+  {
+   "answers": 7632,
+   "updates": 61056,
+   "loss": 2.108
+  },
+  {
+   "answers": 7640,
+   "updates": 61120,
+   "loss": 2.1089
+  },
+  {
+   "answers": 7648,
+   "updates": 61184,
+   "loss": 2.1087
+  },
+  {
+   "answers": 7656,
+   "updates": 61248,
+   "loss": 2.109
+  },
+  {
+   "answers": 7664,
+   "updates": 61312,
+   "loss": 2.1087
+  },
+  {
+   "answers": 7672,
+   "updates": 61376,
+   "loss": 2.1091
+  },
+  {
+   "answers": 7680,
+   "updates": 61440,
+   "loss": 2.109
+  },
+  {
+   "answers": 7688,
+   "updates": 61504,
+   "loss": 2.1094
+  }
+ ],
+ "validation": {
+  "answers": 12,
+  "updates": 61520,
+  "loss": 2.1098,
+  "second_right_by_prefix": [
+   0.8973,
+   0.8086,
+   0.8492,
+   0.8036,
+   0.8102,
+   0.6907,
+   0.7938,
+   0.7778,
+   0.625,
+   0.7778,
+   0.6727,
+   0.8261,
+   0.5357,
+   0.75,
+   0.6571
+  ],
+  "second_walk_by_prefix": [
+   5.586,
+   4.057,
+   4.457,
+   4.536,
+   4.423,
+   3.464,
+   3.216,
+   2.929,
+   2.469,
+   2.778,
+   2.2,
+   1.913,
+   1.214,
+   1.375,
+   0.657
+  ],
+  "second_right": 0.7931,
+  "second_right_after_one": 0.8086,
+  "second_walk_after_one": 4.057,
+  "first_right_by_place": [
+   0.8878,
+   0.7917,
+   0.716,
+   0.6462,
+   0.5821,
+   0.5321,
+   0.5006,
+   0.4333,
+   0.3859,
+   0.3545,
+   0.3205,
+   0.2737,
+   0.2532,
+   0.2391,
+   0.2058
+  ],
+  "first_walk": 5.285
+ }
+}

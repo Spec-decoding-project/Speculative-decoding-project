@@ -1,0 +1,657 @@
+{
+ "done": true,
+ "answers": 40,
+ "answers_in_this_job": 100,
+ "part": "validation",
+ "hours": 0.893,
+ "draft": "z-lab/Qwen3-4B-DFlash-b16",
+ "fixed": "",
+ "sharp": false,
+ "saved_adapters_used": {},
+ "columns": [
+  "answer",
+  "where",
+  "broke_after",
+  "second_choice_right",
+  "covered",
+  "confidence",
+  "old_rest",
+  "new_rest",
+  "real",
+  "none",
+  "none_shift",
+  "last",
+  "stale",
+  "mean",
+  "only_nearest",
+  "all_but_nearest",
+  "noisy25",
+  "noisy50",
+  "noisy100",
+  "noisy200",
+  "reanchor",
+  "reanchor_noisy100",
+  "rank"
+ ],
+ "files": 6,
+ "predictor": "",
+ "predictor_notes": {},
+ "answers_read": [
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    4
+   ],
+   "tokens": 4988,
+   "rounds": 1213,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    7
+   ],
+   "tokens": 12621,
+   "rounds": 4620,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    13
+   ],
+   "tokens": 5932,
+   "rounds": 1286,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    24
+   ],
+   "tokens": 16384,
+   "rounds": 5744,
+   "ended_by_itself": false,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    33
+   ],
+   "tokens": 5893,
+   "rounds": 1457,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    49
+   ],
+   "tokens": 5994,
+   "rounds": 1470,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    52
+   ],
+   "tokens": 942,
+   "rounds": 414,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    55
+   ],
+   "tokens": 7103,
+   "rounds": 2149,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    66
+   ],
+   "tokens": 5204,
+   "rounds": 1495,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    75
+   ],
+   "tokens": 16384,
+   "rounds": 4993,
+   "ended_by_itself": false,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    76
+   ],
+   "tokens": 16384,
+   "rounds": 5668,
+   "ended_by_itself": false,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    84
+   ],
+   "tokens": 1936,
+   "rounds": 963,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    86
+   ],
+   "tokens": 1944,
+   "rounds": 810,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard0of4.pt",
+    98
+   ],
+   "tokens": 3059,
+   "rounds": 1280,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    114
+   ],
+   "tokens": 14195,
+   "rounds": 4468,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard0of4.pt",
+    123
+   ],
+   "tokens": 1638,
+   "rounds": 704,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    133
+   ],
+   "tokens": 2322,
+   "rounds": 1044,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard0of4.pt",
+    148
+   ],
+   "tokens": 2630,
+   "rounds": 1069,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard1of4.pt",
+    7
+   ],
+   "tokens": 2909,
+   "rounds": 1207,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard1of4.pt",
+    15
+   ],
+   "tokens": 3025,
+   "rounds": 1266,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    20
+   ],
+   "tokens": 11413,
+   "rounds": 3461,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    23
+   ],
+   "tokens": 7558,
+   "rounds": 2268,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    26
+   ],
+   "tokens": 5954,
+   "rounds": 1396,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    32
+   ],
+   "tokens": 4915,
+   "rounds": 1233,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard1of4.pt",
+    37
+   ],
+   "tokens": 16384,
+   "rounds": 5483,
+   "ended_by_itself": false,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard1of4.pt",
+    47
+   ],
+   "tokens": 16384,
+   "rounds": 3155,
+   "ended_by_itself": false,
+   "repetition_from": 4174
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard1of4.pt",
+    71
+   ],
+   "tokens": 3066,
+   "rounds": 842,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard1of4.pt",
+    72
+   ],
+   "tokens": 4500,
+   "rounds": 1609,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    75
+   ],
+   "tokens": 1663,
+   "rounds": 423,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard1of4.pt",
+    78
+   ],
+   "tokens": 6460,
+   "rounds": 1855,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard1of4.pt",
+    81
+   ],
+   "tokens": 1754,
+   "rounds": 662,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard1of4.pt",
+    84
+   ],
+   "tokens": 3007,
+   "rounds": 942,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    88
+   ],
+   "tokens": 8697,
+   "rounds": 2506,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    91
+   ],
+   "tokens": 3146,
+   "rounds": 928,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard1of4.pt",
+    93
+   ],
+   "tokens": 11976,
+   "rounds": 3488,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard1of4.pt",
+    95
+   ],
+   "tokens": 2022,
+   "rounds": 614,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard1of4.pt",
+    96
+   ],
+   "tokens": 5115,
+   "rounds": 1786,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard1of4.pt",
+    98
+   ],
+   "tokens": 3263,
+   "rounds": 1173,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard1of4.pt",
+    103
+   ],
+   "tokens": 11858,
+   "rounds": 3941,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    106
+   ],
+   "tokens": 3834,
+   "rounds": 978,
+   "ended_by_itself": true,
+   "repetition_from": null
+  }
+ ],
+ "summary": {
+  "rounds": 79448,
+  "all": {
+   "rounds": 79448,
+   "old_rest": 0.558,
+   "new_rest": 0.65,
+   "real": 2.119,
+   "none": 0.596,
+   "none_shift": 0.398,
+   "last": 0.438,
+   "stale": 0.425,
+   "mean": 0.357,
+   "only_nearest": 1.886,
+   "all_but_nearest": 1.248,
+   "noisy25": 2.099,
+   "noisy50": 2.039,
+   "noisy100": 1.796,
+   "noisy200": 1.113,
+   "reanchor": 1.146,
+   "reanchor_noisy100": 0.922,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.274,
+     "from_the_last_right_token": 1.146,
+     "the_better_of_the_two": 1.873,
+     "the_last_right_token_gets_the_break_right": 0.364
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.142,
+     "from_the_last_right_token": 0.922,
+     "the_better_of_the_two": 1.631,
+     "the_last_right_token_gets_the_break_right": 0.319
+    }
+   }
+  },
+  "1 missing": {
+   "rounds": 23816,
+   "old_rest": 0.569,
+   "new_rest": 0.838,
+   "real": 1.595,
+   "none": 0.798,
+   "none_shift": 0.68,
+   "last": 0.732,
+   "stale": 0.733,
+   "mean": 0.415,
+   "only_nearest": 1.597,
+   "all_but_nearest": 0.796,
+   "noisy25": 1.578,
+   "noisy50": 1.538,
+   "noisy100": 1.376,
+   "noisy200": 1.017,
+   "reanchor": 0.014,
+   "reanchor_noisy100": 0.014,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.121,
+     "from_the_last_right_token": 0.014,
+     "the_better_of_the_two": 1.129,
+     "the_last_right_token_gets_the_break_right": 0.007
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.025,
+     "from_the_last_right_token": 0.014,
+     "the_better_of_the_two": 1.032,
+     "the_last_right_token_gets_the_break_right": 0.007
+    }
+   }
+  },
+  "2 missing": {
+   "rounds": 19511,
+   "old_rest": 0.494,
+   "new_rest": 0.684,
+   "real": 1.822,
+   "none": 0.592,
+   "none_shift": 0.362,
+   "last": 0.413,
+   "stale": 0.396,
+   "mean": 0.334,
+   "only_nearest": 1.732,
+   "all_but_nearest": 1.03,
+   "noisy25": 1.807,
+   "noisy50": 1.748,
+   "noisy100": 1.563,
+   "noisy200": 1.025,
+   "reanchor": 0.986,
+   "reanchor_noisy100": 0.786,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.101,
+     "from_the_last_right_token": 0.986,
+     "the_better_of_the_two": 1.588,
+     "the_last_right_token_gets_the_break_right": 0.408
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.002,
+     "from_the_last_right_token": 0.786,
+     "the_better_of_the_two": 1.383,
+     "the_last_right_token_gets_the_break_right": 0.343
+    }
+   }
+  },
+  "3-4 missing": {
+   "rounds": 20293,
+   "old_rest": 0.55,
+   "new_rest": 0.583,
+   "real": 2.245,
+   "none": 0.492,
+   "none_shift": 0.244,
+   "last": 0.278,
+   "stale": 0.255,
+   "mean": 0.327,
+   "only_nearest": 1.99,
+   "all_but_nearest": 1.326,
+   "noisy25": 2.222,
+   "noisy50": 2.159,
+   "noisy100": 1.887,
+   "noisy200": 1.111,
+   "reanchor": 1.542,
+   "reanchor_noisy100": 1.247,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.238,
+     "from_the_last_right_token": 1.542,
+     "the_better_of_the_two": 2.077,
+     "the_last_right_token_gets_the_break_right": 0.524
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.092,
+     "from_the_last_right_token": 1.247,
+     "the_better_of_the_two": 1.786,
+     "the_last_right_token_gets_the_break_right": 0.459
+    }
+   }
+  },
+  "5 or more missing": {
+   "rounds": 15828,
+   "old_rest": 0.628,
+   "new_rest": 0.41,
+   "real": 3.114,
+   "none": 0.431,
+   "none_shift": 0.213,
+   "last": 0.232,
+   "stale": 0.216,
+   "mean": 0.339,
+   "only_nearest": 2.375,
+   "all_but_nearest": 2.094,
+   "noisy25": 3.086,
+   "noisy50": 3.0,
+   "noisy100": 2.599,
+   "noisy200": 1.368,
+   "reanchor": 2.54,
+   "reanchor_noisy100": 2.039,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.765,
+     "from_the_last_right_token": 2.54,
+     "the_better_of_the_two": 3.079,
+     "the_last_right_token_gets_the_break_right": 0.642
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.557,
+     "from_the_last_right_token": 2.039,
+     "the_better_of_the_two": 2.641,
+     "the_last_right_token_gets_the_break_right": 0.578
+    }
+   }
+  },
+  "second_choice_right": 0.364,
+  "right_token_is_the_drafters": {
+   "second_choice": 0.386,
+   "third_choice": 0.156,
+   "fourth_choice": 0.089,
+   "fifth_to_tenth": 0.189
+  }
+ },
+ "gpu_memory_peak_gb": 11.86
+}

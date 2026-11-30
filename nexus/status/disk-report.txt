@@ -1,0 +1,20 @@
+== cleanup at 2026-11-19T10:19:35Z on nexusclass01.umiacs.umd.edu
+== jobs still listed
+JOBID NAME STATE TIME
+== sizes before
+1.5G	/fs/classhomes/sloka/specdec-code
+copies of the repository: 199
+per-round record files: 0
+== sizes after
+22M	/fs/classhomes/sloka/specdec-code
+182M	/fs/classhomes/sloka/specdec-data
+5.1G	/fs/classhomes/sloka/specdec-ckpt
+397M	/fs/classhomes/sloka/specdec-runner
+14M	/fs/classhomes/sloka/specdec-slurm
+12G	/fs/classhomes/sloka/hf-cache
+4.9G	/fs/classhomes/sloka/specdec-env
+304K	/fs/classhomes/sloka/.cache
+== whole home folder
+31G	/fs/classhomes/sloka
+== can write again:
+yes

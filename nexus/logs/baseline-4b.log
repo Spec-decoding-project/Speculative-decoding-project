@@ -1,0 +1,96 @@
++ ENV=/fs/classhomes/sloka/specdec-env
++ CODE=/fs/classhomes/sloka/specdec-code/baseline-4b
++ export HF_HOME=/fs/classhomes/sloka/hf-cache
++ HF_HOME=/fs/classhomes/sloka/hf-cache
++ export PIP_NO_CACHE_DIR=1 PIP_DISABLE_PIP_VERSION_CHECK=1 TOKENIZERS_PARALLELISM=false
++ PIP_NO_CACHE_DIR=1
++ PIP_DISABLE_PIP_VERSION_CHECK=1
++ TOKENIZERS_PARALLELISM=false
++ cd /fs/classhomes/sloka
++ module load Python3/3.12.3
++ local _mlredir=0
++ '[' -n '' ']'
++ case " $@ " in
++ '[' 0 -eq 0 ']'
++ _module_raw load Python3/3.12.3
+++ /usr/bin/tclsh /usr/share/Modules/libexec/modulecmd.tcl bash load Python3/3.12.3
++ eval 'LD_RUN_PATH=/opt/local/stow/Python3-3.12.3/lib; export LD_RUN_PATH;
+CPATH=/opt/local/stow/Python3-3.12.3/include; export CPATH;
+__MODULES_SHARE_MANPATH=:1; export __MODULES_SHARE_MANPATH;
+MANPATH=/opt/local/stow/Python3-3.12.3/share/man:/usr/share/man::/opt/puppetlabs/puppet/share/man; export MANPATH;
+LIBRARY_PATH=/opt/local/stow/Python3-3.12.3/lib; export LIBRARY_PATH;
+PATH=/opt/local/stow/Python3-3.12.3/bin:/opt/local/bin:/usr/share/Modules/bin:/opt/local/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin; export PATH;
+_LMFILES_=/opt/local/stow/.modulefiles/Python3/3.12.3; export _LMFILES_;
+LOADEDMODULES=Python3/3.12.3; export LOADEDMODULES;
+PKG_CONFIG_PATH=/opt/local/stow/Python3-3.12.3/lib/pkgconfig; export PKG_CONFIG_PATH;
+test 0;'
+++ LD_RUN_PATH=/opt/local/stow/Python3-3.12.3/lib
+++ export LD_RUN_PATH
+++ CPATH=/opt/local/stow/Python3-3.12.3/include
+++ export CPATH
+++ __MODULES_SHARE_MANPATH=:1
+++ export __MODULES_SHARE_MANPATH
+++ MANPATH=/opt/local/stow/Python3-3.12.3/share/man:/usr/share/man::/opt/puppetlabs/puppet/share/man
+++ export MANPATH
+++ LIBRARY_PATH=/opt/local/stow/Python3-3.12.3/lib
+++ export LIBRARY_PATH
+++ PATH=/opt/local/stow/Python3-3.12.3/bin:/opt/local/bin:/usr/share/Modules/bin:/opt/local/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin
+++ export PATH
+++ _LMFILES_=/opt/local/stow/.modulefiles/Python3/3.12.3
+++ export _LMFILES_
+++ LOADEDMODULES=Python3/3.12.3
+++ export LOADEDMODULES
+++ PKG_CONFIG_PATH=/opt/local/stow/Python3-3.12.3/lib/pkgconfig
+++ export PKG_CONFIG_PATH
+++ test 0
++ _mlstatus=0
++ return 0
++ python3 --version
+Python 3.12.3
++ rm -rf /fs/classhomes/sloka/specdec-code/baseline-4b
+++ dirname /fs/classhomes/sloka/specdec-code/baseline-4b
++ mkdir -p /fs/classhomes/sloka/specdec-code
++ git clone -q --depth 1 -b nexus-jobs https://github.com/lokashrinav/Speculative-decoding-proj.git /fs/classhomes/sloka/specdec-code/baseline-4b
++ '[' -x /fs/classhomes/sloka/specdec-env/bin/python ']'
++ python3 -m venv /fs/classhomes/sloka/specdec-env
++ source /fs/classhomes/sloka/specdec-env/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ '[' linux-gnu = cygwin ']'
+++ '[' linux-gnu = msys ']'
+++ export VIRTUAL_ENV=/fs/classhomes/sloka/specdec-env
+++ VIRTUAL_ENV=/fs/classhomes/sloka/specdec-env
+++ _OLD_VIRTUAL_PATH=/opt/local/stow/Python3-3.12.3/bin:/opt/local/bin:/usr/share/Modules/bin:/opt/local/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin
+++ PATH=/fs/classhomes/sloka/specdec-env/bin:/opt/local/stow/Python3-3.12.3/bin:/opt/local/bin:/usr/share/Modules/bin:/opt/local/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(specdec-env) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(specdec-env) '
+++ export VIRTUAL_ENV_PROMPT
+++ hash -r
++ python -m pip install -q -e '/fs/classhomes/sloka/specdec-code/baseline-4b[local]' accelerate
++ tail -5
++ python -
++ nvidia-smi --query-gpu=name,memory.total --format=csv
++ du -sh /fs/classhomes/sloka/specdec-env
++ cd /fs/classhomes/sloka/specdec-code/baseline-4b
++ COMMON='--model Qwen/Qwen3-4B --draft z-lab/Qwen3-4B-DFlash-b16 --block-size 16 --max-new-tokens 256 --temperature 0 --reasoning off'
++ python -m dflash.cli benchmark transformers --model Qwen/Qwen3-4B --draft z-lab/Qwen3-4B-DFlash-b16 --block-size 16 --max-new-tokens 256 --temperature 0 --reasoning off --dataset gsm8k --max-samples 64
++ echo 'exit 0'
++ tail -c 4000 /fs/classhomes/sloka/specdec-runner/nexus/results/baseline-4b/dflash_gsm8k_64.err
++ rm -f /fs/classhomes/sloka/specdec-runner/nexus/results/baseline-4b/dflash_gsm8k_64.err
++ python -m dflash.cli benchmark transformers --model Qwen/Qwen3-4B --draft z-lab/Qwen3-4B-DFlash-b16 --block-size 16 --max-new-tokens 256 --temperature 0 --reasoning off --secondary-model Qwen/Qwen3-0.6B --dataset gsm8k --max-samples 16
++ echo 'exit 1'
++ tail -c 4000 /fs/classhomes/sloka/specdec-runner/nexus/results/baseline-4b/secondary_gsm8k_16.err
++ rm -f /fs/classhomes/sloka/specdec-runner/nexus/results/baseline-4b/secondary_gsm8k_16.err
++ du -sh /fs/classhomes/sloka/hf-cache /fs/classhomes/sloka/specdec-env
++ quota -s

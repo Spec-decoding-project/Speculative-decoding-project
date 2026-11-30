@@ -1,0 +1,457 @@
+{
+ "rounds": 7900,
+ "decoded_with": "tree63",
+ "first_run": {
+  "tokens_per_round_of_first_choices": 6.032,
+  "tokens_per_round_if_any_of_32_candidates_counted": 12.199
+ },
+ "trees": {
+  "tree63": {
+   "tokens_per_round": 7.565,
+   "where_the_missing_token_ranks": {
+    "at the chain's end": {
+     "stops": 109,
+     "rank 33 to 64": 0.541,
+     "65 to 128": 0.248,
+     "129 to 1024": 0.183,
+     "beyond 1024": 0.028,
+     "median rank": 60
+    },
+    "1 past": {
+     "stops": 206,
+     "rank 33 to 64": 0.553,
+     "65 to 128": 0.238,
+     "129 to 1024": 0.189,
+     "beyond 1024": 0.019,
+     "median rank": 58
+    },
+    "2 past": {
+     "stops": 43,
+     "rank 33 to 64": 0.488,
+     "65 to 128": 0.256,
+     "129 to 1024": 0.233,
+     "beyond 1024": 0.023,
+     "median rank": 66
+    },
+    "3 past": {
+     "stops": 13,
+     "rank 33 to 64": 0.615,
+     "65 to 128": 0.231,
+     "129 to 1024": 0.154,
+     "beyond 1024": 0.0,
+     "median rank": 56
+    },
+    "4 or more past": {
+     "stops": 16,
+     "rank 33 to 64": 0.812,
+     "65 to 128": 0.062,
+     "129 to 1024": 0.125,
+     "beyond 1024": 0.0,
+     "median rank": 47
+    }
+   },
+   "following_the_answer": {
+    "best_1_kept": 6.032,
+    "best_2_kept": 7.641,
+    "best_3_kept": 8.409,
+    "best_4_kept": 8.896,
+    "best_8_kept": 9.979
+   },
+   "candidates_reach": 14.078,
+   "stops_at_a_token_not_among_the_first_runs_32": 0.049,
+   "tokens_past_the_first_fork": {
+    "none (stops before or at it)": 0.2656,
+    "share_of_rounds_past_it": 0.7344
+   },
+   "why_the_path_stops": {
+    "block end": {
+     "share_of_rounds": 0.0737,
+     "tokens_of_the_answer_before_it": 15.0,
+     "would_follow_if_mended": 0.0,
+     "tokens_per_round_if_mended": 0.0,
+     "where": {
+      "before the first fork": 0.0,
+      "at the first fork": 0.677,
+      "after the first fork": 0.323
+     },
+     "forks_passed_before_it": 0.38,
+     "token_not_among_the_first_runs_32": 0.0
+    },
+    "not a candidate": {
+     "share_of_rounds": 0.0106,
+     "tokens_of_the_answer_before_it": 3.07,
+     "would_follow_if_mended": 1.0,
+     "tokens_per_round_if_mended": 0.011,
+     "where": {
+      "before the first fork": 0.0,
+      "at the first fork": 0.274,
+      "after the first fork": 0.726
+     },
+     "forks_passed_before_it": 0.85,
+     "token_not_among_the_first_runs_32": 1.0
+    },
+    "ranked first, not kept": {
+     "share_of_rounds": 0.0861,
+     "tokens_of_the_answer_before_it": 7.53,
+     "would_follow_if_mended": 1.95,
+     "tokens_per_round_if_mended": 0.167,
+     "where": {
+      "before the first fork": 0.135,
+      "at the first fork": 0.0,
+      "after the first fork": 0.865
+     },
+     "forks_passed_before_it": 1.25,
+     "token_not_among_the_first_runs_32": 0.0
+    },
+    "ranked 2 to 4": {
+     "share_of_rounds": 0.4295,
+     "tokens_of_the_answer_before_it": 6.19,
+     "would_follow_if_mended": 1.34,
+     "tokens_per_round_if_mended": 0.576,
+     "where": {
+      "before the first fork": 0.0,
+      "at the first fork": 0.201,
+      "after the first fork": 0.799
+     },
+     "forks_passed_before_it": 1.05,
+     "token_not_among_the_first_runs_32": 0.0
+    },
+    "ranked 5 or lower": {
+     "share_of_rounds": 0.4001,
+     "tokens_of_the_answer_before_it": 5.3,
+     "would_follow_if_mended": 1.15,
+     "tokens_per_round_if_mended": 0.459,
+     "where": {
+      "before the first fork": 0.0,
+      "at the first fork": 0.287,
+      "after the first fork": 0.713
+     },
+     "forks_passed_before_it": 0.86,
+     "token_not_among_the_first_runs_32": 0.096
+    }
+   },
+   "against": {
+    "ptree63@opd-p2s": {
+     "rounds_further": 0.0448,
+     "rounds_less_far": 0.4954,
+     "tokens_gained_per_round": 0.059,
+     "tokens_lost_per_round": 1.16,
+     "stopped_by_where_less_far": {
+      "ranked first, not kept": 0.132,
+      "ranked 2 to 4": 0.601,
+      "ranked 5 or lower": 0.267
+     }
+    },
+    "ptree63@opd-p2s-b": {
+     "rounds_further": 0.0404,
+     "rounds_less_far": 0.5153,
+     "tokens_gained_per_round": 0.053,
+     "tokens_lost_per_round": 1.198,
+     "stopped_by_where_less_far": {
+      "ranked first, not kept": 0.131,
+      "ranked 2 to 4": 0.593,
+      "ranked 5 or lower": 0.276
+     }
+    }
+   }
+  },
+  "ptree63@opd-p2s": {
+   "tokens_per_round": 8.665,
+   "where_the_missing_token_ranks": {
+    "at the chain's end": {
+     "stops": 108,
+     "rank 33 to 64": 0.537,
+     "65 to 128": 0.25,
+     "129 to 1024": 0.185,
+     "beyond 1024": 0.028,
+     "median rank": 61
+    },
+    "1 past": {
+     "stops": 251,
+     "rank 33 to 64": 0.538,
+     "65 to 128": 0.235,
+     "129 to 1024": 0.203,
+     "beyond 1024": 0.024,
+     "median rank": 62
+    },
+    "2 past": {
+     "stops": 207,
+     "rank 33 to 64": 0.517,
+     "65 to 128": 0.275,
+     "129 to 1024": 0.188,
+     "beyond 1024": 0.019,
+     "median rank": 63
+    },
+    "3 past": {
+     "stops": 158,
+     "rank 33 to 64": 0.582,
+     "65 to 128": 0.203,
+     "129 to 1024": 0.196,
+     "beyond 1024": 0.019,
+     "median rank": 56
+    },
+    "4 or more past": {
+     "stops": 205,
+     "rank 33 to 64": 0.6,
+     "65 to 128": 0.229,
+     "129 to 1024": 0.156,
+     "beyond 1024": 0.015,
+     "median rank": 56
+    }
+   },
+   "following_the_answer": {
+    "best_1_kept": 6.42,
+    "best_2_kept": 8.63,
+    "best_3_kept": 9.729,
+    "best_4_kept": 10.353,
+    "best_8_kept": 11.461
+   },
+   "candidates_reach": 12.199,
+   "stops_at_a_token_not_among_the_first_runs_32": 0.1176,
+   "tokens_past_the_first_fork": {
+    "none (stops before or at it)": 0.1984,
+    "share_of_rounds_past_it": 0.8016
+   },
+   "why_the_path_stops": {
+    "block end": {
+     "share_of_rounds": 0.1201,
+     "tokens_of_the_answer_before_it": 15.0,
+     "would_follow_if_mended": 0.0,
+     "tokens_per_round_if_mended": 0.0,
+     "where": {
+      "before the first fork": 0.0,
+      "at the first fork": 0.421,
+      "after the first fork": 0.579
+     },
+     "forks_passed_before_it": 1.48,
+     "token_not_among_the_first_runs_32": 0.0
+    },
+    "not a candidate": {
+     "share_of_rounds": 0.1176,
+     "tokens_of_the_answer_before_it": 5.69,
+     "would_follow_if_mended": 1.0,
+     "tokens_per_round_if_mended": 0.118,
+     "where": {
+      "before the first fork": 0.0,
+      "at the first fork": 0.116,
+      "after the first fork": 0.884
+     },
+     "forks_passed_before_it": 2.04,
+     "token_not_among_the_first_runs_32": 1.0
+    },
+    "ranked first, not kept": {
+     "share_of_rounds": 0.1266,
+     "tokens_of_the_answer_before_it": 7.8,
+     "would_follow_if_mended": 2.19,
+     "tokens_per_round_if_mended": 0.277,
+     "where": {
+      "before the first fork": 0.01,
+      "at the first fork": 0.016,
+      "after the first fork": 0.974
+     },
+     "forks_passed_before_it": 2.59,
+     "token_not_among_the_first_runs_32": 0.0
+    },
+    "ranked 2 to 4": {
+     "share_of_rounds": 0.3889,
+     "tokens_of_the_answer_before_it": 6.95,
+     "would_follow_if_mended": 2.06,
+     "tokens_per_round_if_mended": 0.799,
+     "where": {
+      "before the first fork": 0.004,
+      "at the first fork": 0.146,
+      "after the first fork": 0.85
+     },
+     "forks_passed_before_it": 1.85,
+     "token_not_among_the_first_runs_32": 0.0
+    },
+    "ranked 5 or lower": {
+     "share_of_rounds": 0.2468,
+     "tokens_of_the_answer_before_it": 6.09,
+     "would_follow_if_mended": 1.72,
+     "tokens_per_round_if_mended": 0.425,
+     "where": {
+      "before the first fork": 0.001,
+      "at the first fork": 0.293,
+      "after the first fork": 0.706
+     },
+     "forks_passed_before_it": 1.34,
+     "token_not_among_the_first_runs_32": 0.0
+    }
+   },
+   "against": {
+    "tree63": {
+     "rounds_further": 0.4954,
+     "rounds_less_far": 0.0448,
+     "tokens_gained_per_round": 1.16,
+     "tokens_lost_per_round": 0.059,
+     "stopped_by_where_less_far": {
+      "ranked first, not kept": 0.169,
+      "ranked 2 to 4": 0.576,
+      "ranked 5 or lower": 0.254
+     }
+    },
+    "ptree63@opd-p2s-b": {
+     "rounds_further": 0.0971,
+     "rounds_less_far": 0.1272,
+     "tokens_gained_per_round": 0.147,
+     "tokens_lost_per_round": 0.191,
+     "stopped_by_where_less_far": {
+      "ranked first, not kept": 0.336,
+      "ranked 2 to 4": 0.551,
+      "ranked 5 or lower": 0.112
+     }
+    }
+   }
+  },
+  "ptree63@opd-p2s-b": {
+   "tokens_per_round": 8.709,
+   "where_the_missing_token_ranks": {
+    "at the chain's end": {
+     "stops": 109,
+     "rank 33 to 64": 0.532,
+     "65 to 128": 0.248,
+     "129 to 1024": 0.193,
+     "beyond 1024": 0.028,
+     "median rank": 61
+    },
+    "1 past": {
+     "stops": 260,
+     "rank 33 to 64": 0.558,
+     "65 to 128": 0.227,
+     "129 to 1024": 0.196,
+     "beyond 1024": 0.019,
+     "median rank": 59
+    },
+    "2 past": {
+     "stops": 212,
+     "rank 33 to 64": 0.528,
+     "65 to 128": 0.25,
+     "129 to 1024": 0.203,
+     "beyond 1024": 0.019,
+     "median rank": 61
+    },
+    "3 past": {
+     "stops": 152,
+     "rank 33 to 64": 0.592,
+     "65 to 128": 0.204,
+     "129 to 1024": 0.191,
+     "beyond 1024": 0.013,
+     "median rank": 55
+    },
+    "4 or more past": {
+     "stops": 229,
+     "rank 33 to 64": 0.603,
+     "65 to 128": 0.21,
+     "129 to 1024": 0.175,
+     "beyond 1024": 0.013,
+     "median rank": 56
+    }
+   },
+   "following_the_answer": {
+    "best_1_kept": 6.432,
+    "best_2_kept": 8.688,
+    "best_3_kept": 9.805,
+    "best_4_kept": 10.4,
+    "best_8_kept": 11.516
+   },
+   "candidates_reach": 12.199,
+   "stops_at_a_token_not_among_the_first_runs_32": 0.1218,
+   "tokens_past_the_first_fork": {
+    "none (stops before or at it)": 0.1899,
+    "share_of_rounds_past_it": 0.8101
+   },
+   "why_the_path_stops": {
+    "block end": {
+     "share_of_rounds": 0.122,
+     "tokens_of_the_answer_before_it": 15.0,
+     "would_follow_if_mended": 0.0,
+     "tokens_per_round_if_mended": 0.0,
+     "where": {
+      "before the first fork": 0.0,
+      "at the first fork": 0.415,
+      "after the first fork": 0.585
+     },
+     "forks_passed_before_it": 1.48,
+     "token_not_among_the_first_runs_32": 0.0
+    },
+    "not a candidate": {
+     "share_of_rounds": 0.1218,
+     "tokens_of_the_answer_before_it": 5.76,
+     "would_follow_if_mended": 1.0,
+     "tokens_per_round_if_mended": 0.122,
+     "where": {
+      "before the first fork": 0.0,
+      "at the first fork": 0.113,
+      "after the first fork": 0.887
+     },
+     "forks_passed_before_it": 2.04,
+     "token_not_among_the_first_runs_32": 1.0
+    },
+    "ranked first, not kept": {
+     "share_of_rounds": 0.1333,
+     "tokens_of_the_answer_before_it": 7.67,
+     "would_follow_if_mended": 2.27,
+     "tokens_per_round_if_mended": 0.302,
+     "where": {
+      "before the first fork": 0.011,
+      "at the first fork": 0.015,
+      "after the first fork": 0.973
+     },
+     "forks_passed_before_it": 2.54,
+     "token_not_among_the_first_runs_32": 0.0
+    },
+    "ranked 2 to 4": {
+     "share_of_rounds": 0.3773,
+     "tokens_of_the_answer_before_it": 6.99,
+     "would_follow_if_mended": 2.05,
+     "tokens_per_round_if_mended": 0.774,
+     "where": {
+      "before the first fork": 0.003,
+      "at the first fork": 0.138,
+      "after the first fork": 0.858
+     },
+     "forks_passed_before_it": 1.9,
+     "token_not_among_the_first_runs_32": 0.0
+    },
+    "ranked 5 or lower": {
+     "share_of_rounds": 0.2456,
+     "tokens_of_the_answer_before_it": 6.19,
+     "would_follow_if_mended": 1.7,
+     "tokens_per_round_if_mended": 0.417,
+     "where": {
+      "before the first fork": 0.001,
+      "at the first fork": 0.278,
+      "after the first fork": 0.721
+     },
+     "forks_passed_before_it": 1.41,
+     "token_not_among_the_first_runs_32": 0.0
+    }
+   },
+   "against": {
+    "tree63": {
+     "rounds_further": 0.5153,
+     "rounds_less_far": 0.0404,
+     "tokens_gained_per_round": 1.198,
+     "tokens_lost_per_round": 0.053,
+     "stopped_by_where_less_far": {
+      "ranked first, not kept": 0.176,
+      "ranked 2 to 4": 0.552,
+      "ranked 5 or lower": 0.273
+     }
+    },
+    "ptree63@opd-p2s": {
+     "rounds_further": 0.1272,
+     "rounds_less_far": 0.0971,
+     "tokens_gained_per_round": 0.191,
+     "tokens_lost_per_round": 0.147,
+     "stopped_by_where_less_far": {
+      "ranked first, not kept": 0.387,
+      "ranked 2 to 4": 0.527,
+      "ranked 5 or lower": 0.086
+     }
+    }
+   }
+  }
+ }
+}

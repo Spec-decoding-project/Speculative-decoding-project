@@ -1,0 +1,707 @@
+{
+ "done": true,
+ "answers": 30,
+ "answers_in_this_job": 100,
+ "part": "validation",
+ "hours": 0.955,
+ "draft": "z-lab/Qwen3-4B-DFlash-b16",
+ "fixed": "",
+ "sharp": false,
+ "saved_adapters_used": {},
+ "columns": [
+  "answer",
+  "where",
+  "broke_after",
+  "second_choice_right",
+  "covered",
+  "confidence",
+  "old_rest",
+  "new_rest",
+  "real",
+  "none",
+  "none_shift",
+  "last",
+  "stale",
+  "mean",
+  "only_nearest",
+  "all_but_nearest",
+  "noisy25",
+  "noisy50",
+  "noisy100",
+  "noisy200",
+  "predicted",
+  "reanchor",
+  "reanchor_noisy100",
+  "reanchor_predicted",
+  "rank",
+  "shallow1",
+  "shallow2",
+  "shallow3",
+  "shallow4",
+  "deep1",
+  "deep2",
+  "echo_states",
+  "echo_nearest",
+  "snap",
+  "echo_level"
+ ],
+ "target_layers_the_drafter_reads": [
+  1,
+  9,
+  17,
+  25,
+  33
+ ],
+ "files": 5,
+ "predictor": "pub-m0",
+ "predictor_notes": {
+  "draft": "z-lab/Qwen3-4B-DFlash-b16",
+  "fixed": "",
+  "answers": 366,
+  "rounds": 761360,
+  "curve_end": {
+   "answers": 366,
+   "rounds": 761360,
+   "examples": 2596276,
+   "steps": 95170,
+   "loss": 0.212,
+   "loss_of_repeating_the_last_vector": 0.41794,
+   "likeness_to_the_real_vector": 0.7033
+  }
+ },
+ "answers_read": [
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    4
+   ],
+   "tokens": 4988,
+   "rounds": 1213,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    7
+   ],
+   "tokens": 12621,
+   "rounds": 4620,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    13
+   ],
+   "tokens": 5932,
+   "rounds": 1286,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    24
+   ],
+   "tokens": 16384,
+   "rounds": 5744,
+   "ended_by_itself": false,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    33
+   ],
+   "tokens": 5893,
+   "rounds": 1457,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    49
+   ],
+   "tokens": 5994,
+   "rounds": 1470,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    52
+   ],
+   "tokens": 942,
+   "rounds": 414,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    55
+   ],
+   "tokens": 7103,
+   "rounds": 2149,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    66
+   ],
+   "tokens": 5204,
+   "rounds": 1495,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    75
+   ],
+   "tokens": 16384,
+   "rounds": 4993,
+   "ended_by_itself": false,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard0of4.pt",
+    76
+   ],
+   "tokens": 16384,
+   "rounds": 5668,
+   "ended_by_itself": false,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    84
+   ],
+   "tokens": 1936,
+   "rounds": 963,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    86
+   ],
+   "tokens": 1944,
+   "rounds": 810,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard0of4.pt",
+    98
+   ],
+   "tokens": 3059,
+   "rounds": 1280,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard0of4.pt",
+    114
+   ],
+   "tokens": 14195,
+   "rounds": 4468,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard0of4.pt",
+    123
+   ],
+   "tokens": 1638,
+   "rounds": 704,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard0of4.pt",
+    133
+   ],
+   "tokens": 2322,
+   "rounds": 1044,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard0of4.pt",
+    148
+   ],
+   "tokens": 2630,
+   "rounds": 1069,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard1of4.pt",
+    7
+   ],
+   "tokens": 2909,
+   "rounds": 1207,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard1of4.pt",
+    15
+   ],
+   "tokens": 3025,
+   "rounds": 1266,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    20
+   ],
+   "tokens": 11413,
+   "rounds": 3461,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    23
+   ],
+   "tokens": 7558,
+   "rounds": 2268,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    26
+   ],
+   "tokens": 5954,
+   "rounds": 1396,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    32
+   ],
+   "tokens": 4915,
+   "rounds": 1233,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard1of4.pt",
+    37
+   ],
+   "tokens": 16384,
+   "rounds": 5483,
+   "ended_by_itself": false,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard1of4.pt",
+    47
+   ],
+   "tokens": 16384,
+   "rounds": 3155,
+   "ended_by_itself": false,
+   "repetition_from": 4174
+  },
+  {
+   "source": "ultrachat",
+   "origin": [
+    "shard1of4.pt",
+    71
+   ],
+   "tokens": 3066,
+   "rounds": 842,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "longwriter",
+   "origin": [
+    "shard1of4.pt",
+    72
+   ],
+   "tokens": 4500,
+   "rounds": 1609,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "math-train-level5",
+   "origin": [
+    "shard1of4.pt",
+    75
+   ],
+   "tokens": 1663,
+   "rounds": 423,
+   "ended_by_itself": true,
+   "repetition_from": null
+  },
+  {
+   "source": "aime-before-2024",
+   "origin": [
+    "shard1of4.pt",
+    78
+   ],
+   "tokens": 6460,
+   "rounds": 1855,
+   "ended_by_itself": true,
+   "repetition_from": null
+  }
+ ],
+ "summary": {
+  "rounds": 62585,
+  "all": {
+   "rounds": 62585,
+   "old_rest": 0.558,
+   "new_rest": 0.645,
+   "real": 2.105,
+   "none": 0.598,
+   "none_shift": 0.399,
+   "last": 0.441,
+   "stale": 0.429,
+   "mean": 0.36,
+   "only_nearest": 1.872,
+   "all_but_nearest": 1.245,
+   "noisy25": 2.085,
+   "noisy50": 2.028,
+   "noisy100": 1.78,
+   "noisy200": 1.103,
+   "predicted": 1.323,
+   "reanchor": 1.139,
+   "reanchor_noisy100": 0.916,
+   "reanchor_predicted": 0.615,
+   "shallow1": 0.448,
+   "shallow2": 0.474,
+   "shallow3": 0.532,
+   "shallow4": 1.507,
+   "deep1": 0.978,
+   "deep2": 1.996,
+   "echo_states": 1.159,
+   "echo_nearest": 1.087,
+   "snap": 1.273,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.267,
+     "from_the_last_right_token": 1.139,
+     "the_better_of_the_two": 1.859,
+     "the_last_right_token_gets_the_break_right": 0.361
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.132,
+     "from_the_last_right_token": 0.916,
+     "the_better_of_the_two": 1.616,
+     "the_last_right_token_gets_the_break_right": 0.316
+    },
+    "predicted": {
+     "from_the_second_choice": 0.946,
+     "from_the_last_right_token": 0.615,
+     "the_better_of_the_two": 1.257,
+     "the_last_right_token_gets_the_break_right": 0.241
+    }
+   }
+  },
+  "1 missing": {
+   "rounds": 19102,
+   "old_rest": 0.561,
+   "new_rest": 0.823,
+   "real": 1.561,
+   "none": 0.786,
+   "none_shift": 0.672,
+   "last": 0.725,
+   "stale": 0.726,
+   "mean": 0.414,
+   "only_nearest": 1.56,
+   "all_but_nearest": 0.786,
+   "noisy25": 1.539,
+   "noisy50": 1.502,
+   "noisy100": 1.342,
+   "noisy200": 0.998,
+   "predicted": 1.171,
+   "reanchor": 0.012,
+   "reanchor_noisy100": 0.012,
+   "reanchor_predicted": 0.013,
+   "shallow1": 0.734,
+   "shallow2": 0.766,
+   "shallow3": 0.828,
+   "shallow4": 1.266,
+   "deep1": 1.179,
+   "deep2": 1.522,
+   "echo_states": 0.972,
+   "echo_nearest": 0.972,
+   "snap": 1.07,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.093,
+     "from_the_last_right_token": 0.012,
+     "the_better_of_the_two": 1.099,
+     "the_last_right_token_gets_the_break_right": 0.006
+    },
+    "noisy100": {
+     "from_the_second_choice": 0.996,
+     "from_the_last_right_token": 0.012,
+     "the_better_of_the_two": 1.003,
+     "the_last_right_token_gets_the_break_right": 0.006
+    },
+    "predicted": {
+     "from_the_second_choice": 0.918,
+     "from_the_last_right_token": 0.013,
+     "the_better_of_the_two": 0.926,
+     "the_last_right_token_gets_the_break_right": 0.006
+    }
+   }
+  },
+  "2 missing": {
+   "rounds": 15273,
+   "old_rest": 0.49,
+   "new_rest": 0.678,
+   "real": 1.817,
+   "none": 0.592,
+   "none_shift": 0.365,
+   "last": 0.42,
+   "stale": 0.406,
+   "mean": 0.337,
+   "only_nearest": 1.727,
+   "all_but_nearest": 1.027,
+   "noisy25": 1.803,
+   "noisy50": 1.752,
+   "noisy100": 1.547,
+   "noisy200": 1.018,
+   "predicted": 1.218,
+   "reanchor": 0.986,
+   "reanchor_noisy100": 0.781,
+   "reanchor_predicted": 0.622,
+   "shallow1": 0.427,
+   "shallow2": 0.455,
+   "shallow3": 0.523,
+   "shallow4": 1.318,
+   "deep1": 1.042,
+   "deep2": 1.761,
+   "echo_states": 1.017,
+   "echo_nearest": 0.997,
+   "snap": 1.139,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.1,
+     "from_the_last_right_token": 0.986,
+     "the_better_of_the_two": 1.589,
+     "the_last_right_token_gets_the_break_right": 0.409
+    },
+    "noisy100": {
+     "from_the_second_choice": 0.994,
+     "from_the_last_right_token": 0.781,
+     "the_better_of_the_two": 1.374,
+     "the_last_right_token_gets_the_break_right": 0.342
+    },
+    "predicted": {
+     "from_the_second_choice": 0.861,
+     "from_the_last_right_token": 0.622,
+     "the_better_of_the_two": 1.169,
+     "the_last_right_token_gets_the_break_right": 0.28
+    }
+   }
+  },
+  "3-4 missing": {
+   "rounds": 15844,
+   "old_rest": 0.558,
+   "new_rest": 0.585,
+   "real": 2.253,
+   "none": 0.505,
+   "none_shift": 0.247,
+   "last": 0.28,
+   "stale": 0.259,
+   "mean": 0.333,
+   "only_nearest": 2.001,
+   "all_but_nearest": 1.34,
+   "noisy25": 2.236,
+   "noisy50": 2.173,
+   "noisy100": 1.898,
+   "noisy200": 1.118,
+   "predicted": 1.382,
+   "reanchor": 1.552,
+   "reanchor_noisy100": 1.257,
+   "reanchor_predicted": 0.899,
+   "shallow1": 0.286,
+   "shallow2": 0.31,
+   "shallow3": 0.366,
+   "shallow4": 1.567,
+   "deep1": 0.882,
+   "deep2": 2.151,
+   "echo_states": 1.245,
+   "echo_nearest": 1.159,
+   "snap": 1.366,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.238,
+     "from_the_last_right_token": 1.552,
+     "the_better_of_the_two": 2.082,
+     "the_last_right_token_gets_the_break_right": 0.525
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.094,
+     "from_the_last_right_token": 1.257,
+     "the_better_of_the_two": 1.791,
+     "the_last_right_token_gets_the_break_right": 0.459
+    },
+    "predicted": {
+     "from_the_second_choice": 0.913,
+     "from_the_last_right_token": 0.899,
+     "the_better_of_the_two": 1.385,
+     "the_last_right_token_gets_the_break_right": 0.351
+    }
+   }
+  },
+  "5 or more missing": {
+   "rounds": 12366,
+   "old_rest": 0.639,
+   "new_rest": 0.408,
+   "real": 3.111,
+   "none": 0.433,
+   "none_shift": 0.215,
+   "last": 0.235,
+   "stale": 0.219,
+   "mean": 0.337,
+   "only_nearest": 2.369,
+   "all_but_nearest": 2.103,
+   "noisy25": 3.082,
+   "noisy50": 2.995,
+   "noisy100": 2.593,
+   "noisy200": 1.35,
+   "predicted": 1.612,
+   "reanchor": 2.538,
+   "reanchor_noisy100": 2.041,
+   "reanchor_predicted": 1.172,
+   "shallow1": 0.239,
+   "shallow2": 0.257,
+   "shallow3": 0.301,
+   "shallow4": 2.035,
+   "deep1": 0.711,
+   "deep2": 2.822,
+   "echo_states": 1.512,
+   "echo_nearest": 1.283,
+   "snap": 1.633,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.78,
+     "from_the_last_right_token": 2.538,
+     "the_better_of_the_two": 3.084,
+     "the_last_right_token_gets_the_break_right": 0.643
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.563,
+     "from_the_last_right_token": 2.041,
+     "the_better_of_the_two": 2.638,
+     "the_last_right_token_gets_the_break_right": 0.581
+    },
+    "predicted": {
+     "from_the_second_choice": 1.134,
+     "from_the_last_right_token": 1.172,
+     "the_better_of_the_two": 1.712,
+     "the_last_right_token_gets_the_break_right": 0.412
+    }
+   }
+  },
+  "second_choice_right": 0.362,
+  "by_earlier_place": {
+   "no earlier place": {
+    "rounds": 5363,
+    "real": 1.628,
+    "none": 0.578,
+    "only_nearest": 1.584,
+    "echo_nearest": 0.578,
+    "echo_states": 0.582
+   },
+   "the same token": {
+    "rounds": 7476,
+    "real": 1.706,
+    "none": 0.542,
+    "only_nearest": 1.63,
+    "echo_nearest": 0.543,
+    "echo_states": 0.567
+   },
+   "after the same token": {
+    "rounds": 9663,
+    "real": 1.899,
+    "none": 0.58,
+    "only_nearest": 1.788,
+    "echo_nearest": 0.77,
+    "echo_states": 0.759
+   },
+   "before the same next token": {
+    "rounds": 10938,
+    "real": 2.06,
+    "none": 0.582,
+    "only_nearest": 1.899,
+    "echo_nearest": 1.022,
+    "echo_states": 1.044
+   },
+   "both": {
+    "rounds": 29145,
+    "real": 2.38,
+    "none": 0.627,
+    "only_nearest": 2.005,
+    "echo_nearest": 1.449,
+    "echo_states": 1.593
+   }
+  },
+  "right_token_is_the_drafters": {
+   "second_choice": 0.384,
+   "third_choice": 0.157,
+   "fourth_choice": 0.089,
+   "fifth_to_tenth": 0.19
+  }
+ },
+ "gpu_memory_peak_gb": 12.07
+}

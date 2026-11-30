@@ -1,0 +1,3529 @@
+{
+ "done": true,
+ "answers": 366,
+ "answers_to_learn_from": 366,
+ "part": "train",
+ "hours": 3.323,
+ "draft": "z-lab/Qwen3-4B-DFlash-b16",
+ "fixed": "",
+ "sharp": false,
+ "saved_adapters_used": {},
+ "save": "pub-m0",
+ "rate": 0.0003,
+ "loss": "vectors",
+ "every": 8,
+ "parameters": 11024896,
+ "curve": [
+  {
+   "answers": 1,
+   "rounds": 1294,
+   "examples": 5615,
+   "steps": 161,
+   "loss": 0.43749,
+   "loss_of_repeating_the_last_vector": 0.38435,
+   "likeness_to_the_real_vector": 0.3829
+  },
+  {
+   "answers": 2,
+   "rounds": 2150,
+   "examples": 7593,
+   "steps": 268,
+   "loss": 0.32701,
+   "loss_of_repeating_the_last_vector": 0.40834,
+   "likeness_to_the_real_vector": 0.4624
+  },
+  {
+   "answers": 3,
+   "rounds": 2811,
+   "examples": 9638,
+   "steps": 351,
+   "loss": 0.27976,
+   "loss_of_repeating_the_last_vector": 0.35859,
+   "likeness_to_the_real_vector": 0.5045
+  },
+  {
+   "answers": 4,
+   "rounds": 4470,
+   "examples": 16224,
+   "steps": 558,
+   "loss": 0.25984,
+   "loss_of_repeating_the_last_vector": 0.3738,
+   "likeness_to_the_real_vector": 0.532
+  },
+  {
+   "answers": 5,
+   "rounds": 5362,
+   "examples": 18975,
+   "steps": 670,
+   "loss": 0.3246,
+   "loss_of_repeating_the_last_vector": 0.44209,
+   "likeness_to_the_real_vector": 0.4838
+  },
+  {
+   "answers": 6,
+   "rounds": 8275,
+   "examples": 28900,
+   "steps": 1034,
+   "loss": 0.22873,
+   "loss_of_repeating_the_last_vector": 0.36942,
+   "likeness_to_the_real_vector": 0.6089
+  },
+  {
+   "answers": 7,
+   "rounds": 9246,
+   "examples": 33627,
+   "steps": 1155,
+   "loss": 0.23251,
+   "loss_of_repeating_the_last_vector": 0.38073,
+   "likeness_to_the_real_vector": 0.5872
+  },
+  {
+   "answers": 8,
+   "rounds": 10387,
+   "examples": 37594,
+   "steps": 1298,
+   "loss": 0.21478,
+   "loss_of_repeating_the_last_vector": 0.37465,
+   "likeness_to_the_real_vector": 0.6519
+  },
+  {
+   "answers": 9,
+   "rounds": 12092,
+   "examples": 44188,
+   "steps": 1511,
+   "loss": 0.2067,
+   "loss_of_repeating_the_last_vector": 0.37164,
+   "likeness_to_the_real_vector": 0.6515
+  },
+  {
+   "answers": 10,
+   "rounds": 13875,
+   "examples": 51034,
+   "steps": 1734,
+   "loss": 0.20926,
+   "loss_of_repeating_the_last_vector": 0.36405,
+   "likeness_to_the_real_vector": 0.6316
+  },
+  {
+   "answers": 11,
+   "rounds": 16157,
+   "examples": 58742,
+   "steps": 2019,
+   "loss": 0.19345,
+   "loss_of_repeating_the_last_vector": 0.35476,
+   "likeness_to_the_real_vector": 0.67
+  },
+  {
+   "answers": 12,
+   "rounds": 17914,
+   "examples": 64831,
+   "steps": 2239,
+   "loss": 0.21592,
+   "loss_of_repeating_the_last_vector": 0.37061,
+   "likeness_to_the_real_vector": 0.6473
+  },
+  {
+   "answers": 13,
+   "rounds": 19311,
+   "examples": 68739,
+   "steps": 2413,
+   "loss": 0.265,
+   "loss_of_repeating_the_last_vector": 0.40221,
+   "likeness_to_the_real_vector": 0.5774
+  },
+  {
+   "answers": 14,
+   "rounds": 20218,
+   "examples": 70525,
+   "steps": 2527,
+   "loss": 0.27311,
+   "loss_of_repeating_the_last_vector": 0.40815,
+   "likeness_to_the_real_vector": 0.5955
+  },
+  {
+   "answers": 15,
+   "rounds": 24855,
+   "examples": 86894,
+   "steps": 3106,
+   "loss": 0.15962,
+   "loss_of_repeating_the_last_vector": 0.37609,
+   "likeness_to_the_real_vector": 0.7581
+  },
+  {
+   "answers": 16,
+   "rounds": 25468,
+   "examples": 88369,
+   "steps": 3183,
+   "loss": 0.29202,
+   "loss_of_repeating_the_last_vector": 0.42188,
+   "likeness_to_the_real_vector": 0.5573
+  },
+  {
+   "answers": 17,
+   "rounds": 28806,
+   "examples": 98308,
+   "steps": 3600,
+   "loss": 0.18709,
+   "loss_of_repeating_the_last_vector": 0.35835,
+   "likeness_to_the_real_vector": 0.6927
+  },
+  {
+   "answers": 18,
+   "rounds": 30421,
+   "examples": 104450,
+   "steps": 3802,
+   "loss": 0.23338,
+   "loss_of_repeating_the_last_vector": 0.38444,
+   "likeness_to_the_real_vector": 0.617
+  },
+  {
+   "answers": 19,
+   "rounds": 31216,
+   "examples": 106100,
+   "steps": 3902,
+   "loss": 0.27359,
+   "loss_of_repeating_the_last_vector": 0.39951,
+   "likeness_to_the_real_vector": 0.581
+  },
+  {
+   "answers": 20,
+   "rounds": 37226,
+   "examples": 122469,
+   "steps": 4653,
+   "loss": 0.15511,
+   "loss_of_repeating_the_last_vector": 0.34715,
+   "likeness_to_the_real_vector": 0.7508
+  },
+  {
+   "answers": 21,
+   "rounds": 38582,
+   "examples": 125914,
+   "steps": 4822,
+   "loss": 0.24277,
+   "loss_of_repeating_the_last_vector": 0.37356,
+   "likeness_to_the_real_vector": 0.6041
+  },
+  {
+   "answers": 22,
+   "rounds": 39335,
+   "examples": 127455,
+   "steps": 4916,
+   "loss": 0.28329,
+   "loss_of_repeating_the_last_vector": 0.42257,
+   "likeness_to_the_real_vector": 0.582
+  },
+  {
+   "answers": 23,
+   "rounds": 42590,
+   "examples": 143824,
+   "steps": 5323,
+   "loss": 0.13509,
+   "loss_of_repeating_the_last_vector": 0.35359,
+   "likeness_to_the_real_vector": 0.7806
+  },
+  {
+   "answers": 24,
+   "rounds": 43508,
+   "examples": 145992,
+   "steps": 5438,
+   "loss": 0.26362,
+   "loss_of_repeating_the_last_vector": 0.40472,
+   "likeness_to_the_real_vector": 0.5937
+  },
+  {
+   "answers": 25,
+   "rounds": 46553,
+   "examples": 162365,
+   "steps": 5819,
+   "loss": 0.16431,
+   "loss_of_repeating_the_last_vector": 0.40904,
+   "likeness_to_the_real_vector": 0.7434
+  },
+  {
+   "answers": 26,
+   "rounds": 48657,
+   "examples": 170441,
+   "steps": 6082,
+   "loss": 0.17088,
+   "loss_of_repeating_the_last_vector": 0.36581,
+   "likeness_to_the_real_vector": 0.7156
+  },
+  {
+   "answers": 27,
+   "rounds": 49541,
+   "examples": 172484,
+   "steps": 6192,
+   "loss": 0.28089,
+   "loss_of_repeating_the_last_vector": 0.42664,
+   "likeness_to_the_real_vector": 0.5766
+  },
+  {
+   "answers": 28,
+   "rounds": 51737,
+   "examples": 181031,
+   "steps": 6467,
+   "loss": 0.19037,
+   "loss_of_repeating_the_last_vector": 0.39523,
+   "likeness_to_the_real_vector": 0.6975
+  },
+  {
+   "answers": 29,
+   "rounds": 53404,
+   "examples": 188153,
+   "steps": 6675,
+   "loss": 0.18963,
+   "loss_of_repeating_the_last_vector": 0.39422,
+   "likeness_to_the_real_vector": 0.6841
+  },
+  {
+   "answers": 30,
+   "rounds": 54435,
+   "examples": 192672,
+   "steps": 6804,
+   "loss": 0.19156,
+   "loss_of_repeating_the_last_vector": 0.38972,
+   "likeness_to_the_real_vector": 0.6844
+  },
+  {
+   "answers": 31,
+   "rounds": 55380,
+   "examples": 194927,
+   "steps": 6922,
+   "loss": 0.28667,
+   "loss_of_repeating_the_last_vector": 0.44726,
+   "likeness_to_the_real_vector": 0.6059
+  },
+  {
+   "answers": 32,
+   "rounds": 56010,
+   "examples": 196333,
+   "steps": 7001,
+   "loss": 0.25879,
+   "loss_of_repeating_the_last_vector": 0.42073,
+   "likeness_to_the_real_vector": 0.6297
+  },
+  {
+   "answers": 33,
+   "rounds": 56938,
+   "examples": 198838,
+   "steps": 7117,
+   "loss": 0.28256,
+   "loss_of_repeating_the_last_vector": 0.43605,
+   "likeness_to_the_real_vector": 0.5768
+  },
+  {
+   "answers": 34,
+   "rounds": 57655,
+   "examples": 200447,
+   "steps": 7206,
+   "loss": 0.26564,
+   "loss_of_repeating_the_last_vector": 0.42709,
+   "likeness_to_the_real_vector": 0.6093
+  },
+  {
+   "answers": 35,
+   "rounds": 61353,
+   "examples": 214225,
+   "steps": 7669,
+   "loss": 0.16679,
+   "loss_of_repeating_the_last_vector": 0.38688,
+   "likeness_to_the_real_vector": 0.731
+  },
+  {
+   "answers": 36,
+   "rounds": 62638,
+   "examples": 216992,
+   "steps": 7829,
+   "loss": 0.2598,
+   "loss_of_repeating_the_last_vector": 0.43228,
+   "likeness_to_the_real_vector": 0.6401
+  },
+  {
+   "answers": 37,
+   "rounds": 62736,
+   "examples": 217198,
+   "steps": 7842,
+   "loss": 0.25794,
+   "loss_of_repeating_the_last_vector": 0.36897,
+   "likeness_to_the_real_vector": 0.5854
+  },
+  {
+   "answers": 38,
+   "rounds": 63756,
+   "examples": 219400,
+   "steps": 7969,
+   "loss": 0.2728,
+   "loss_of_repeating_the_last_vector": 0.43646,
+   "likeness_to_the_real_vector": 0.6247
+  },
+  {
+   "answers": 39,
+   "rounds": 64816,
+   "examples": 223248,
+   "steps": 8102,
+   "loss": 0.19227,
+   "loss_of_repeating_the_last_vector": 0.3786,
+   "likeness_to_the_real_vector": 0.7049
+  },
+  {
+   "answers": 40,
+   "rounds": 68747,
+   "examples": 236483,
+   "steps": 8593,
+   "loss": 0.14911,
+   "loss_of_repeating_the_last_vector": 0.34352,
+   "likeness_to_the_real_vector": 0.7487
+  },
+  {
+   "answers": 41,
+   "rounds": 70784,
+   "examples": 243899,
+   "steps": 8848,
+   "loss": 0.19177,
+   "loss_of_repeating_the_last_vector": 0.38671,
+   "likeness_to_the_real_vector": 0.6947
+  },
+  {
+   "answers": 42,
+   "rounds": 76273,
+   "examples": 260268,
+   "steps": 9534,
+   "loss": 0.15945,
+   "loss_of_repeating_the_last_vector": 0.37028,
+   "likeness_to_the_real_vector": 0.7504
+  },
+  {
+   "answers": 43,
+   "rounds": 76918,
+   "examples": 263200,
+   "steps": 9614,
+   "loss": 0.18394,
+   "loss_of_repeating_the_last_vector": 0.37449,
+   "likeness_to_the_real_vector": 0.6922
+  },
+  {
+   "answers": 44,
+   "rounds": 78087,
+   "examples": 266696,
+   "steps": 9760,
+   "loss": 0.26161,
+   "loss_of_repeating_the_last_vector": 0.43856,
+   "likeness_to_the_real_vector": 0.6132
+  },
+  {
+   "answers": 45,
+   "rounds": 79500,
+   "examples": 272460,
+   "steps": 9937,
+   "loss": 0.17111,
+   "loss_of_repeating_the_last_vector": 0.37323,
+   "likeness_to_the_real_vector": 0.724
+  },
+  {
+   "answers": 46,
+   "rounds": 85170,
+   "examples": 288829,
+   "steps": 10646,
+   "loss": 0.13349,
+   "loss_of_repeating_the_last_vector": 0.33006,
+   "likeness_to_the_real_vector": 0.7798
+  },
+  {
+   "answers": 47,
+   "rounds": 91016,
+   "examples": 305198,
+   "steps": 11377,
+   "loss": 0.13735,
+   "loss_of_repeating_the_last_vector": 0.34516,
+   "likeness_to_the_real_vector": 0.7807
+  },
+  {
+   "answers": 48,
+   "rounds": 93893,
+   "examples": 315548,
+   "steps": 11736,
+   "loss": 0.14281,
+   "loss_of_repeating_the_last_vector": 0.35261,
+   "likeness_to_the_real_vector": 0.7619
+  },
+  {
+   "answers": 49,
+   "rounds": 95199,
+   "examples": 320352,
+   "steps": 11899,
+   "loss": 0.14722,
+   "loss_of_repeating_the_last_vector": 0.34382,
+   "likeness_to_the_real_vector": 0.7655
+  },
+  {
+   "answers": 50,
+   "rounds": 97755,
+   "examples": 336722,
+   "steps": 12219,
+   "loss": 0.17109,
+   "loss_of_repeating_the_last_vector": 0.40378,
+   "likeness_to_the_real_vector": 0.7247
+  },
+  {
+   "answers": 51,
+   "rounds": 100545,
+   "examples": 344795,
+   "steps": 12568,
+   "loss": 0.14601,
+   "loss_of_repeating_the_last_vector": 0.35462,
+   "likeness_to_the_real_vector": 0.7807
+  },
+  {
+   "answers": 52,
+   "rounds": 101619,
+   "examples": 347692,
+   "steps": 12702,
+   "loss": 0.25653,
+   "loss_of_repeating_the_last_vector": 0.42797,
+   "likeness_to_the_real_vector": 0.622
+  },
+  {
+   "answers": 53,
+   "rounds": 102439,
+   "examples": 349503,
+   "steps": 12804,
+   "loss": 0.24015,
+   "loss_of_repeating_the_last_vector": 0.38786,
+   "likeness_to_the_real_vector": 0.6307
+  },
+  {
+   "answers": 54,
+   "rounds": 104523,
+   "examples": 356806,
+   "steps": 13065,
+   "loss": 0.2013,
+   "loss_of_repeating_the_last_vector": 0.40966,
+   "likeness_to_the_real_vector": 0.6927
+  },
+  {
+   "answers": 55,
+   "rounds": 105646,
+   "examples": 359823,
+   "steps": 13205,
+   "loss": 0.23003,
+   "loss_of_repeating_the_last_vector": 0.40539,
+   "likeness_to_the_real_vector": 0.6592
+  },
+  {
+   "answers": 56,
+   "rounds": 107446,
+   "examples": 376202,
+   "steps": 13430,
+   "loss": 0.04561,
+   "loss_of_repeating_the_last_vector": 0.35745,
+   "likeness_to_the_real_vector": 0.9299
+  },
+  {
+   "answers": 57,
+   "rounds": 108955,
+   "examples": 382308,
+   "steps": 13619,
+   "loss": 0.15351,
+   "loss_of_repeating_the_last_vector": 0.36178,
+   "likeness_to_the_real_vector": 0.7477
+  },
+  {
+   "answers": 58,
+   "rounds": 111859,
+   "examples": 394602,
+   "steps": 13982,
+   "loss": 0.13981,
+   "loss_of_repeating_the_last_vector": 0.37992,
+   "likeness_to_the_real_vector": 0.7671
+  },
+  {
+   "answers": 59,
+   "rounds": 116247,
+   "examples": 406106,
+   "steps": 14530,
+   "loss": 0.1295,
+   "loss_of_repeating_the_last_vector": 0.33582,
+   "likeness_to_the_real_vector": 0.7973
+  },
+  {
+   "answers": 60,
+   "rounds": 117413,
+   "examples": 409019,
+   "steps": 14676,
+   "loss": 0.23692,
+   "loss_of_repeating_the_last_vector": 0.40797,
+   "likeness_to_the_real_vector": 0.6455
+  },
+  {
+   "answers": 61,
+   "rounds": 119759,
+   "examples": 425390,
+   "steps": 14969,
+   "loss": 0.07364,
+   "loss_of_repeating_the_last_vector": 0.3628,
+   "likeness_to_the_real_vector": 0.8858
+  },
+  {
+   "answers": 62,
+   "rounds": 122211,
+   "examples": 434508,
+   "steps": 15276,
+   "loss": 0.16505,
+   "loss_of_repeating_the_last_vector": 0.37468,
+   "likeness_to_the_real_vector": 0.7402
+  },
+  {
+   "answers": 63,
+   "rounds": 128003,
+   "examples": 450877,
+   "steps": 16000,
+   "loss": 0.15774,
+   "loss_of_repeating_the_last_vector": 0.39401,
+   "likeness_to_the_real_vector": 0.7638
+  },
+  {
+   "answers": 64,
+   "rounds": 128414,
+   "examples": 451809,
+   "steps": 16051,
+   "loss": 0.26201,
+   "loss_of_repeating_the_last_vector": 0.42516,
+   "likeness_to_the_real_vector": 0.6349
+  },
+  {
+   "answers": 65,
+   "rounds": 128843,
+   "examples": 452810,
+   "steps": 16105,
+   "loss": 0.26192,
+   "loss_of_repeating_the_last_vector": 0.39292,
+   "likeness_to_the_real_vector": 0.5967
+  },
+  {
+   "answers": 66,
+   "rounds": 130309,
+   "examples": 460049,
+   "steps": 16288,
+   "loss": 0.18848,
+   "loss_of_repeating_the_last_vector": 0.42463,
+   "likeness_to_the_real_vector": 0.7116
+  },
+  {
+   "answers": 67,
+   "rounds": 130878,
+   "examples": 461317,
+   "steps": 16359,
+   "loss": 0.22695,
+   "loss_of_repeating_the_last_vector": 0.39001,
+   "likeness_to_the_real_vector": 0.6494
+  },
+  {
+   "answers": 68,
+   "rounds": 132877,
+   "examples": 468890,
+   "steps": 16609,
+   "loss": 0.16062,
+   "loss_of_repeating_the_last_vector": 0.37718,
+   "likeness_to_the_real_vector": 0.7404
+  },
+  {
+   "answers": 69,
+   "rounds": 133358,
+   "examples": 469926,
+   "steps": 16669,
+   "loss": 0.24428,
+   "loss_of_repeating_the_last_vector": 0.43006,
+   "likeness_to_the_real_vector": 0.6691
+  },
+  {
+   "answers": 70,
+   "rounds": 134677,
+   "examples": 475249,
+   "steps": 16834,
+   "loss": 0.15365,
+   "loss_of_repeating_the_last_vector": 0.37025,
+   "likeness_to_the_real_vector": 0.7586
+  },
+  {
+   "answers": 71,
+   "rounds": 136041,
+   "examples": 479984,
+   "steps": 17005,
+   "loss": 0.16061,
+   "loss_of_repeating_the_last_vector": 0.35925,
+   "likeness_to_the_real_vector": 0.7494
+  },
+  {
+   "answers": 72,
+   "rounds": 139900,
+   "examples": 492823,
+   "steps": 17487,
+   "loss": 0.15501,
+   "loss_of_repeating_the_last_vector": 0.36105,
+   "likeness_to_the_real_vector": 0.7541
+  },
+  {
+   "answers": 73,
+   "rounds": 140352,
+   "examples": 494862,
+   "steps": 17544,
+   "loss": 0.18407,
+   "loss_of_repeating_the_last_vector": 0.38647,
+   "likeness_to_the_real_vector": 0.7162
+  },
+  {
+   "answers": 74,
+   "rounds": 145934,
+   "examples": 511232,
+   "steps": 18241,
+   "loss": 0.15342,
+   "loss_of_repeating_the_last_vector": 0.37671,
+   "likeness_to_the_real_vector": 0.763
+  },
+  {
+   "answers": 75,
+   "rounds": 151833,
+   "examples": 527601,
+   "steps": 18979,
+   "loss": 0.13634,
+   "loss_of_repeating_the_last_vector": 0.34693,
+   "likeness_to_the_real_vector": 0.7814
+  },
+  {
+   "answers": 76,
+   "rounds": 152756,
+   "examples": 529704,
+   "steps": 19094,
+   "loss": 0.26132,
+   "loss_of_repeating_the_last_vector": 0.45591,
+   "likeness_to_the_real_vector": 0.6288
+  },
+  {
+   "answers": 77,
+   "rounds": 155386,
+   "examples": 539645,
+   "steps": 19423,
+   "loss": 0.14571,
+   "loss_of_repeating_the_last_vector": 0.37673,
+   "likeness_to_the_real_vector": 0.7646
+  },
+  {
+   "answers": 78,
+   "rounds": 157418,
+   "examples": 546355,
+   "steps": 19677,
+   "loss": 0.14739,
+   "loss_of_repeating_the_last_vector": 0.35904,
+   "likeness_to_the_real_vector": 0.7694
+  },
+  {
+   "answers": 79,
+   "rounds": 159917,
+   "examples": 554472,
+   "steps": 19989,
+   "loss": 0.11673,
+   "loss_of_repeating_the_last_vector": 0.34403,
+   "likeness_to_the_real_vector": 0.8122
+  },
+  {
+   "answers": 80,
+   "rounds": 160102,
+   "examples": 554912,
+   "steps": 20012,
+   "loss": 0.23112,
+   "loss_of_repeating_the_last_vector": 0.37422,
+   "likeness_to_the_real_vector": 0.645
+  },
+  {
+   "answers": 81,
+   "rounds": 161347,
+   "examples": 560210,
+   "steps": 20168,
+   "loss": 0.16041,
+   "loss_of_repeating_the_last_vector": 0.37311,
+   "likeness_to_the_real_vector": 0.7419
+  },
+  {
+   "answers": 82,
+   "rounds": 165545,
+   "examples": 573226,
+   "steps": 20693,
+   "loss": 0.14886,
+   "loss_of_repeating_the_last_vector": 0.36885,
+   "likeness_to_the_real_vector": 0.7691
+  },
+  {
+   "answers": 83,
+   "rounds": 166147,
+   "examples": 575593,
+   "steps": 20768,
+   "loss": 0.17788,
+   "loss_of_repeating_the_last_vector": 0.39265,
+   "likeness_to_the_real_vector": 0.7293
+  },
+  {
+   "answers": 84,
+   "rounds": 169225,
+   "examples": 586839,
+   "steps": 21153,
+   "loss": 0.14101,
+   "loss_of_repeating_the_last_vector": 0.35939,
+   "likeness_to_the_real_vector": 0.7729
+  },
+  {
+   "answers": 85,
+   "rounds": 172572,
+   "examples": 598695,
+   "steps": 21571,
+   "loss": 0.1268,
+   "loss_of_repeating_the_last_vector": 0.35266,
+   "likeness_to_the_real_vector": 0.7983
+  },
+  {
+   "answers": 86,
+   "rounds": 175135,
+   "examples": 607521,
+   "steps": 21891,
+   "loss": 0.18282,
+   "loss_of_repeating_the_last_vector": 0.39616,
+   "likeness_to_the_real_vector": 0.722
+  },
+  {
+   "answers": 87,
+   "rounds": 175456,
+   "examples": 608791,
+   "steps": 21932,
+   "loss": 0.24784,
+   "loss_of_repeating_the_last_vector": 0.41642,
+   "likeness_to_the_real_vector": 0.6085
+  },
+  {
+   "answers": 88,
+   "rounds": 175617,
+   "examples": 609144,
+   "steps": 21952,
+   "loss": 0.24056,
+   "loss_of_repeating_the_last_vector": 0.38766,
+   "likeness_to_the_real_vector": 0.6282
+  },
+  {
+   "answers": 89,
+   "rounds": 176631,
+   "examples": 611429,
+   "steps": 22078,
+   "loss": 0.25226,
+   "loss_of_repeating_the_last_vector": 0.43394,
+   "likeness_to_the_real_vector": 0.6408
+  },
+  {
+   "answers": 90,
+   "rounds": 177557,
+   "examples": 614414,
+   "steps": 22194,
+   "loss": 0.21909,
+   "loss_of_repeating_the_last_vector": 0.41586,
+   "likeness_to_the_real_vector": 0.6776
+  },
+  {
+   "answers": 91,
+   "rounds": 178950,
+   "examples": 620434,
+   "steps": 22368,
+   "loss": 0.14033,
+   "loss_of_repeating_the_last_vector": 0.35452,
+   "likeness_to_the_real_vector": 0.7684
+  },
+  {
+   "answers": 92,
+   "rounds": 180060,
+   "examples": 622910,
+   "steps": 22507,
+   "loss": 0.26496,
+   "loss_of_repeating_the_last_vector": 0.44553,
+   "likeness_to_the_real_vector": 0.6538
+  },
+  {
+   "answers": 93,
+   "rounds": 181754,
+   "examples": 630329,
+   "steps": 22719,
+   "loss": 0.15555,
+   "loss_of_repeating_the_last_vector": 0.37764,
+   "likeness_to_the_real_vector": 0.7451
+  },
+  {
+   "answers": 94,
+   "rounds": 186559,
+   "examples": 643647,
+   "steps": 23319,
+   "loss": 0.14098,
+   "loss_of_repeating_the_last_vector": 0.35491,
+   "likeness_to_the_real_vector": 0.7837
+  },
+  {
+   "answers": 95,
+   "rounds": 188197,
+   "examples": 650158,
+   "steps": 23524,
+   "loss": 0.13839,
+   "loss_of_repeating_the_last_vector": 0.35824,
+   "likeness_to_the_real_vector": 0.779
+  },
+  {
+   "answers": 96,
+   "rounds": 189336,
+   "examples": 652707,
+   "steps": 23667,
+   "loss": 0.2511,
+   "loss_of_repeating_the_last_vector": 0.42404,
+   "likeness_to_the_real_vector": 0.6452
+  },
+  {
+   "answers": 97,
+   "rounds": 189555,
+   "examples": 653302,
+   "steps": 23694,
+   "loss": 0.23036,
+   "loss_of_repeating_the_last_vector": 0.40674,
+   "likeness_to_the_real_vector": 0.6554
+  },
+  {
+   "answers": 98,
+   "rounds": 190210,
+   "examples": 655049,
+   "steps": 23776,
+   "loss": 0.24908,
+   "loss_of_repeating_the_last_vector": 0.42391,
+   "likeness_to_the_real_vector": 0.6327
+  },
+  {
+   "answers": 99,
+   "rounds": 191432,
+   "examples": 658169,
+   "steps": 23929,
+   "loss": 0.22185,
+   "loss_of_repeating_the_last_vector": 0.39943,
+   "likeness_to_the_real_vector": 0.6701
+  },
+  {
+   "answers": 100,
+   "rounds": 192050,
+   "examples": 659427,
+   "steps": 24006,
+   "loss": 0.22895,
+   "loss_of_repeating_the_last_vector": 0.39027,
+   "likeness_to_the_real_vector": 0.6635
+  },
+  {
+   "answers": 101,
+   "rounds": 193581,
+   "examples": 665433,
+   "steps": 24197,
+   "loss": 0.14835,
+   "loss_of_repeating_the_last_vector": 0.36068,
+   "likeness_to_the_real_vector": 0.7569
+  },
+  {
+   "answers": 102,
+   "rounds": 195826,
+   "examples": 681805,
+   "steps": 24478,
+   "loss": 0.06264,
+   "loss_of_repeating_the_last_vector": 0.36697,
+   "likeness_to_the_real_vector": 0.8987
+  },
+  {
+   "answers": 103,
+   "rounds": 197228,
+   "examples": 685479,
+   "steps": 24653,
+   "loss": 0.24008,
+   "loss_of_repeating_the_last_vector": 0.43621,
+   "likeness_to_the_real_vector": 0.657
+  },
+  {
+   "answers": 104,
+   "rounds": 201846,
+   "examples": 701848,
+   "steps": 25230,
+   "loss": 0.13041,
+   "loss_of_repeating_the_last_vector": 0.35165,
+   "likeness_to_the_real_vector": 0.7879
+  },
+  {
+   "answers": 105,
+   "rounds": 202284,
+   "examples": 703504,
+   "steps": 25285,
+   "loss": 0.19755,
+   "loss_of_repeating_the_last_vector": 0.3659,
+   "likeness_to_the_real_vector": 0.6709
+  },
+  {
+   "answers": 106,
+   "rounds": 208430,
+   "examples": 719873,
+   "steps": 26053,
+   "loss": 0.10673,
+   "loss_of_repeating_the_last_vector": 0.32459,
+   "likeness_to_the_real_vector": 0.8305
+  },
+  {
+   "answers": 107,
+   "rounds": 209678,
+   "examples": 722550,
+   "steps": 26209,
+   "loss": 0.21543,
+   "loss_of_repeating_the_last_vector": 0.40236,
+   "likeness_to_the_real_vector": 0.6831
+  },
+  {
+   "answers": 108,
+   "rounds": 214016,
+   "examples": 735832,
+   "steps": 26752,
+   "loss": 0.1596,
+   "loss_of_repeating_the_last_vector": 0.38476,
+   "likeness_to_the_real_vector": 0.7549
+  },
+  {
+   "answers": 109,
+   "rounds": 215311,
+   "examples": 738927,
+   "steps": 26913,
+   "loss": 0.21797,
+   "loss_of_repeating_the_last_vector": 0.40107,
+   "likeness_to_the_real_vector": 0.6783
+  },
+  {
+   "answers": 110,
+   "rounds": 215967,
+   "examples": 740916,
+   "steps": 26995,
+   "loss": 0.21277,
+   "loss_of_repeating_the_last_vector": 0.36588,
+   "likeness_to_the_real_vector": 0.6595
+  },
+  {
+   "answers": 111,
+   "rounds": 218034,
+   "examples": 749063,
+   "steps": 27254,
+   "loss": 0.16277,
+   "loss_of_repeating_the_last_vector": 0.39389,
+   "likeness_to_the_real_vector": 0.7471
+  },
+  {
+   "answers": 112,
+   "rounds": 219261,
+   "examples": 754661,
+   "steps": 27407,
+   "loss": 0.14227,
+   "loss_of_repeating_the_last_vector": 0.38176,
+   "likeness_to_the_real_vector": 0.7767
+  },
+  {
+   "answers": 113,
+   "rounds": 220245,
+   "examples": 759498,
+   "steps": 27530,
+   "loss": 0.16275,
+   "loss_of_repeating_the_last_vector": 0.39458,
+   "likeness_to_the_real_vector": 0.7469
+  },
+  {
+   "answers": 114,
+   "rounds": 222862,
+   "examples": 769060,
+   "steps": 27857,
+   "loss": 0.14333,
+   "loss_of_repeating_the_last_vector": 0.38779,
+   "likeness_to_the_real_vector": 0.78
+  },
+  {
+   "answers": 115,
+   "rounds": 223905,
+   "examples": 771351,
+   "steps": 27988,
+   "loss": 0.23545,
+   "loss_of_repeating_the_last_vector": 0.41927,
+   "likeness_to_the_real_vector": 0.6614
+  },
+  {
+   "answers": 116,
+   "rounds": 224359,
+   "examples": 772520,
+   "steps": 28044,
+   "loss": 0.24052,
+   "loss_of_repeating_the_last_vector": 0.41699,
+   "likeness_to_the_real_vector": 0.6541
+  },
+  {
+   "answers": 117,
+   "rounds": 225878,
+   "examples": 778922,
+   "steps": 28234,
+   "loss": 0.15769,
+   "loss_of_repeating_the_last_vector": 0.38838,
+   "likeness_to_the_real_vector": 0.7551
+  },
+  {
+   "answers": 118,
+   "rounds": 226757,
+   "examples": 781069,
+   "steps": 28344,
+   "loss": 0.22668,
+   "loss_of_repeating_the_last_vector": 0.4066,
+   "likeness_to_the_real_vector": 0.6607
+  },
+  {
+   "answers": 119,
+   "rounds": 229317,
+   "examples": 791017,
+   "steps": 28664,
+   "loss": 0.16064,
+   "loss_of_repeating_the_last_vector": 0.40162,
+   "likeness_to_the_real_vector": 0.7582
+  },
+  {
+   "answers": 120,
+   "rounds": 234242,
+   "examples": 807386,
+   "steps": 29280,
+   "loss": 0.14339,
+   "loss_of_repeating_the_last_vector": 0.38943,
+   "likeness_to_the_real_vector": 0.7853
+  },
+  {
+   "answers": 121,
+   "rounds": 235175,
+   "examples": 811291,
+   "steps": 29396,
+   "loss": 0.15301,
+   "loss_of_repeating_the_last_vector": 0.37559,
+   "likeness_to_the_real_vector": 0.7592
+  },
+  {
+   "answers": 122,
+   "rounds": 236568,
+   "examples": 817573,
+   "steps": 29571,
+   "loss": 0.15816,
+   "loss_of_repeating_the_last_vector": 0.40634,
+   "likeness_to_the_real_vector": 0.7603
+  },
+  {
+   "answers": 123,
+   "rounds": 237916,
+   "examples": 823427,
+   "steps": 29739,
+   "loss": 0.15156,
+   "loss_of_repeating_the_last_vector": 0.3664,
+   "likeness_to_the_real_vector": 0.7556
+  },
+  {
+   "answers": 124,
+   "rounds": 238829,
+   "examples": 825655,
+   "steps": 29853,
+   "loss": 0.22758,
+   "loss_of_repeating_the_last_vector": 0.41587,
+   "likeness_to_the_real_vector": 0.6701
+  },
+  {
+   "answers": 125,
+   "rounds": 239980,
+   "examples": 830824,
+   "steps": 29997,
+   "loss": 0.14496,
+   "loss_of_repeating_the_last_vector": 0.36501,
+   "likeness_to_the_real_vector": 0.7698
+  },
+  {
+   "answers": 126,
+   "rounds": 240841,
+   "examples": 834650,
+   "steps": 30105,
+   "loss": 0.14224,
+   "loss_of_repeating_the_last_vector": 0.36309,
+   "likeness_to_the_real_vector": 0.7685
+  },
+  {
+   "answers": 127,
+   "rounds": 244497,
+   "examples": 847612,
+   "steps": 30562,
+   "loss": 0.10748,
+   "loss_of_repeating_the_last_vector": 0.33633,
+   "likeness_to_the_real_vector": 0.8233
+  },
+  {
+   "answers": 128,
+   "rounds": 249151,
+   "examples": 861375,
+   "steps": 31143,
+   "loss": 0.13823,
+   "loss_of_repeating_the_last_vector": 0.34827,
+   "likeness_to_the_real_vector": 0.779
+  },
+  {
+   "answers": 129,
+   "rounds": 249848,
+   "examples": 862926,
+   "steps": 31231,
+   "loss": 0.21436,
+   "loss_of_repeating_the_last_vector": 0.38192,
+   "likeness_to_the_real_vector": 0.6819
+  },
+  {
+   "answers": 130,
+   "rounds": 255244,
+   "examples": 879295,
+   "steps": 31905,
+   "loss": 0.11879,
+   "loss_of_repeating_the_last_vector": 0.35973,
+   "likeness_to_the_real_vector": 0.8182
+  },
+  {
+   "answers": 131,
+   "rounds": 256092,
+   "examples": 881409,
+   "steps": 32011,
+   "loss": 0.21766,
+   "loss_of_repeating_the_last_vector": 0.40835,
+   "likeness_to_the_real_vector": 0.6797
+  },
+  {
+   "answers": 132,
+   "rounds": 259312,
+   "examples": 892214,
+   "steps": 32414,
+   "loss": 0.16227,
+   "loss_of_repeating_the_last_vector": 0.40047,
+   "likeness_to_the_real_vector": 0.7589
+  },
+  {
+   "answers": 133,
+   "rounds": 260465,
+   "examples": 896015,
+   "steps": 32558,
+   "loss": 0.20156,
+   "loss_of_repeating_the_last_vector": 0.42677,
+   "likeness_to_the_real_vector": 0.7238
+  },
+  {
+   "answers": 134,
+   "rounds": 261620,
+   "examples": 901080,
+   "steps": 32702,
+   "loss": 0.16365,
+   "loss_of_repeating_the_last_vector": 0.38966,
+   "likeness_to_the_real_vector": 0.749
+  },
+  {
+   "answers": 135,
+   "rounds": 264979,
+   "examples": 917449,
+   "steps": 33122,
+   "loss": 0.09307,
+   "loss_of_repeating_the_last_vector": 0.36884,
+   "likeness_to_the_real_vector": 0.8618
+  },
+  {
+   "answers": 136,
+   "rounds": 267787,
+   "examples": 927615,
+   "steps": 33473,
+   "loss": 0.15015,
+   "loss_of_repeating_the_last_vector": 0.37744,
+   "likeness_to_the_real_vector": 0.7657
+  },
+  {
+   "answers": 137,
+   "rounds": 268110,
+   "examples": 928534,
+   "steps": 33513,
+   "loss": 0.22729,
+   "loss_of_repeating_the_last_vector": 0.40079,
+   "likeness_to_the_real_vector": 0.6568
+  },
+  {
+   "answers": 138,
+   "rounds": 268809,
+   "examples": 930476,
+   "steps": 33601,
+   "loss": 0.20472,
+   "loss_of_repeating_the_last_vector": 0.37414,
+   "likeness_to_the_real_vector": 0.673
+  },
+  {
+   "answers": 139,
+   "rounds": 269936,
+   "examples": 935177,
+   "steps": 33742,
+   "loss": 0.15975,
+   "loss_of_repeating_the_last_vector": 0.39104,
+   "likeness_to_the_real_vector": 0.758
+  },
+  {
+   "answers": 140,
+   "rounds": 271476,
+   "examples": 941709,
+   "steps": 33934,
+   "loss": 0.15283,
+   "loss_of_repeating_the_last_vector": 0.3783,
+   "likeness_to_the_real_vector": 0.7617
+  },
+  {
+   "answers": 141,
+   "rounds": 276668,
+   "examples": 956992,
+   "steps": 34583,
+   "loss": 0.13886,
+   "loss_of_repeating_the_last_vector": 0.38525,
+   "likeness_to_the_real_vector": 0.7903
+  },
+  {
+   "answers": 142,
+   "rounds": 280798,
+   "examples": 973371,
+   "steps": 35099,
+   "loss": 0.14197,
+   "loss_of_repeating_the_last_vector": 0.47645,
+   "likeness_to_the_real_vector": 0.8082
+  },
+  {
+   "answers": 143,
+   "rounds": 282308,
+   "examples": 979049,
+   "steps": 35288,
+   "loss": 0.13601,
+   "loss_of_repeating_the_last_vector": 0.35406,
+   "likeness_to_the_real_vector": 0.7907
+  },
+  {
+   "answers": 144,
+   "rounds": 287914,
+   "examples": 995421,
+   "steps": 35989,
+   "loss": 0.13849,
+   "loss_of_repeating_the_last_vector": 0.39552,
+   "likeness_to_the_real_vector": 0.792
+  },
+  {
+   "answers": 145,
+   "rounds": 288973,
+   "examples": 997680,
+   "steps": 36121,
+   "loss": 0.22662,
+   "loss_of_repeating_the_last_vector": 0.3939,
+   "likeness_to_the_real_vector": 0.6627
+  },
+  {
+   "answers": 146,
+   "rounds": 290136,
+   "examples": 1000429,
+   "steps": 36267,
+   "loss": 0.23748,
+   "loss_of_repeating_the_last_vector": 0.41243,
+   "likeness_to_the_real_vector": 0.6634
+  },
+  {
+   "answers": 147,
+   "rounds": 290983,
+   "examples": 1002659,
+   "steps": 36372,
+   "loss": 0.25608,
+   "loss_of_repeating_the_last_vector": 0.42516,
+   "likeness_to_the_real_vector": 0.64
+  },
+  {
+   "answers": 148,
+   "rounds": 296985,
+   "examples": 1019033,
+   "steps": 37123,
+   "loss": 0.1315,
+   "loss_of_repeating_the_last_vector": 0.34958,
+   "likeness_to_the_real_vector": 0.7957
+  },
+  {
+   "answers": 149,
+   "rounds": 297746,
+   "examples": 1021395,
+   "steps": 37218,
+   "loss": 0.20817,
+   "loss_of_repeating_the_last_vector": 0.39304,
+   "likeness_to_the_real_vector": 0.6917
+  },
+  {
+   "answers": 150,
+   "rounds": 299988,
+   "examples": 1028838,
+   "steps": 37498,
+   "loss": 0.13854,
+   "loss_of_repeating_the_last_vector": 0.35937,
+   "likeness_to_the_real_vector": 0.7943
+  },
+  {
+   "answers": 151,
+   "rounds": 305321,
+   "examples": 1045207,
+   "steps": 38165,
+   "loss": 0.10525,
+   "loss_of_repeating_the_last_vector": 0.3329,
+   "likeness_to_the_real_vector": 0.8339
+  },
+  {
+   "answers": 152,
+   "rounds": 307081,
+   "examples": 1051728,
+   "steps": 38385,
+   "loss": 0.14148,
+   "loss_of_repeating_the_last_vector": 0.36253,
+   "likeness_to_the_real_vector": 0.772
+  },
+  {
+   "answers": 153,
+   "rounds": 307813,
+   "examples": 1053347,
+   "steps": 38476,
+   "loss": 0.23537,
+   "loss_of_repeating_the_last_vector": 0.42227,
+   "likeness_to_the_real_vector": 0.6698
+  },
+  {
+   "answers": 154,
+   "rounds": 308732,
+   "examples": 1056342,
+   "steps": 38591,
+   "loss": 0.20629,
+   "loss_of_repeating_the_last_vector": 0.38752,
+   "likeness_to_the_real_vector": 0.6641
+  },
+  {
+   "answers": 155,
+   "rounds": 312150,
+   "examples": 1072715,
+   "steps": 39018,
+   "loss": 0.09493,
+   "loss_of_repeating_the_last_vector": 0.38166,
+   "likeness_to_the_real_vector": 0.8554
+  },
+  {
+   "answers": 156,
+   "rounds": 313180,
+   "examples": 1075096,
+   "steps": 39147,
+   "loss": 0.25725,
+   "loss_of_repeating_the_last_vector": 0.46131,
+   "likeness_to_the_real_vector": 0.6593
+  },
+  {
+   "answers": 157,
+   "rounds": 316664,
+   "examples": 1086134,
+   "steps": 39583,
+   "loss": 0.1354,
+   "loss_of_repeating_the_last_vector": 0.35112,
+   "likeness_to_the_real_vector": 0.7886
+  },
+  {
+   "answers": 158,
+   "rounds": 317278,
+   "examples": 1088977,
+   "steps": 39659,
+   "loss": 0.16348,
+   "loss_of_repeating_the_last_vector": 0.39033,
+   "likeness_to_the_real_vector": 0.7455
+  },
+  {
+   "answers": 159,
+   "rounds": 319782,
+   "examples": 1100279,
+   "steps": 39972,
+   "loss": 0.11148,
+   "loss_of_repeating_the_last_vector": 0.34387,
+   "likeness_to_the_real_vector": 0.8132
+  },
+  {
+   "answers": 160,
+   "rounds": 321188,
+   "examples": 1106004,
+   "steps": 40148,
+   "loss": 0.1504,
+   "loss_of_repeating_the_last_vector": 0.384,
+   "likeness_to_the_real_vector": 0.7635
+  },
+  {
+   "answers": 161,
+   "rounds": 321948,
+   "examples": 1107597,
+   "steps": 40243,
+   "loss": 0.2348,
+   "loss_of_repeating_the_last_vector": 0.41896,
+   "likeness_to_the_real_vector": 0.6753
+  },
+  {
+   "answers": 162,
+   "rounds": 324110,
+   "examples": 1115976,
+   "steps": 40513,
+   "loss": 0.17011,
+   "loss_of_repeating_the_last_vector": 0.41564,
+   "likeness_to_the_real_vector": 0.7644
+  },
+  {
+   "answers": 163,
+   "rounds": 327397,
+   "examples": 1126645,
+   "steps": 40924,
+   "loss": 0.13463,
+   "loss_of_repeating_the_last_vector": 0.37479,
+   "likeness_to_the_real_vector": 0.7936
+  },
+  {
+   "answers": 164,
+   "rounds": 327677,
+   "examples": 1127245,
+   "steps": 40959,
+   "loss": 0.21462,
+   "loss_of_repeating_the_last_vector": 0.38233,
+   "likeness_to_the_real_vector": 0.6739
+  },
+  {
+   "answers": 165,
+   "rounds": 328437,
+   "examples": 1129071,
+   "steps": 41054,
+   "loss": 0.21781,
+   "loss_of_repeating_the_last_vector": 0.39963,
+   "likeness_to_the_real_vector": 0.671
+  },
+  {
+   "answers": 166,
+   "rounds": 329847,
+   "examples": 1134862,
+   "steps": 41230,
+   "loss": 0.15019,
+   "loss_of_repeating_the_last_vector": 0.36959,
+   "likeness_to_the_real_vector": 0.7717
+  },
+  {
+   "answers": 167,
+   "rounds": 332619,
+   "examples": 1144089,
+   "steps": 41577,
+   "loss": 0.14683,
+   "loss_of_repeating_the_last_vector": 0.3799,
+   "likeness_to_the_real_vector": 0.7737
+  },
+  {
+   "answers": 168,
+   "rounds": 334448,
+   "examples": 1151233,
+   "steps": 41806,
+   "loss": 0.14076,
+   "loss_of_repeating_the_last_vector": 0.37752,
+   "likeness_to_the_real_vector": 0.78
+  },
+  {
+   "answers": 169,
+   "rounds": 336398,
+   "examples": 1167607,
+   "steps": 42049,
+   "loss": 0.05869,
+   "loss_of_repeating_the_last_vector": 0.32786,
+   "likeness_to_the_real_vector": 0.9061
+  },
+  {
+   "answers": 170,
+   "rounds": 337312,
+   "examples": 1171557,
+   "steps": 42164,
+   "loss": 0.14483,
+   "loss_of_repeating_the_last_vector": 0.36014,
+   "likeness_to_the_real_vector": 0.7657
+  },
+  {
+   "answers": 171,
+   "rounds": 339144,
+   "examples": 1177204,
+   "steps": 42393,
+   "loss": 0.1771,
+   "loss_of_repeating_the_last_vector": 0.39165,
+   "likeness_to_the_real_vector": 0.7422
+  },
+  {
+   "answers": 172,
+   "rounds": 341610,
+   "examples": 1184698,
+   "steps": 42701,
+   "loss": 0.11311,
+   "loss_of_repeating_the_last_vector": 0.32699,
+   "likeness_to_the_real_vector": 0.8247
+  },
+  {
+   "answers": 173,
+   "rounds": 342700,
+   "examples": 1187003,
+   "steps": 42837,
+   "loss": 0.22549,
+   "loss_of_repeating_the_last_vector": 0.39929,
+   "likeness_to_the_real_vector": 0.6747
+  },
+  {
+   "answers": 174,
+   "rounds": 343315,
+   "examples": 1188427,
+   "steps": 42914,
+   "loss": 0.21282,
+   "loss_of_repeating_the_last_vector": 0.38732,
+   "likeness_to_the_real_vector": 0.681
+  },
+  {
+   "answers": 175,
+   "rounds": 345732,
+   "examples": 1198165,
+   "steps": 43216,
+   "loss": 0.15284,
+   "loss_of_repeating_the_last_vector": 0.4033,
+   "likeness_to_the_real_vector": 0.7645
+  },
+  {
+   "answers": 176,
+   "rounds": 352016,
+   "examples": 1214536,
+   "steps": 44002,
+   "loss": 0.11848,
+   "loss_of_repeating_the_last_vector": 0.33338,
+   "likeness_to_the_real_vector": 0.8112
+  },
+  {
+   "answers": 177,
+   "rounds": 352818,
+   "examples": 1216843,
+   "steps": 44102,
+   "loss": 0.19056,
+   "loss_of_repeating_the_last_vector": 0.38596,
+   "likeness_to_the_real_vector": 0.7189
+  },
+  {
+   "answers": 178,
+   "rounds": 354845,
+   "examples": 1233213,
+   "steps": 44355,
+   "loss": 0.11877,
+   "loss_of_repeating_the_last_vector": 0.36339,
+   "likeness_to_the_real_vector": 0.8028
+  },
+  {
+   "answers": 179,
+   "rounds": 355681,
+   "examples": 1235153,
+   "steps": 44460,
+   "loss": 0.21294,
+   "loss_of_repeating_the_last_vector": 0.39287,
+   "likeness_to_the_real_vector": 0.6877
+  },
+  {
+   "answers": 180,
+   "rounds": 357278,
+   "examples": 1240879,
+   "steps": 44659,
+   "loss": 0.15189,
+   "loss_of_repeating_the_last_vector": 0.37154,
+   "likeness_to_the_real_vector": 0.7714
+  },
+  {
+   "answers": 181,
+   "rounds": 358993,
+   "examples": 1247925,
+   "steps": 44874,
+   "loss": 0.13989,
+   "loss_of_repeating_the_last_vector": 0.37005,
+   "likeness_to_the_real_vector": 0.783
+  },
+  {
+   "answers": 182,
+   "rounds": 360203,
+   "examples": 1250829,
+   "steps": 45025,
+   "loss": 0.22859,
+   "loss_of_repeating_the_last_vector": 0.4167,
+   "likeness_to_the_real_vector": 0.6711
+  },
+  {
+   "answers": 183,
+   "rounds": 361731,
+   "examples": 1254831,
+   "steps": 45216,
+   "loss": 0.21999,
+   "loss_of_repeating_the_last_vector": 0.42975,
+   "likeness_to_the_real_vector": 0.695
+  },
+  {
+   "answers": 184,
+   "rounds": 367045,
+   "examples": 1271202,
+   "steps": 45880,
+   "loss": 0.12895,
+   "loss_of_repeating_the_last_vector": 0.36884,
+   "likeness_to_the_real_vector": 0.8006
+  },
+  {
+   "answers": 185,
+   "rounds": 368335,
+   "examples": 1275491,
+   "steps": 46041,
+   "loss": 0.13924,
+   "loss_of_repeating_the_last_vector": 0.35327,
+   "likeness_to_the_real_vector": 0.7904
+  },
+  {
+   "answers": 186,
+   "rounds": 370675,
+   "examples": 1284403,
+   "steps": 46334,
+   "loss": 0.13881,
+   "loss_of_repeating_the_last_vector": 0.37809,
+   "likeness_to_the_real_vector": 0.7804
+  },
+  {
+   "answers": 187,
+   "rounds": 371522,
+   "examples": 1286474,
+   "steps": 46440,
+   "loss": 0.20132,
+   "loss_of_repeating_the_last_vector": 0.38459,
+   "likeness_to_the_real_vector": 0.6937
+  },
+  {
+   "answers": 188,
+   "rounds": 372504,
+   "examples": 1288853,
+   "steps": 46563,
+   "loss": 0.20224,
+   "loss_of_repeating_the_last_vector": 0.39408,
+   "likeness_to_the_real_vector": 0.7003
+  },
+  {
+   "answers": 189,
+   "rounds": 373383,
+   "examples": 1293365,
+   "steps": 46672,
+   "loss": 0.16153,
+   "loss_of_repeating_the_last_vector": 0.38564,
+   "likeness_to_the_real_vector": 0.7442
+  },
+  {
+   "answers": 190,
+   "rounds": 374581,
+   "examples": 1296096,
+   "steps": 46822,
+   "loss": 0.2135,
+   "loss_of_repeating_the_last_vector": 0.42427,
+   "likeness_to_the_real_vector": 0.7107
+  },
+  {
+   "answers": 191,
+   "rounds": 376909,
+   "examples": 1304407,
+   "steps": 47113,
+   "loss": 0.13336,
+   "loss_of_repeating_the_last_vector": 0.35665,
+   "likeness_to_the_real_vector": 0.7907
+  },
+  {
+   "answers": 192,
+   "rounds": 380294,
+   "examples": 1320780,
+   "steps": 47536,
+   "loss": 0.03884,
+   "loss_of_repeating_the_last_vector": 0.25281,
+   "likeness_to_the_real_vector": 0.9438
+  },
+  {
+   "answers": 193,
+   "rounds": 382523,
+   "examples": 1329334,
+   "steps": 47815,
+   "loss": 0.1358,
+   "loss_of_repeating_the_last_vector": 0.35933,
+   "likeness_to_the_real_vector": 0.784
+  },
+  {
+   "answers": 194,
+   "rounds": 384164,
+   "examples": 1334859,
+   "steps": 48020,
+   "loss": 0.14285,
+   "loss_of_repeating_the_last_vector": 0.36734,
+   "likeness_to_the_real_vector": 0.7858
+  },
+  {
+   "answers": 195,
+   "rounds": 388808,
+   "examples": 1351229,
+   "steps": 48601,
+   "loss": 0.11421,
+   "loss_of_repeating_the_last_vector": 0.33739,
+   "likeness_to_the_real_vector": 0.8246
+  },
+  {
+   "answers": 196,
+   "rounds": 389098,
+   "examples": 1351962,
+   "steps": 48637,
+   "loss": 0.2304,
+   "loss_of_repeating_the_last_vector": 0.41699,
+   "likeness_to_the_real_vector": 0.6638
+  },
+  {
+   "answers": 197,
+   "rounds": 389557,
+   "examples": 1353972,
+   "steps": 48694,
+   "loss": 0.1626,
+   "loss_of_repeating_the_last_vector": 0.3686,
+   "likeness_to_the_real_vector": 0.7402
+  },
+  {
+   "answers": 198,
+   "rounds": 390238,
+   "examples": 1355468,
+   "steps": 48779,
+   "loss": 0.22499,
+   "loss_of_repeating_the_last_vector": 0.41562,
+   "likeness_to_the_real_vector": 0.6777
+  },
+  {
+   "answers": 199,
+   "rounds": 391636,
+   "examples": 1361491,
+   "steps": 48954,
+   "loss": 0.14337,
+   "loss_of_repeating_the_last_vector": 0.3706,
+   "likeness_to_the_real_vector": 0.7656
+  },
+  {
+   "answers": 200,
+   "rounds": 392380,
+   "examples": 1362987,
+   "steps": 49047,
+   "loss": 0.23663,
+   "loss_of_repeating_the_last_vector": 0.45007,
+   "likeness_to_the_real_vector": 0.6908
+  },
+  {
+   "answers": 201,
+   "rounds": 394626,
+   "examples": 1371716,
+   "steps": 49328,
+   "loss": 0.151,
+   "loss_of_repeating_the_last_vector": 0.39895,
+   "likeness_to_the_real_vector": 0.772
+  },
+  {
+   "answers": 202,
+   "rounds": 396007,
+   "examples": 1377620,
+   "steps": 49500,
+   "loss": 0.11814,
+   "loss_of_repeating_the_last_vector": 0.35042,
+   "likeness_to_the_real_vector": 0.8058
+  },
+  {
+   "answers": 203,
+   "rounds": 401386,
+   "examples": 1393990,
+   "steps": 50173,
+   "loss": 0.12224,
+   "loss_of_repeating_the_last_vector": 0.35508,
+   "likeness_to_the_real_vector": 0.8103
+  },
+  {
+   "answers": 204,
+   "rounds": 403467,
+   "examples": 1402422,
+   "steps": 50433,
+   "loss": 0.14211,
+   "loss_of_repeating_the_last_vector": 0.37139,
+   "likeness_to_the_real_vector": 0.7692
+  },
+  {
+   "answers": 205,
+   "rounds": 408181,
+   "examples": 1418791,
+   "steps": 51022,
+   "loss": 0.13505,
+   "loss_of_repeating_the_last_vector": 0.37723,
+   "likeness_to_the_real_vector": 0.7882
+  },
+  {
+   "answers": 206,
+   "rounds": 408266,
+   "examples": 1419052,
+   "steps": 51033,
+   "loss": 0.21167,
+   "loss_of_repeating_the_last_vector": 0.40411,
+   "likeness_to_the_real_vector": 0.6801
+  },
+  {
+   "answers": 207,
+   "rounds": 408882,
+   "examples": 1420250,
+   "steps": 51110,
+   "loss": 0.23729,
+   "loss_of_repeating_the_last_vector": 0.43547,
+   "likeness_to_the_real_vector": 0.6902
+  },
+  {
+   "answers": 208,
+   "rounds": 412744,
+   "examples": 1433388,
+   "steps": 51593,
+   "loss": 0.12375,
+   "loss_of_repeating_the_last_vector": 0.34937,
+   "likeness_to_the_real_vector": 0.801
+  },
+  {
+   "answers": 209,
+   "rounds": 414253,
+   "examples": 1436897,
+   "steps": 51781,
+   "loss": 0.22722,
+   "loss_of_repeating_the_last_vector": 0.41988,
+   "likeness_to_the_real_vector": 0.6776
+  },
+  {
+   "answers": 210,
+   "rounds": 415062,
+   "examples": 1438802,
+   "steps": 51882,
+   "loss": 0.21774,
+   "loss_of_repeating_the_last_vector": 0.3985,
+   "likeness_to_the_real_vector": 0.6801
+  },
+  {
+   "answers": 211,
+   "rounds": 420361,
+   "examples": 1455172,
+   "steps": 52545,
+   "loss": 0.1095,
+   "loss_of_repeating_the_last_vector": 0.34759,
+   "likeness_to_the_real_vector": 0.8255
+  },
+  {
+   "answers": 212,
+   "rounds": 423746,
+   "examples": 1466497,
+   "steps": 52968,
+   "loss": 0.11907,
+   "loss_of_repeating_the_last_vector": 0.37088,
+   "likeness_to_the_real_vector": 0.8205
+  },
+  {
+   "answers": 213,
+   "rounds": 426333,
+   "examples": 1476094,
+   "steps": 53291,
+   "loss": 0.13586,
+   "loss_of_repeating_the_last_vector": 0.37118,
+   "likeness_to_the_real_vector": 0.7834
+  },
+  {
+   "answers": 214,
+   "rounds": 427159,
+   "examples": 1478238,
+   "steps": 53394,
+   "loss": 0.21282,
+   "loss_of_repeating_the_last_vector": 0.40169,
+   "likeness_to_the_real_vector": 0.6868
+  },
+  {
+   "answers": 215,
+   "rounds": 429765,
+   "examples": 1487409,
+   "steps": 53720,
+   "loss": 0.20604,
+   "loss_of_repeating_the_last_vector": 0.40291,
+   "likeness_to_the_real_vector": 0.6851
+  },
+  {
+   "answers": 216,
+   "rounds": 433672,
+   "examples": 1498792,
+   "steps": 54209,
+   "loss": 0.12147,
+   "loss_of_repeating_the_last_vector": 0.33978,
+   "likeness_to_the_real_vector": 0.8035
+  },
+  {
+   "answers": 217,
+   "rounds": 434780,
+   "examples": 1501617,
+   "steps": 54347,
+   "loss": 0.24399,
+   "loss_of_repeating_the_last_vector": 0.46759,
+   "likeness_to_the_real_vector": 0.6832
+  },
+  {
+   "answers": 218,
+   "rounds": 436076,
+   "examples": 1507724,
+   "steps": 54509,
+   "loss": 0.14892,
+   "loss_of_repeating_the_last_vector": 0.3927,
+   "likeness_to_the_real_vector": 0.7629
+  },
+  {
+   "answers": 219,
+   "rounds": 438735,
+   "examples": 1517174,
+   "steps": 54841,
+   "loss": 0.13983,
+   "loss_of_repeating_the_last_vector": 0.401,
+   "likeness_to_the_real_vector": 0.79
+  },
+  {
+   "answers": 220,
+   "rounds": 443940,
+   "examples": 1533544,
+   "steps": 55492,
+   "loss": 0.12029,
+   "loss_of_repeating_the_last_vector": 0.36597,
+   "likeness_to_the_real_vector": 0.8131
+  },
+  {
+   "answers": 221,
+   "rounds": 447444,
+   "examples": 1549913,
+   "steps": 55930,
+   "loss": 0.09063,
+   "loss_of_repeating_the_last_vector": 0.35721,
+   "likeness_to_the_real_vector": 0.8649
+  },
+  {
+   "answers": 222,
+   "rounds": 449598,
+   "examples": 1558136,
+   "steps": 56199,
+   "loss": 0.13998,
+   "loss_of_repeating_the_last_vector": 0.3668,
+   "likeness_to_the_real_vector": 0.7793
+  },
+  {
+   "answers": 223,
+   "rounds": 453488,
+   "examples": 1570325,
+   "steps": 56686,
+   "loss": 0.1362,
+   "loss_of_repeating_the_last_vector": 0.39006,
+   "likeness_to_the_real_vector": 0.7912
+  },
+  {
+   "answers": 224,
+   "rounds": 459544,
+   "examples": 1586695,
+   "steps": 57443,
+   "loss": 0.1272,
+   "loss_of_repeating_the_last_vector": 0.34821,
+   "likeness_to_the_real_vector": 0.8058
+  },
+  {
+   "answers": 225,
+   "rounds": 460949,
+   "examples": 1589885,
+   "steps": 57618,
+   "loss": 0.22153,
+   "loss_of_repeating_the_last_vector": 0.41983,
+   "likeness_to_the_real_vector": 0.6986
+  },
+  {
+   "answers": 226,
+   "rounds": 466756,
+   "examples": 1606256,
+   "steps": 58344,
+   "loss": 0.13853,
+   "loss_of_repeating_the_last_vector": 0.37337,
+   "likeness_to_the_real_vector": 0.792
+  },
+  {
+   "answers": 227,
+   "rounds": 471618,
+   "examples": 1620339,
+   "steps": 58952,
+   "loss": 0.13074,
+   "loss_of_repeating_the_last_vector": 0.3752,
+   "likeness_to_the_real_vector": 0.8032
+  },
+  {
+   "answers": 228,
+   "rounds": 472317,
+   "examples": 1621880,
+   "steps": 59039,
+   "loss": 0.22437,
+   "loss_of_repeating_the_last_vector": 0.40427,
+   "likeness_to_the_real_vector": 0.6795
+  },
+  {
+   "answers": 229,
+   "rounds": 475758,
+   "examples": 1633419,
+   "steps": 59469,
+   "loss": 0.13555,
+   "loss_of_repeating_the_last_vector": 0.38128,
+   "likeness_to_the_real_vector": 0.7953
+  },
+  {
+   "answers": 230,
+   "rounds": 476828,
+   "examples": 1635904,
+   "steps": 59603,
+   "loss": 0.22788,
+   "loss_of_repeating_the_last_vector": 0.40393,
+   "likeness_to_the_real_vector": 0.6724
+  },
+  {
+   "answers": 231,
+   "rounds": 477996,
+   "examples": 1639409,
+   "steps": 59749,
+   "loss": 0.18361,
+   "loss_of_repeating_the_last_vector": 0.37809,
+   "likeness_to_the_real_vector": 0.7289
+  },
+  {
+   "answers": 232,
+   "rounds": 479837,
+   "examples": 1645411,
+   "steps": 59979,
+   "loss": 0.12775,
+   "loss_of_repeating_the_last_vector": 0.35101,
+   "likeness_to_the_real_vector": 0.8063
+  },
+  {
+   "answers": 233,
+   "rounds": 482977,
+   "examples": 1657713,
+   "steps": 60372,
+   "loss": 0.12635,
+   "loss_of_repeating_the_last_vector": 0.38507,
+   "likeness_to_the_real_vector": 0.8028
+  },
+  {
+   "answers": 234,
+   "rounds": 483876,
+   "examples": 1659640,
+   "steps": 60484,
+   "loss": 0.19355,
+   "loss_of_repeating_the_last_vector": 0.39195,
+   "likeness_to_the_real_vector": 0.727
+  },
+  {
+   "answers": 235,
+   "rounds": 488360,
+   "examples": 1672701,
+   "steps": 61045,
+   "loss": 0.1215,
+   "loss_of_repeating_the_last_vector": 0.3505,
+   "likeness_to_the_real_vector": 0.8163
+  },
+  {
+   "answers": 236,
+   "rounds": 488803,
+   "examples": 1673754,
+   "steps": 61100,
+   "loss": 0.22111,
+   "loss_of_repeating_the_last_vector": 0.41427,
+   "likeness_to_the_real_vector": 0.6886
+  },
+  {
+   "answers": 237,
+   "rounds": 494604,
+   "examples": 1690125,
+   "steps": 61825,
+   "loss": 0.12052,
+   "loss_of_repeating_the_last_vector": 0.36488,
+   "likeness_to_the_real_vector": 0.817
+  },
+  {
+   "answers": 238,
+   "rounds": 496021,
+   "examples": 1695526,
+   "steps": 62002,
+   "loss": 0.133,
+   "loss_of_repeating_the_last_vector": 0.38101,
+   "likeness_to_the_real_vector": 0.8029
+  },
+  {
+   "answers": 239,
+   "rounds": 498436,
+   "examples": 1704996,
+   "steps": 62304,
+   "loss": 0.13325,
+   "loss_of_repeating_the_last_vector": 0.3713,
+   "likeness_to_the_real_vector": 0.7876
+  },
+  {
+   "answers": 240,
+   "rounds": 499893,
+   "examples": 1711000,
+   "steps": 62486,
+   "loss": 0.12752,
+   "loss_of_repeating_the_last_vector": 0.36796,
+   "likeness_to_the_real_vector": 0.7995
+  },
+  {
+   "answers": 241,
+   "rounds": 501177,
+   "examples": 1715886,
+   "steps": 62647,
+   "loss": 0.12847,
+   "loss_of_repeating_the_last_vector": 0.35818,
+   "likeness_to_the_real_vector": 0.7999
+  },
+  {
+   "answers": 242,
+   "rounds": 506782,
+   "examples": 1732256,
+   "steps": 63347,
+   "loss": 0.13354,
+   "loss_of_repeating_the_last_vector": 0.39253,
+   "likeness_to_the_real_vector": 0.8025
+  },
+  {
+   "answers": 243,
+   "rounds": 510278,
+   "examples": 1743741,
+   "steps": 63784,
+   "loss": 0.13047,
+   "loss_of_repeating_the_last_vector": 0.3806,
+   "likeness_to_the_real_vector": 0.8008
+  },
+  {
+   "answers": 244,
+   "rounds": 511478,
+   "examples": 1749059,
+   "steps": 63934,
+   "loss": 0.1546,
+   "loss_of_repeating_the_last_vector": 0.38634,
+   "likeness_to_the_real_vector": 0.7637
+  },
+  {
+   "answers": 245,
+   "rounds": 512289,
+   "examples": 1750896,
+   "steps": 64036,
+   "loss": 0.21976,
+   "loss_of_repeating_the_last_vector": 0.42132,
+   "likeness_to_the_real_vector": 0.6921
+  },
+  {
+   "answers": 246,
+   "rounds": 517868,
+   "examples": 1767265,
+   "steps": 64733,
+   "loss": 0.12935,
+   "loss_of_repeating_the_last_vector": 0.3814,
+   "likeness_to_the_real_vector": 0.8094
+  },
+  {
+   "answers": 247,
+   "rounds": 519138,
+   "examples": 1770731,
+   "steps": 64892,
+   "loss": 0.20804,
+   "loss_of_repeating_the_last_vector": 0.39119,
+   "likeness_to_the_real_vector": 0.6904
+  },
+  {
+   "answers": 248,
+   "rounds": 520163,
+   "examples": 1773113,
+   "steps": 65020,
+   "loss": 0.24063,
+   "loss_of_repeating_the_last_vector": 0.43405,
+   "likeness_to_the_real_vector": 0.6758
+  },
+  {
+   "answers": 249,
+   "rounds": 521471,
+   "examples": 1778425,
+   "steps": 65183,
+   "loss": 0.15085,
+   "loss_of_repeating_the_last_vector": 0.3743,
+   "likeness_to_the_real_vector": 0.7651
+  },
+  {
+   "answers": 250,
+   "rounds": 522278,
+   "examples": 1781832,
+   "steps": 65284,
+   "loss": 0.15237,
+   "loss_of_repeating_the_last_vector": 0.41264,
+   "likeness_to_the_real_vector": 0.781
+  },
+  {
+   "answers": 251,
+   "rounds": 525057,
+   "examples": 1791088,
+   "steps": 65632,
+   "loss": 0.12408,
+   "loss_of_repeating_the_last_vector": 0.35562,
+   "likeness_to_the_real_vector": 0.8118
+  },
+  {
+   "answers": 252,
+   "rounds": 525721,
+   "examples": 1793028,
+   "steps": 65715,
+   "loss": 0.19536,
+   "loss_of_repeating_the_last_vector": 0.39301,
+   "likeness_to_the_real_vector": 0.7058
+  },
+  {
+   "answers": 253,
+   "rounds": 526783,
+   "examples": 1795636,
+   "steps": 65847,
+   "loss": 0.26155,
+   "loss_of_repeating_the_last_vector": 0.45291,
+   "likeness_to_the_real_vector": 0.6531
+  },
+  {
+   "answers": 254,
+   "rounds": 529358,
+   "examples": 1803829,
+   "steps": 66169,
+   "loss": 0.12041,
+   "loss_of_repeating_the_last_vector": 0.33549,
+   "likeness_to_the_real_vector": 0.8142
+  },
+  {
+   "answers": 255,
+   "rounds": 531323,
+   "examples": 1810752,
+   "steps": 66415,
+   "loss": 0.12065,
+   "loss_of_repeating_the_last_vector": 0.35687,
+   "likeness_to_the_real_vector": 0.813
+  },
+  {
+   "answers": 256,
+   "rounds": 533599,
+   "examples": 1820551,
+   "steps": 66699,
+   "loss": 0.13373,
+   "loss_of_repeating_the_last_vector": 0.39877,
+   "likeness_to_the_real_vector": 0.7894
+  },
+  {
+   "answers": 257,
+   "rounds": 534686,
+   "examples": 1823016,
+   "steps": 66835,
+   "loss": 0.22588,
+   "loss_of_repeating_the_last_vector": 0.42254,
+   "likeness_to_the_real_vector": 0.6774
+  },
+  {
+   "answers": 258,
+   "rounds": 536233,
+   "examples": 1828159,
+   "steps": 67029,
+   "loss": 0.12579,
+   "loss_of_repeating_the_last_vector": 0.34023,
+   "likeness_to_the_real_vector": 0.807
+  },
+  {
+   "answers": 259,
+   "rounds": 541223,
+   "examples": 1844531,
+   "steps": 67652,
+   "loss": 0.12965,
+   "loss_of_repeating_the_last_vector": 0.38558,
+   "likeness_to_the_real_vector": 0.8003
+  },
+  {
+   "answers": 260,
+   "rounds": 542460,
+   "examples": 1847216,
+   "steps": 67807,
+   "loss": 0.19331,
+   "loss_of_repeating_the_last_vector": 0.37078,
+   "likeness_to_the_real_vector": 0.7098
+  },
+  {
+   "answers": 261,
+   "rounds": 542708,
+   "examples": 1847789,
+   "steps": 67838,
+   "loss": 0.22478,
+   "loss_of_repeating_the_last_vector": 0.41242,
+   "likeness_to_the_real_vector": 0.6803
+  },
+  {
+   "answers": 262,
+   "rounds": 545532,
+   "examples": 1864165,
+   "steps": 68191,
+   "loss": 0.17133,
+   "loss_of_repeating_the_last_vector": 0.43295,
+   "likeness_to_the_real_vector": 0.7309
+  },
+  {
+   "answers": 263,
+   "rounds": 546458,
+   "examples": 1866441,
+   "steps": 68307,
+   "loss": 0.22722,
+   "loss_of_repeating_the_last_vector": 0.41367,
+   "likeness_to_the_real_vector": 0.676
+  },
+  {
+   "answers": 264,
+   "rounds": 547677,
+   "examples": 1871770,
+   "steps": 68459,
+   "loss": 0.14171,
+   "loss_of_repeating_the_last_vector": 0.37368,
+   "likeness_to_the_real_vector": 0.7767
+  },
+  {
+   "answers": 265,
+   "rounds": 553722,
+   "examples": 1888140,
+   "steps": 69215,
+   "loss": 0.1022,
+   "loss_of_repeating_the_last_vector": 0.33653,
+   "likeness_to_the_real_vector": 0.8403
+  },
+  {
+   "answers": 266,
+   "rounds": 554779,
+   "examples": 1892822,
+   "steps": 69347,
+   "loss": 0.13104,
+   "loss_of_repeating_the_last_vector": 0.36789,
+   "likeness_to_the_real_vector": 0.7908
+  },
+  {
+   "answers": 267,
+   "rounds": 559848,
+   "examples": 1909191,
+   "steps": 69981,
+   "loss": 0.12111,
+   "loss_of_repeating_the_last_vector": 0.36913,
+   "likeness_to_the_real_vector": 0.8068
+  },
+  {
+   "answers": 268,
+   "rounds": 560921,
+   "examples": 1914631,
+   "steps": 70115,
+   "loss": 0.13784,
+   "loss_of_repeating_the_last_vector": 0.37201,
+   "likeness_to_the_real_vector": 0.7732
+  },
+  {
+   "answers": 269,
+   "rounds": 561778,
+   "examples": 1916879,
+   "steps": 70222,
+   "loss": 0.19445,
+   "loss_of_repeating_the_last_vector": 0.40464,
+   "likeness_to_the_real_vector": 0.7241
+  },
+  {
+   "answers": 270,
+   "rounds": 566248,
+   "examples": 1931487,
+   "steps": 70781,
+   "loss": 0.12111,
+   "loss_of_repeating_the_last_vector": 0.35549,
+   "likeness_to_the_real_vector": 0.8073
+  },
+  {
+   "answers": 271,
+   "rounds": 567340,
+   "examples": 1933786,
+   "steps": 70917,
+   "loss": 0.23989,
+   "loss_of_repeating_the_last_vector": 0.44757,
+   "likeness_to_the_real_vector": 0.6811
+  },
+  {
+   "answers": 272,
+   "rounds": 572736,
+   "examples": 1950161,
+   "steps": 71592,
+   "loss": 0.12483,
+   "loss_of_repeating_the_last_vector": 0.38787,
+   "likeness_to_the_real_vector": 0.8124
+  },
+  {
+   "answers": 273,
+   "rounds": 573679,
+   "examples": 1952453,
+   "steps": 71709,
+   "loss": 0.20588,
+   "loss_of_repeating_the_last_vector": 0.42919,
+   "likeness_to_the_real_vector": 0.7162
+  },
+  {
+   "answers": 274,
+   "rounds": 574994,
+   "examples": 1955935,
+   "steps": 71874,
+   "loss": 0.20322,
+   "loss_of_repeating_the_last_vector": 0.40157,
+   "likeness_to_the_real_vector": 0.6979
+  },
+  {
+   "answers": 275,
+   "rounds": 579215,
+   "examples": 1970164,
+   "steps": 72401,
+   "loss": 0.12358,
+   "loss_of_repeating_the_last_vector": 0.36797,
+   "likeness_to_the_real_vector": 0.8044
+  },
+  {
+   "answers": 276,
+   "rounds": 585007,
+   "examples": 1986535,
+   "steps": 73125,
+   "loss": 0.11703,
+   "loss_of_repeating_the_last_vector": 0.36732,
+   "likeness_to_the_real_vector": 0.8177
+  },
+  {
+   "answers": 277,
+   "rounds": 587958,
+   "examples": 1997482,
+   "steps": 73494,
+   "loss": 0.13363,
+   "loss_of_repeating_the_last_vector": 0.35942,
+   "likeness_to_the_real_vector": 0.7904
+  },
+  {
+   "answers": 278,
+   "rounds": 588532,
+   "examples": 1998718,
+   "steps": 73566,
+   "loss": 0.22658,
+   "loss_of_repeating_the_last_vector": 0.4095,
+   "likeness_to_the_real_vector": 0.6758
+  },
+  {
+   "answers": 279,
+   "rounds": 591208,
+   "examples": 2006515,
+   "steps": 73901,
+   "loss": 0.16372,
+   "loss_of_repeating_the_last_vector": 0.35987,
+   "likeness_to_the_real_vector": 0.7483
+  },
+  {
+   "answers": 280,
+   "rounds": 593104,
+   "examples": 2013435,
+   "steps": 74138,
+   "loss": 0.14387,
+   "loss_of_repeating_the_last_vector": 0.38564,
+   "likeness_to_the_real_vector": 0.7825
+  },
+  {
+   "answers": 281,
+   "rounds": 595151,
+   "examples": 2021393,
+   "steps": 74393,
+   "loss": 0.14938,
+   "loss_of_repeating_the_last_vector": 0.39273,
+   "likeness_to_the_real_vector": 0.7769
+  },
+  {
+   "answers": 282,
+   "rounds": 597835,
+   "examples": 2029867,
+   "steps": 74729,
+   "loss": 0.11794,
+   "loss_of_repeating_the_last_vector": 0.33417,
+   "likeness_to_the_real_vector": 0.8134
+  },
+  {
+   "answers": 283,
+   "rounds": 598730,
+   "examples": 2031697,
+   "steps": 74841,
+   "loss": 0.22075,
+   "loss_of_repeating_the_last_vector": 0.426,
+   "likeness_to_the_real_vector": 0.6952
+  },
+  {
+   "answers": 284,
+   "rounds": 601820,
+   "examples": 2041714,
+   "steps": 75227,
+   "loss": 0.12386,
+   "loss_of_repeating_the_last_vector": 0.34907,
+   "likeness_to_the_real_vector": 0.8048
+  },
+  {
+   "answers": 285,
+   "rounds": 606403,
+   "examples": 2054895,
+   "steps": 75800,
+   "loss": 0.12059,
+   "loss_of_repeating_the_last_vector": 0.35784,
+   "likeness_to_the_real_vector": 0.8204
+  },
+  {
+   "answers": 286,
+   "rounds": 607243,
+   "examples": 2057053,
+   "steps": 75905,
+   "loss": 0.20469,
+   "loss_of_repeating_the_last_vector": 0.40545,
+   "likeness_to_the_real_vector": 0.7155
+  },
+  {
+   "answers": 287,
+   "rounds": 612363,
+   "examples": 2073424,
+   "steps": 76545,
+   "loss": 0.12108,
+   "loss_of_repeating_the_last_vector": 0.37164,
+   "likeness_to_the_real_vector": 0.8119
+  },
+  {
+   "answers": 288,
+   "rounds": 613208,
+   "examples": 2075373,
+   "steps": 76651,
+   "loss": 0.23094,
+   "loss_of_repeating_the_last_vector": 0.43449,
+   "likeness_to_the_real_vector": 0.6901
+  },
+  {
+   "answers": 289,
+   "rounds": 613644,
+   "examples": 2076377,
+   "steps": 76705,
+   "loss": 0.20178,
+   "loss_of_repeating_the_last_vector": 0.39993,
+   "likeness_to_the_real_vector": 0.712
+  },
+  {
+   "answers": 290,
+   "rounds": 616302,
+   "examples": 2085297,
+   "steps": 77037,
+   "loss": 0.1332,
+   "loss_of_repeating_the_last_vector": 0.38174,
+   "likeness_to_the_real_vector": 0.8013
+  },
+  {
+   "answers": 291,
+   "rounds": 616848,
+   "examples": 2087846,
+   "steps": 77106,
+   "loss": 0.13695,
+   "loss_of_repeating_the_last_vector": 0.40193,
+   "likeness_to_the_real_vector": 0.7944
+  },
+  {
+   "answers": 292,
+   "rounds": 619052,
+   "examples": 2104220,
+   "steps": 77381,
+   "loss": 0.12991,
+   "loss_of_repeating_the_last_vector": 0.34996,
+   "likeness_to_the_real_vector": 0.7949
+  },
+  {
+   "answers": 293,
+   "rounds": 623177,
+   "examples": 2118819,
+   "steps": 77897,
+   "loss": 0.10646,
+   "loss_of_repeating_the_last_vector": 0.33134,
+   "likeness_to_the_real_vector": 0.8188
+  },
+  {
+   "answers": 294,
+   "rounds": 624026,
+   "examples": 2120608,
+   "steps": 78003,
+   "loss": 0.24311,
+   "loss_of_repeating_the_last_vector": 0.45613,
+   "likeness_to_the_real_vector": 0.6756
+  },
+  {
+   "answers": 295,
+   "rounds": 625442,
+   "examples": 2126171,
+   "steps": 78180,
+   "loss": 0.13656,
+   "loss_of_repeating_the_last_vector": 0.38893,
+   "likeness_to_the_real_vector": 0.7977
+  },
+  {
+   "answers": 296,
+   "rounds": 626712,
+   "examples": 2129130,
+   "steps": 78339,
+   "loss": 0.21882,
+   "loss_of_repeating_the_last_vector": 0.42911,
+   "likeness_to_the_real_vector": 0.7069
+  },
+  {
+   "answers": 297,
+   "rounds": 627622,
+   "examples": 2131046,
+   "steps": 78452,
+   "loss": 0.24634,
+   "loss_of_repeating_the_last_vector": 0.46554,
+   "likeness_to_the_real_vector": 0.6805
+  },
+  {
+   "answers": 298,
+   "rounds": 629544,
+   "examples": 2137167,
+   "steps": 78693,
+   "loss": 0.13944,
+   "loss_of_repeating_the_last_vector": 0.36526,
+   "likeness_to_the_real_vector": 0.7936
+  },
+  {
+   "answers": 299,
+   "rounds": 632009,
+   "examples": 2145616,
+   "steps": 79001,
+   "loss": 0.1334,
+   "loss_of_repeating_the_last_vector": 0.3745,
+   "likeness_to_the_real_vector": 0.7955
+  },
+  {
+   "answers": 300,
+   "rounds": 637685,
+   "examples": 2161990,
+   "steps": 79710,
+   "loss": 0.10723,
+   "loss_of_repeating_the_last_vector": 0.3494,
+   "likeness_to_the_real_vector": 0.8307
+  },
+  {
+   "answers": 301,
+   "rounds": 643343,
+   "examples": 2178363,
+   "steps": 80417,
+   "loss": 0.11868,
+   "loss_of_repeating_the_last_vector": 0.36718,
+   "likeness_to_the_real_vector": 0.8188
+  },
+  {
+   "answers": 302,
+   "rounds": 644594,
+   "examples": 2181278,
+   "steps": 80574,
+   "loss": 0.20798,
+   "loss_of_repeating_the_last_vector": 0.39618,
+   "likeness_to_the_real_vector": 0.6957
+  },
+  {
+   "answers": 303,
+   "rounds": 650026,
+   "examples": 2197648,
+   "steps": 81253,
+   "loss": 0.12899,
+   "loss_of_repeating_the_last_vector": 0.39014,
+   "likeness_to_the_real_vector": 0.808
+  },
+  {
+   "answers": 304,
+   "rounds": 650721,
+   "examples": 2200419,
+   "steps": 81340,
+   "loss": 0.13165,
+   "loss_of_repeating_the_last_vector": 0.36337,
+   "likeness_to_the_real_vector": 0.7964
+  },
+  {
+   "answers": 305,
+   "rounds": 652832,
+   "examples": 2208690,
+   "steps": 81604,
+   "loss": 0.1396,
+   "loss_of_repeating_the_last_vector": 0.40446,
+   "likeness_to_the_real_vector": 0.7908
+  },
+  {
+   "answers": 306,
+   "rounds": 653521,
+   "examples": 2211842,
+   "steps": 81690,
+   "loss": 0.14392,
+   "loss_of_repeating_the_last_vector": 0.38055,
+   "likeness_to_the_real_vector": 0.7734
+  },
+  {
+   "answers": 307,
+   "rounds": 655147,
+   "examples": 2218056,
+   "steps": 81893,
+   "loss": 0.16206,
+   "loss_of_repeating_the_last_vector": 0.40801,
+   "likeness_to_the_real_vector": 0.7717
+  },
+  {
+   "answers": 308,
+   "rounds": 658150,
+   "examples": 2227984,
+   "steps": 82268,
+   "loss": 0.12367,
+   "loss_of_repeating_the_last_vector": 0.3554,
+   "likeness_to_the_real_vector": 0.815
+  },
+  {
+   "answers": 309,
+   "rounds": 659611,
+   "examples": 2233712,
+   "steps": 82451,
+   "loss": 0.18746,
+   "loss_of_repeating_the_last_vector": 0.3828,
+   "likeness_to_the_real_vector": 0.7105
+  },
+  {
+   "answers": 310,
+   "rounds": 662775,
+   "examples": 2243700,
+   "steps": 82846,
+   "loss": 0.10563,
+   "loss_of_repeating_the_last_vector": 0.33195,
+   "likeness_to_the_real_vector": 0.8372
+  },
+  {
+   "answers": 311,
+   "rounds": 665607,
+   "examples": 2253515,
+   "steps": 83200,
+   "loss": 0.12712,
+   "loss_of_repeating_the_last_vector": 0.3627,
+   "likeness_to_the_real_vector": 0.7969
+  },
+  {
+   "answers": 312,
+   "rounds": 668440,
+   "examples": 2263033,
+   "steps": 83555,
+   "loss": 0.10805,
+   "loss_of_repeating_the_last_vector": 0.34228,
+   "likeness_to_the_real_vector": 0.8284
+  },
+  {
+   "answers": 313,
+   "rounds": 669622,
+   "examples": 2268440,
+   "steps": 83702,
+   "loss": 0.12446,
+   "loss_of_repeating_the_last_vector": 0.36088,
+   "likeness_to_the_real_vector": 0.805
+  },
+  {
+   "answers": 314,
+   "rounds": 671865,
+   "examples": 2277185,
+   "steps": 83983,
+   "loss": 0.12965,
+   "loss_of_repeating_the_last_vector": 0.3896,
+   "likeness_to_the_real_vector": 0.7982
+  },
+  {
+   "answers": 315,
+   "rounds": 673057,
+   "examples": 2280091,
+   "steps": 84132,
+   "loss": 0.23316,
+   "loss_of_repeating_the_last_vector": 0.42924,
+   "likeness_to_the_real_vector": 0.6778
+  },
+  {
+   "answers": 316,
+   "rounds": 674295,
+   "examples": 2282819,
+   "steps": 84286,
+   "loss": 0.22862,
+   "loss_of_repeating_the_last_vector": 0.44764,
+   "likeness_to_the_real_vector": 0.6991
+  },
+  {
+   "answers": 317,
+   "rounds": 677001,
+   "examples": 2291936,
+   "steps": 84625,
+   "loss": 0.12339,
+   "loss_of_repeating_the_last_vector": 0.36942,
+   "likeness_to_the_real_vector": 0.8148
+  },
+  {
+   "answers": 318,
+   "rounds": 679149,
+   "examples": 2299029,
+   "steps": 84893,
+   "loss": 0.14007,
+   "loss_of_repeating_the_last_vector": 0.37769,
+   "likeness_to_the_real_vector": 0.7947
+  },
+  {
+   "answers": 319,
+   "rounds": 679644,
+   "examples": 2300294,
+   "steps": 84955,
+   "loss": 0.20197,
+   "loss_of_repeating_the_last_vector": 0.40313,
+   "likeness_to_the_real_vector": 0.7083
+  },
+  {
+   "answers": 320,
+   "rounds": 681988,
+   "examples": 2316667,
+   "steps": 85248,
+   "loss": 0.08736,
+   "loss_of_repeating_the_last_vector": 0.34704,
+   "likeness_to_the_real_vector": 0.8552
+  },
+  {
+   "answers": 321,
+   "rounds": 683221,
+   "examples": 2321868,
+   "steps": 85402,
+   "loss": 0.11629,
+   "loss_of_repeating_the_last_vector": 0.35953,
+   "likeness_to_the_real_vector": 0.812
+  },
+  {
+   "answers": 322,
+   "rounds": 684122,
+   "examples": 2323881,
+   "steps": 85515,
+   "loss": 0.20792,
+   "loss_of_repeating_the_last_vector": 0.40202,
+   "likeness_to_the_real_vector": 0.7
+  },
+  {
+   "answers": 323,
+   "rounds": 686444,
+   "examples": 2340254,
+   "steps": 85805,
+   "loss": 0.13529,
+   "loss_of_repeating_the_last_vector": 0.42554,
+   "likeness_to_the_real_vector": 0.7955
+  },
+  {
+   "answers": 324,
+   "rounds": 687406,
+   "examples": 2343643,
+   "steps": 85925,
+   "loss": 0.13996,
+   "loss_of_repeating_the_last_vector": 0.36932,
+   "likeness_to_the_real_vector": 0.79
+  },
+  {
+   "answers": 325,
+   "rounds": 688500,
+   "examples": 2348029,
+   "steps": 86062,
+   "loss": 0.1251,
+   "loss_of_repeating_the_last_vector": 0.36525,
+   "likeness_to_the_real_vector": 0.8005
+  },
+  {
+   "answers": 326,
+   "rounds": 694219,
+   "examples": 2364400,
+   "steps": 86777,
+   "loss": 0.12862,
+   "loss_of_repeating_the_last_vector": 0.37598,
+   "likeness_to_the_real_vector": 0.8124
+  },
+  {
+   "answers": 327,
+   "rounds": 699835,
+   "examples": 2380772,
+   "steps": 87479,
+   "loss": 0.1299,
+   "loss_of_repeating_the_last_vector": 0.37168,
+   "likeness_to_the_real_vector": 0.8084
+  },
+  {
+   "answers": 328,
+   "rounds": 700348,
+   "examples": 2382623,
+   "steps": 87543,
+   "loss": 0.16519,
+   "loss_of_repeating_the_last_vector": 0.37401,
+   "likeness_to_the_real_vector": 0.7436
+  },
+  {
+   "answers": 329,
+   "rounds": 701167,
+   "examples": 2386406,
+   "steps": 87645,
+   "loss": 0.13489,
+   "loss_of_repeating_the_last_vector": 0.37539,
+   "likeness_to_the_real_vector": 0.7868
+  },
+  {
+   "answers": 330,
+   "rounds": 703934,
+   "examples": 2396957,
+   "steps": 87991,
+   "loss": 0.12098,
+   "loss_of_repeating_the_last_vector": 0.37539,
+   "likeness_to_the_real_vector": 0.8139
+  },
+  {
+   "answers": 331,
+   "rounds": 704818,
+   "examples": 2399533,
+   "steps": 88102,
+   "loss": 0.20021,
+   "loss_of_repeating_the_last_vector": 0.42074,
+   "likeness_to_the_real_vector": 0.715
+  },
+  {
+   "answers": 332,
+   "rounds": 705118,
+   "examples": 2400386,
+   "steps": 88139,
+   "loss": 0.22522,
+   "loss_of_repeating_the_last_vector": 0.41601,
+   "likeness_to_the_real_vector": 0.6757
+  },
+  {
+   "answers": 333,
+   "rounds": 706247,
+   "examples": 2402882,
+   "steps": 88280,
+   "loss": 0.19844,
+   "loss_of_repeating_the_last_vector": 0.38946,
+   "likeness_to_the_real_vector": 0.718
+  },
+  {
+   "answers": 334,
+   "rounds": 707088,
+   "examples": 2404822,
+   "steps": 88386,
+   "loss": 0.19393,
+   "loss_of_repeating_the_last_vector": 0.39817,
+   "likeness_to_the_real_vector": 0.7187
+  },
+  {
+   "answers": 335,
+   "rounds": 707688,
+   "examples": 2405995,
+   "steps": 88461,
+   "loss": 0.24444,
+   "loss_of_repeating_the_last_vector": 0.45095,
+   "likeness_to_the_real_vector": 0.6793
+  },
+  {
+   "answers": 336,
+   "rounds": 709016,
+   "examples": 2410802,
+   "steps": 88627,
+   "loss": 0.13487,
+   "loss_of_repeating_the_last_vector": 0.37515,
+   "likeness_to_the_real_vector": 0.8026
+  },
+  {
+   "answers": 337,
+   "rounds": 711480,
+   "examples": 2418530,
+   "steps": 88935,
+   "loss": 0.19219,
+   "loss_of_repeating_the_last_vector": 0.39826,
+   "likeness_to_the_real_vector": 0.7171
+  },
+  {
+   "answers": 338,
+   "rounds": 712007,
+   "examples": 2419916,
+   "steps": 89000,
+   "loss": 0.19758,
+   "loss_of_repeating_the_last_vector": 0.37657,
+   "likeness_to_the_real_vector": 0.6967
+  },
+  {
+   "answers": 339,
+   "rounds": 712975,
+   "examples": 2424225,
+   "steps": 89121,
+   "loss": 0.12777,
+   "loss_of_repeating_the_last_vector": 0.38083,
+   "likeness_to_the_real_vector": 0.8053
+  },
+  {
+   "answers": 340,
+   "rounds": 713230,
+   "examples": 2424808,
+   "steps": 89153,
+   "loss": 0.20462,
+   "loss_of_repeating_the_last_vector": 0.38008,
+   "likeness_to_the_real_vector": 0.6932
+  },
+  {
+   "answers": 341,
+   "rounds": 713959,
+   "examples": 2426389,
+   "steps": 89244,
+   "loss": 0.2086,
+   "loss_of_repeating_the_last_vector": 0.40734,
+   "likeness_to_the_real_vector": 0.7163
+  },
+  {
+   "answers": 342,
+   "rounds": 715892,
+   "examples": 2433790,
+   "steps": 89486,
+   "loss": 0.11494,
+   "loss_of_repeating_the_last_vector": 0.3621,
+   "likeness_to_the_real_vector": 0.816
+  },
+  {
+   "answers": 343,
+   "rounds": 716726,
+   "examples": 2435732,
+   "steps": 89590,
+   "loss": 0.19266,
+   "loss_of_repeating_the_last_vector": 0.37959,
+   "likeness_to_the_real_vector": 0.7085
+  },
+  {
+   "answers": 344,
+   "rounds": 717278,
+   "examples": 2437203,
+   "steps": 89659,
+   "loss": 0.20836,
+   "loss_of_repeating_the_last_vector": 0.40637,
+   "likeness_to_the_real_vector": 0.6926
+  },
+  {
+   "answers": 345,
+   "rounds": 718583,
+   "examples": 2443014,
+   "steps": 89822,
+   "loss": 0.15918,
+   "loss_of_repeating_the_last_vector": 0.3864,
+   "likeness_to_the_real_vector": 0.7587
+  },
+  {
+   "answers": 346,
+   "rounds": 719813,
+   "examples": 2448719,
+   "steps": 89976,
+   "loss": 0.12723,
+   "loss_of_repeating_the_last_vector": 0.38303,
+   "likeness_to_the_real_vector": 0.8033
+  },
+  {
+   "answers": 347,
+   "rounds": 721202,
+   "examples": 2454976,
+   "steps": 90150,
+   "loss": 0.1438,
+   "loss_of_repeating_the_last_vector": 0.38673,
+   "likeness_to_the_real_vector": 0.7791
+  },
+  {
+   "answers": 348,
+   "rounds": 722648,
+   "examples": 2461377,
+   "steps": 90331,
+   "loss": 0.12439,
+   "loss_of_repeating_the_last_vector": 0.40427,
+   "likeness_to_the_real_vector": 0.8135
+  },
+  {
+   "answers": 349,
+   "rounds": 725376,
+   "examples": 2471084,
+   "steps": 90672,
+   "loss": 0.13108,
+   "loss_of_repeating_the_last_vector": 0.37594,
+   "likeness_to_the_real_vector": 0.8013
+  },
+  {
+   "answers": 350,
+   "rounds": 727728,
+   "examples": 2479227,
+   "steps": 90966,
+   "loss": 0.11919,
+   "loss_of_repeating_the_last_vector": 0.3503,
+   "likeness_to_the_real_vector": 0.8159
+  },
+  {
+   "answers": 351,
+   "rounds": 730267,
+   "examples": 2489645,
+   "steps": 91283,
+   "loss": 0.13417,
+   "loss_of_repeating_the_last_vector": 0.39327,
+   "likeness_to_the_real_vector": 0.7925
+  },
+  {
+   "answers": 352,
+   "rounds": 732916,
+   "examples": 2499100,
+   "steps": 91614,
+   "loss": 0.1248,
+   "loss_of_repeating_the_last_vector": 0.36912,
+   "likeness_to_the_real_vector": 0.8087
+  },
+  {
+   "answers": 353,
+   "rounds": 736863,
+   "examples": 2512706,
+   "steps": 92107,
+   "loss": 0.12268,
+   "loss_of_repeating_the_last_vector": 0.3721,
+   "likeness_to_the_real_vector": 0.8057
+  },
+  {
+   "answers": 354,
+   "rounds": 737795,
+   "examples": 2516112,
+   "steps": 92224,
+   "loss": 0.14608,
+   "loss_of_repeating_the_last_vector": 0.37829,
+   "likeness_to_the_real_vector": 0.7802
+  },
+  {
+   "answers": 355,
+   "rounds": 739769,
+   "examples": 2522145,
+   "steps": 92471,
+   "loss": 0.1211,
+   "loss_of_repeating_the_last_vector": 0.3511,
+   "likeness_to_the_real_vector": 0.8201
+  },
+  {
+   "answers": 356,
+   "rounds": 741059,
+   "examples": 2525382,
+   "steps": 92632,
+   "loss": 0.21066,
+   "loss_of_repeating_the_last_vector": 0.42115,
+   "likeness_to_the_real_vector": 0.7064
+  },
+  {
+   "answers": 357,
+   "rounds": 741842,
+   "examples": 2527239,
+   "steps": 92730,
+   "loss": 0.23611,
+   "loss_of_repeating_the_last_vector": 0.45306,
+   "likeness_to_the_real_vector": 0.687
+  },
+  {
+   "answers": 358,
+   "rounds": 746525,
+   "examples": 2543609,
+   "steps": 93315,
+   "loss": 0.11619,
+   "loss_of_repeating_the_last_vector": 0.37596,
+   "likeness_to_the_real_vector": 0.8208
+  },
+  {
+   "answers": 359,
+   "rounds": 747824,
+   "examples": 2549158,
+   "steps": 93478,
+   "loss": 0.12498,
+   "loss_of_repeating_the_last_vector": 0.3735,
+   "likeness_to_the_real_vector": 0.8106
+  },
+  {
+   "answers": 360,
+   "rounds": 749175,
+   "examples": 2555095,
+   "steps": 93646,
+   "loss": 0.11554,
+   "loss_of_repeating_the_last_vector": 0.3735,
+   "likeness_to_the_real_vector": 0.8182
+  },
+  {
+   "answers": 361,
+   "rounds": 749629,
+   "examples": 2556144,
+   "steps": 93703,
+   "loss": 0.19208,
+   "loss_of_repeating_the_last_vector": 0.36674,
+   "likeness_to_the_real_vector": 0.7074
+  },
+  {
+   "answers": 362,
+   "rounds": 753703,
+   "examples": 2569473,
+   "steps": 94212,
+   "loss": 0.12587,
+   "loss_of_repeating_the_last_vector": 0.38172,
+   "likeness_to_the_real_vector": 0.8097
+  },
+  {
+   "answers": 363,
+   "rounds": 758458,
+   "examples": 2585842,
+   "steps": 94807,
+   "loss": 0.11832,
+   "loss_of_repeating_the_last_vector": 0.37252,
+   "likeness_to_the_real_vector": 0.8181
+  },
+  {
+   "answers": 364,
+   "rounds": 759374,
+   "examples": 2590081,
+   "steps": 94921,
+   "loss": 0.1443,
+   "loss_of_repeating_the_last_vector": 0.39626,
+   "likeness_to_the_real_vector": 0.7862
+  },
+  {
+   "answers": 365,
+   "rounds": 760141,
+   "examples": 2593568,
+   "steps": 95017,
+   "loss": 0.14644,
+   "loss_of_repeating_the_last_vector": 0.41126,
+   "likeness_to_the_real_vector": 0.7841
+  },
+  {
+   "answers": 366,
+   "rounds": 761360,
+   "examples": 2596276,
+   "steps": 95170,
+   "loss": 0.212,
+   "loss_of_repeating_the_last_vector": 0.41794,
+   "likeness_to_the_real_vector": 0.7033
+  }
+ ],
+ "restart_after_the_break": {
+  "answers": 12,
+  "rounds": 31201,
+  "all": {
+   "rounds": 31201,
+   "old_rest": 0.573,
+   "new_rest": 0.632,
+   "real": 2.138,
+   "none": 0.595,
+   "none_shift": 0.386,
+   "last": 0.438,
+   "stale": 0.422,
+   "mean": 0.359,
+   "only_nearest": 1.88,
+   "all_but_nearest": 1.279,
+   "noisy25": 2.113,
+   "noisy50": 2.042,
+   "noisy100": 1.796,
+   "noisy200": 1.104,
+   "predicted": 1.349,
+   "reanchor": 1.168,
+   "reanchor_noisy100": 0.935,
+   "reanchor_predicted": 0.643,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.303,
+     "from_the_last_right_token": 1.168,
+     "the_better_of_the_two": 1.906,
+     "the_last_right_token_gets_the_break_right": 0.363
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.155,
+     "from_the_last_right_token": 0.935,
+     "the_better_of_the_two": 1.645,
+     "the_last_right_token_gets_the_break_right": 0.318
+    },
+    "predicted": {
+     "from_the_second_choice": 0.969,
+     "from_the_last_right_token": 0.643,
+     "the_better_of_the_two": 1.295,
+     "the_last_right_token_gets_the_break_right": 0.246
+    }
+   }
+  },
+  "1 missing": {
+   "rounds": 9699,
+   "old_rest": 0.56,
+   "new_rest": 0.796,
+   "real": 1.488,
+   "none": 0.764,
+   "none_shift": 0.636,
+   "last": 0.704,
+   "stale": 0.705,
+   "mean": 0.394,
+   "only_nearest": 1.493,
+   "all_but_nearest": 0.761,
+   "noisy25": 1.475,
+   "noisy50": 1.422,
+   "noisy100": 1.276,
+   "noisy200": 0.957,
+   "predicted": 1.139,
+   "reanchor": 0.013,
+   "reanchor_noisy100": 0.013,
+   "reanchor_predicted": 0.014,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.073,
+     "from_the_last_right_token": 0.013,
+     "the_better_of_the_two": 1.08,
+     "the_last_right_token_gets_the_break_right": 0.006
+    },
+    "noisy100": {
+     "from_the_second_choice": 0.972,
+     "from_the_last_right_token": 0.013,
+     "the_better_of_the_two": 0.979,
+     "the_last_right_token_gets_the_break_right": 0.006
+    },
+    "predicted": {
+     "from_the_second_choice": 0.905,
+     "from_the_last_right_token": 0.014,
+     "the_better_of_the_two": 0.913,
+     "the_last_right_token_gets_the_break_right": 0.006
+    }
+   }
+  },
+  "2 missing": {
+   "rounds": 7430,
+   "old_rest": 0.484,
+   "new_rest": 0.683,
+   "real": 1.825,
+   "none": 0.597,
+   "none_shift": 0.357,
+   "last": 0.421,
+   "stale": 0.404,
+   "mean": 0.342,
+   "only_nearest": 1.742,
+   "all_but_nearest": 1.049,
+   "noisy25": 1.809,
+   "noisy50": 1.737,
+   "noisy100": 1.555,
+   "noisy200": 1.01,
+   "predicted": 1.238,
+   "reanchor": 0.997,
+   "reanchor_noisy100": 0.776,
+   "reanchor_predicted": 0.634,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.099,
+     "from_the_last_right_token": 0.997,
+     "the_better_of_the_two": 1.603,
+     "the_last_right_token_gets_the_break_right": 0.41
+    },
+    "noisy100": {
+     "from_the_second_choice": 0.992,
+     "from_the_last_right_token": 0.776,
+     "the_better_of_the_two": 1.37,
+     "the_last_right_token_gets_the_break_right": 0.342
+    },
+    "predicted": {
+     "from_the_second_choice": 0.859,
+     "from_the_last_right_token": 0.634,
+     "the_better_of_the_two": 1.184,
+     "the_last_right_token_gets_the_break_right": 0.285
+    }
+   }
+  },
+  "3-4 missing": {
+   "rounds": 7771,
+   "old_rest": 0.588,
+   "new_rest": 0.576,
+   "real": 2.354,
+   "none": 0.516,
+   "none_shift": 0.241,
+   "last": 0.279,
+   "stale": 0.253,
+   "mean": 0.335,
+   "only_nearest": 2.071,
+   "all_but_nearest": 1.391,
+   "noisy25": 2.322,
+   "noisy50": 2.247,
+   "noisy100": 1.958,
+   "noisy200": 1.148,
+   "predicted": 1.441,
+   "reanchor": 1.584,
+   "reanchor_noisy100": 1.27,
+   "reanchor_predicted": 0.945,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.309,
+     "from_the_last_right_token": 1.584,
+     "the_better_of_the_two": 2.146,
+     "the_last_right_token_gets_the_break_right": 0.526
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.139,
+     "from_the_last_right_token": 1.27,
+     "the_better_of_the_two": 1.834,
+     "the_last_right_token_gets_the_break_right": 0.462
+    },
+    "predicted": {
+     "from_the_second_choice": 0.955,
+     "from_the_last_right_token": 0.945,
+     "the_better_of_the_two": 1.449,
+     "the_last_right_token_gets_the_break_right": 0.361
+    }
+   }
+  },
+  "5 or more missing": {
+   "rounds": 6301,
+   "old_rest": 0.68,
+   "new_rest": 0.391,
+   "real": 3.243,
+   "none": 0.432,
+   "none_shift": 0.214,
+   "last": 0.245,
+   "stale": 0.217,
+   "mean": 0.355,
+   "only_nearest": 2.4,
+   "all_but_nearest": 2.208,
+   "noisy25": 3.197,
+   "noisy50": 3.104,
+   "noisy100": 2.68,
+   "noisy200": 1.388,
+   "predicted": 1.686,
+   "reanchor": 2.636,
+   "reanchor_noisy100": 2.129,
+   "reanchor_predicted": 1.251,
+   "from_the_break_on": {
+    "real": {
+     "from_the_second_choice": 1.891,
+     "from_the_last_right_token": 2.636,
+     "the_better_of_the_two": 3.237,
+     "the_last_right_token_gets_the_break_right": 0.655
+    },
+    "noisy100": {
+     "from_the_second_choice": 1.647,
+     "from_the_last_right_token": 2.129,
+     "the_better_of_the_two": 2.761,
+     "the_last_right_token_gets_the_break_right": 0.595
+    },
+    "predicted": {
+     "from_the_second_choice": 1.216,
+     "from_the_last_right_token": 1.251,
+     "the_better_of_the_two": 1.824,
+     "the_last_right_token_gets_the_break_right": 0.43
+    }
+   }
+  },
+  "second_choice_right": 0.368,
+  "right_token_is_the_drafters": {
+   "second_choice": 0.392,
+   "third_choice": 0.163,
+   "fourth_choice": 0.091,
+   "fifth_to_tenth": 0.196
+  }
+ },
+ "gpu_memory_peak_gb": 12.69
+}

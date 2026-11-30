@@ -1,0 +1,1849 @@
+{
+ "variants": {
+  "plain-ce": {
+   "loss": "ce",
+   "mix": 0.0,
+   "tokens": "all",
+   "states": 1,
+   "plain": 1,
+   "width": 256,
+   "layers": 2,
+   "kl": 0.0,
+   "lr": 0.001,
+   "editor_parameters": 3024384
+  },
+  "ce": {
+   "loss": "ce",
+   "mix": 0.0,
+   "tokens": "all",
+   "states": 1,
+   "plain": 0,
+   "width": 256,
+   "layers": 2,
+   "kl": 0.0,
+   "lr": 0.001,
+   "editor_parameters": 3036928
+  },
+  "ce-mix": {
+   "loss": "ce",
+   "mix": 0.5,
+   "tokens": "all",
+   "states": 1,
+   "plain": 0,
+   "width": 256,
+   "layers": 2,
+   "kl": 0.0,
+   "lr": 0.001,
+   "editor_parameters": 3036928
+  },
+  "tv": {
+   "loss": "tv",
+   "mix": 0.0,
+   "tokens": "all",
+   "states": 1,
+   "plain": 0,
+   "width": 256,
+   "layers": 2,
+   "kl": 0.0,
+   "lr": 0.001,
+   "editor_parameters": 3036928
+  },
+  "eal": {
+   "loss": "eal",
+   "mix": 0.0,
+   "tokens": "all",
+   "states": 1,
+   "plain": 0,
+   "width": 256,
+   "layers": 2,
+   "kl": 0.0,
+   "lr": 0.001,
+   "editor_parameters": 3036928
+  }
+ },
+ "training_sequences": 19857,
+ "validation_sequences": 300,
+ "total_steps": 12000,
+ "validation": [
+  {
+   "rounds": 7194,
+   "tokens_per_round_first_draft": 6.569085348901862,
+   "editors": {
+    "plain-ce": {
+     "gain_no_margin": -0.09424859283084341,
+     "best_margin": 6.0,
+     "gain_best_margin": -0.00014812306910994,
+     "gain_if_first_kept_as_backup": 0.029688095137331283,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.09424859283084341,
+       "edited_better": 0.0950792326939116,
+       "edited_worse": 0.26160689463441755,
+       "drafts_changed": 0.8527939949958299,
+       "tokens_gained_per_round": 0.1950236308034473,
+       "tokens_lost_per_round": 0.8141506811231581
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.062084726395530865,
+       "edited_better": 0.06950236308034473,
+       "edited_worse": 0.18306922435362802,
+       "drafts_changed": 0.8066444259104809,
+       "tokens_gained_per_round": 0.1437308868501529,
+       "tokens_lost_per_round": 0.5515707534056158
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.043569342756781926,
+       "edited_better": 0.04628857381150959,
+       "edited_worse": 0.12955240478176258,
+       "drafts_changed": 0.7395051431748679,
+       "tokens_gained_per_round": 0.09591326105087573,
+       "tokens_lost_per_round": 0.38212399221573534
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.02829150620000842,
+       "edited_better": 0.03099805393383375,
+       "edited_worse": 0.0856269113149847,
+       "drafts_changed": 0.6408117876007784,
+       "tokens_gained_per_round": 0.06533222129552405,
+       "tokens_lost_per_round": 0.2511815401723659
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.019785009945406107,
+       "edited_better": 0.020294690019460663,
+       "edited_worse": 0.05629691409507923,
+       "drafts_changed": 0.5201556852932999,
+       "tokens_gained_per_round": 0.04267445093133167,
+       "tokens_lost_per_round": 0.17264386989157632
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.006496254602395335,
+       "edited_better": 0.010703363914373088,
+       "edited_worse": 0.02279677509035307,
+       "drafts_changed": 0.28440366972477066,
+       "tokens_gained_per_round": 0.023908812899638587,
+       "tokens_lost_per_round": 0.06658326383097025
+      },
+      "4.0": {
+       "gain_edited_replaces_first": -0.0028354987515341046,
+       "edited_better": 0.0037531276063386154,
+       "edited_worse": 0.008340283569641367,
+       "drafts_changed": 0.12371420628301362,
+       "tokens_gained_per_round": 0.011676396997497914,
+       "tokens_lost_per_round": 0.030303030303030304
+      },
+      "6.0": {
+       "gain_edited_replaces_first": -0.00014812306910994,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0008340283569641367,
+       "drafts_changed": 0.01793160967472894,
+       "tokens_gained_per_round": 0.001807061440088963,
+       "tokens_lost_per_round": 0.0027800945232137894
+      }
+     }
+    },
+    "ce": {
+     "gain_no_margin": -0.0519277159422743,
+     "best_margin": 6.0,
+     "gain_best_margin": 0.0,
+     "gain_if_first_kept_as_backup": 0.035295611325066645,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.0519277159422743,
+       "edited_better": 0.11537392271337225,
+       "edited_worse": 0.19613566861273282,
+       "drafts_changed": 0.8552960800667223,
+       "tokens_gained_per_round": 0.23185988323603002,
+       "tokens_lost_per_round": 0.572977481234362
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.02323416141182444,
+       "edited_better": 0.0514317486794551,
+       "edited_worse": 0.09188212399221574,
+       "drafts_changed": 0.6283013622463164,
+       "tokens_gained_per_round": 0.10786766750069503,
+       "tokens_lost_per_round": 0.26049485682513207
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.011151551060137987,
+       "edited_better": 0.02418682235195997,
+       "edited_worse": 0.04475952182374201,
+       "drafts_changed": 0.36224631637475674,
+       "tokens_gained_per_round": 0.05184876285793717,
+       "tokens_lost_per_round": 0.12510425354462051
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.005353590926403973,
+       "edited_better": 0.011120378092855158,
+       "edited_worse": 0.019599666388657216,
+       "drafts_changed": 0.19710870169585765,
+       "tokens_gained_per_round": 0.0211287183764248,
+       "tokens_lost_per_round": 0.05629691409507923
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.0026238943670913173,
+       "edited_better": 0.0052821795941062,
+       "edited_worse": 0.009174311926605505,
+       "drafts_changed": 0.1002224075618571,
+       "tokens_gained_per_round": 0.010842368640533779,
+       "tokens_lost_per_round": 0.02807895468445927
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.000296246138219991,
+       "edited_better": 0.0008340283569641367,
+       "edited_worse": 0.0016680567139282735,
+       "drafts_changed": 0.020016680567139282,
+       "tokens_gained_per_round": 0.0015290519877675841,
+       "tokens_lost_per_round": 0.0034751181540172366
+      },
+      "4.0": {
+       "gain_edited_replaces_first": -2.1160438444245422e-05,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.00027800945232137893,
+       "drafts_changed": 0.003197108701695858,
+       "tokens_gained_per_round": 0.0006950236308034474,
+       "tokens_lost_per_round": 0.0008340283569641367
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.00013900472616068947,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "ce-mix": {
+     "gain_no_margin": 0.0,
+     "best_margin": 1.5,
+     "gain_best_margin": 0.00012696263066569458,
+     "gain_if_first_kept_as_backup": 0.0015658724448770478,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.004309146510981373,
+       "edited_worse": 0.0045871559633027525,
+       "drafts_changed": 0.2571587433972755,
+       "tokens_gained_per_round": 0.01028634973589102,
+       "tokens_lost_per_round": 0.01028634973589102
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.0002750856997757456,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0006950236308034474,
+       "drafts_changed": 0.008062274117319988,
+       "tokens_gained_per_round": 0.0009730330831248262,
+       "tokens_lost_per_round": 0.0027800945232137894
+      },
+      "1.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.0004170141784820684,
+       "tokens_gained_per_round": 0.0008340283569641367,
+       "tokens_lost_per_round": 0.0008340283569641367
+      },
+      "1.5": {
+       "gain_edited_replaces_first": 0.00012696263066569458,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.00013900472616068947,
+       "tokens_gained_per_round": 0.0008340283569641367,
+       "tokens_lost_per_round": 0.0
+      },
+      "2.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "tv": {
+     "gain_no_margin": 0.000592492276439982,
+     "best_margin": 0.5,
+     "gain_best_margin": 0.000888738414659862,
+     "gain_if_first_kept_as_backup": 0.0033645097126413503,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": 0.000592492276439982,
+       "edited_better": 0.009174311926605505,
+       "edited_worse": 0.007506255212677231,
+       "drafts_changed": 0.20892410341951625,
+       "tokens_gained_per_round": 0.022101751459549623,
+       "tokens_lost_per_round": 0.018209619127050318
+      },
+      "0.5": {
+       "gain_edited_replaces_first": 0.000888738414659862,
+       "edited_better": 0.001807061440088963,
+       "edited_worse": 0.0008340283569641367,
+       "drafts_changed": 0.02335279399499583,
+       "tokens_gained_per_round": 0.007228245760355852,
+       "tokens_lost_per_round": 0.0013900472616068947
+      },
+      "1.0": {
+       "gain_edited_replaces_first": 0.0004866900842186439,
+       "edited_better": 0.0006950236308034474,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.007089241034195163,
+       "tokens_gained_per_round": 0.003336113427856547,
+       "tokens_lost_per_round": 0.00013900472616068947
+      },
+      "1.5": {
+       "gain_edited_replaces_first": 0.0003385670151085929,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.004865165415624131,
+       "tokens_gained_per_round": 0.0022240756185710315,
+       "tokens_lost_per_round": 0.0
+      },
+      "2.0": {
+       "gain_edited_replaces_first": 0.0003385670151085929,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.004448151237142063,
+       "tokens_gained_per_round": 0.0022240756185710315,
+       "tokens_lost_per_round": 0.0
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 0.00010580219222133813,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0025020850708924102,
+       "tokens_gained_per_round": 0.0006950236308034474,
+       "tokens_lost_per_round": 0.0
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 0.00010580219222133813,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.001807061440088963,
+       "tokens_gained_per_round": 0.0006950236308034474,
+       "tokens_lost_per_round": 0.0
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0005560189046427579,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "eal": {
+     "gain_no_margin": -0.0024334504210927754,
+     "best_margin": 6.0,
+     "gain_best_margin": -0.0004232087688856856,
+     "gain_if_first_kept_as_backup": 0.000888738414659862,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.0024334504210927754,
+       "edited_better": 0.0011120378092855157,
+       "edited_worse": 0.0061162079510703364,
+       "drafts_changed": 0.036419238254100636,
+       "tokens_gained_per_round": 0.005838198498748957,
+       "tokens_lost_per_round": 0.021823742007228246
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.0021372042828727844,
+       "edited_better": 0.0006950236308034474,
+       "edited_worse": 0.005421184320266889,
+       "drafts_changed": 0.024047817625799276,
+       "tokens_gained_per_round": 0.0034751181540172366,
+       "tokens_lost_per_round": 0.01751459549624687
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.0020948834059841825,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.004309146510981373,
+       "drafts_changed": 0.016541562413122046,
+       "tokens_gained_per_round": 0.0019460661662496525,
+       "tokens_lost_per_round": 0.01570753405615791
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.0012484658682128114,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.003336113427856547,
+       "drafts_changed": 0.01264943008062274,
+       "tokens_gained_per_round": 0.0019460661662496525,
+       "tokens_lost_per_round": 0.010147345009730331
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.0009522197299928203,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.002363080344731721,
+       "drafts_changed": 0.009730330831248262,
+       "tokens_gained_per_round": 0.0016680567139282735,
+       "tokens_lost_per_round": 0.0079232693911593
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.0008464175377713712,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.002085070892410342,
+       "drafts_changed": 0.007506255212677231,
+       "tokens_gained_per_round": 0.001807061440088963,
+       "tokens_lost_per_round": 0.007367250486516541
+      },
+      "4.0": {
+       "gain_edited_replaces_first": -0.0006982944686614312,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.001807061440088963,
+       "drafts_changed": 0.006255212677231026,
+       "tokens_gained_per_round": 0.001807061440088963,
+       "tokens_lost_per_round": 0.006394217403391716
+      },
+      "6.0": {
+       "gain_edited_replaces_first": -0.0004232087688856856,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0013900472616068947,
+       "drafts_changed": 0.0026410897970531,
+       "tokens_gained_per_round": 0.0015290519877675841,
+       "tokens_lost_per_round": 0.004309146510981373
+      }
+     }
+    }
+   },
+   "step": 3000
+  },
+  {
+   "rounds": 7194,
+   "tokens_per_round_first_draft": 6.569085348901862,
+   "editors": {
+    "plain-ce": {
+     "gain_no_margin": -0.05673113546912689,
+     "best_margin": 6.0,
+     "gain_best_margin": 6.348131533284729e-05,
+     "gain_if_first_kept_as_backup": 0.030978881882432585,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.05673113546912689,
+       "edited_better": 0.09285515707534056,
+       "edited_worse": 0.18418126216291353,
+       "drafts_changed": 0.8259660828468168,
+       "tokens_gained_per_round": 0.20350291909924936,
+       "tokens_lost_per_round": 0.5761745899360579
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.031232807143763974,
+       "edited_better": 0.05254378648874062,
+       "edited_worse": 0.10397553516819572,
+       "drafts_changed": 0.725604670558799,
+       "tokens_gained_per_round": 0.11467889908256881,
+       "tokens_lost_per_round": 0.31984987489574646
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.015383638748994843,
+       "edited_better": 0.03127606338615513,
+       "edited_worse": 0.05448985265499027,
+       "drafts_changed": 0.5383653044203502,
+       "tokens_gained_per_round": 0.06894634417570197,
+       "tokens_lost_per_round": 0.17000278009452321
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.009543357738372338,
+       "edited_better": 0.017097581317764805,
+       "edited_worse": 0.028217959410619962,
+       "drafts_changed": 0.3508479288295802,
+       "tokens_gained_per_round": 0.03447317208785099,
+       "tokens_lost_per_round": 0.09716430358632193
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.0038723602353041287,
+       "edited_better": 0.009591326105087573,
+       "edited_worse": 0.013622463163747567,
+       "drafts_changed": 0.1966916875173756,
+       "tokens_gained_per_round": 0.019321656936335835,
+       "tokens_lost_per_round": 0.04475952182374201
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.0017351559524313442,
+       "edited_better": 0.0026410897970531,
+       "edited_worse": 0.004726160689463442,
+       "drafts_changed": 0.05323881011954407,
+       "tokens_gained_per_round": 0.0045871559633027525,
+       "tokens_lost_per_round": 0.015985543508479288
+      },
+      "4.0": {
+       "gain_edited_replaces_first": -0.0004232087688856856,
+       "edited_better": 0.0013900472616068947,
+       "edited_worse": 0.0011120378092855157,
+       "drafts_changed": 0.0132054489852655,
+       "tokens_gained_per_round": 0.0025020850708924102,
+       "tokens_lost_per_round": 0.0052821795941062
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 6.348131533284729e-05,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0012510425354462051,
+       "tokens_gained_per_round": 0.0004170141784820684,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "ce": {
+     "gain_no_margin": -0.03582462228617378,
+     "best_margin": 6.0,
+     "gain_best_margin": 0.0,
+     "gain_if_first_kept_as_backup": 0.03567649921706373,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.03582462228617378,
+       "edited_better": 0.1082846816791771,
+       "edited_worse": 0.1648596052265777,
+       "drafts_changed": 0.8462607728662774,
+       "tokens_gained_per_round": 0.23436196830692244,
+       "tokens_lost_per_round": 0.4696969696969697
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.013098311397012119,
+       "edited_better": 0.04406449819293856,
+       "edited_worse": 0.06616624965248818,
+       "drafts_changed": 0.5339171531832082,
+       "tokens_gained_per_round": 0.10147345009730331,
+       "tokens_lost_per_round": 0.18751737559077009
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.004337889881078305,
+       "edited_better": 0.019738671114817904,
+       "edited_worse": 0.029329997219905476,
+       "drafts_changed": 0.27105921601334443,
+       "tokens_gained_per_round": 0.04851264943008062,
+       "tokens_lost_per_round": 0.07700861829302197
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.002010241652206979,
+       "edited_better": 0.009452321378926884,
+       "edited_worse": 0.012371420628301362,
+       "drafts_changed": 0.138309702529886,
+       "tokens_gained_per_round": 0.022240756185710316,
+       "tokens_lost_per_round": 0.03544620517097581
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.001079182360658515,
+       "edited_better": 0.004309146510981373,
+       "edited_worse": 0.005560189046427579,
+       "drafts_changed": 0.0646371976647206,
+       "tokens_gained_per_round": 0.009730330831248262,
+       "tokens_lost_per_round": 0.016819571865443424
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.0005290109611071347,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0013900472616068947,
+       "drafts_changed": 0.015151515151515152,
+       "tokens_gained_per_round": 0.0006950236308034474,
+       "tokens_lost_per_round": 0.004170141784820684
+      },
+      "4.0": {
+       "gain_edited_replaces_first": -2.1160438444245422e-05,
+       "edited_better": 0.0,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.0034751181540172366,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.00013900472616068947
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "ce-mix": {
+     "gain_no_margin": 0.0002327648228870327,
+     "best_margin": 0.5,
+     "gain_best_margin": 0.0007406153455500331,
+     "gain_if_first_kept_as_backup": 0.008189089677938188,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": 0.0002327648228870327,
+       "edited_better": 0.027661940505977204,
+       "edited_worse": 0.027105921601334446,
+       "drafts_changed": 0.5945232137892689,
+       "tokens_gained_per_round": 0.05379482902418682,
+       "tokens_lost_per_round": 0.052265777036419235
+      },
+      "0.5": {
+       "gain_edited_replaces_first": 0.0007406153455500331,
+       "edited_better": 0.00514317486794551,
+       "edited_worse": 0.0030581039755351682,
+       "drafts_changed": 0.09980539338337503,
+       "tokens_gained_per_round": 0.010425354462051709,
+       "tokens_lost_per_round": 0.005560189046427579
+      },
+      "1.0": {
+       "gain_edited_replaces_first": 0.0006559735917728293,
+       "edited_better": 0.001807061440088963,
+       "edited_worse": 0.00027800945232137893,
+       "drafts_changed": 0.015151515151515152,
+       "tokens_gained_per_round": 0.0045871559633027525,
+       "tokens_lost_per_round": 0.00027800945232137893
+      },
+      "1.5": {
+       "gain_edited_replaces_first": 0.00016928350755418542,
+       "edited_better": 0.0009730330831248262,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.003614122880177926,
+       "tokens_gained_per_round": 0.0012510425354462051,
+       "tokens_lost_per_round": 0.00013900472616068947
+      },
+      "2.0": {
+       "gain_edited_replaces_first": 2.1160438444356444e-05,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.0008340283569641367,
+       "tokens_gained_per_round": 0.00027800945232137893,
+       "tokens_lost_per_round": 0.00013900472616068947
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 4.2320876888490844e-05,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.00013900472616068947,
+       "tokens_gained_per_round": 0.00027800945232137893,
+       "tokens_lost_per_round": 0.0
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "tv": {
+     "gain_no_margin": 0.0005713318379956256,
+     "best_margin": 0.0,
+     "gain_best_margin": 0.0005713318379956256,
+     "gain_if_first_kept_as_backup": 0.003639595412416874,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": 0.0005713318379956256,
+       "edited_better": 0.010703363914373088,
+       "edited_worse": 0.008757297748123435,
+       "drafts_changed": 0.20614400889630247,
+       "tokens_gained_per_round": 0.023908812899638587,
+       "tokens_lost_per_round": 0.02015568529329997
+      },
+      "0.5": {
+       "gain_edited_replaces_first": 0.0004866900842186439,
+       "edited_better": 0.0027800945232137894,
+       "edited_worse": 0.0015290519877675841,
+       "drafts_changed": 0.04809563525159855,
+       "tokens_gained_per_round": 0.00514317486794551,
+       "tokens_lost_per_round": 0.0019460661662496525
+      },
+      "1.0": {
+       "gain_edited_replaces_first": 0.00029624613821988,
+       "edited_better": 0.0015290519877675841,
+       "edited_worse": 0.0009730330831248262,
+       "drafts_changed": 0.014456491520711705,
+       "tokens_gained_per_round": 0.003336113427856547,
+       "tokens_lost_per_round": 0.0013900472616068947
+      },
+      "1.5": {
+       "gain_edited_replaces_first": 0.00019044394599854186,
+       "edited_better": 0.0011120378092855157,
+       "edited_worse": 0.0004170141784820684,
+       "drafts_changed": 0.005977203224909647,
+       "tokens_gained_per_round": 0.002085070892410342,
+       "tokens_lost_per_round": 0.0008340283569641367
+      },
+      "2.0": {
+       "gain_edited_replaces_first": 0.0002750856997757456,
+       "edited_better": 0.0008340283569641367,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0022240756185710315,
+       "tokens_gained_per_round": 0.001807061440088963,
+       "tokens_lost_per_round": 0.0
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 6.348131533284729e-05,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0011120378092855157,
+       "tokens_gained_per_round": 0.0004170141784820684,
+       "tokens_lost_per_round": 0.0
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 4.2320876888490844e-05,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0005560189046427579,
+       "tokens_gained_per_round": 0.00027800945232137893,
+       "tokens_lost_per_round": 0.0
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 4.2320876888490844e-05,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.00013900472616068947,
+       "tokens_gained_per_round": 0.00027800945232137893,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "eal": {
+     "gain_no_margin": -0.0012061449913242095,
+     "best_margin": 4.0,
+     "gain_best_margin": 0.00010580219222133813,
+     "gain_if_first_kept_as_backup": 0.00040204833044144017,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.0012061449913242095,
+       "edited_better": 0.0005560189046427579,
+       "edited_worse": 0.0029190992493744786,
+       "drafts_changed": 0.010008340283569641,
+       "tokens_gained_per_round": 0.0026410897970531,
+       "tokens_lost_per_round": 0.0105643591882124
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.000888738414659973,
+       "edited_better": 0.0005560189046427579,
+       "edited_worse": 0.002363080344731721,
+       "drafts_changed": 0.008479288295802058,
+       "tokens_gained_per_round": 0.0026410897970531,
+       "tokens_lost_per_round": 0.008479288295802058
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.00046552964577428746,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0012510425354462051,
+       "drafts_changed": 0.006255212677231026,
+       "tokens_gained_per_round": 0.0025020850708924102,
+       "tokens_lost_per_round": 0.005560189046427579
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.0003597274535528383,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0011120378092855157,
+       "drafts_changed": 0.00514317486794551,
+       "tokens_gained_per_round": 0.0025020850708924102,
+       "tokens_lost_per_round": 0.004865165415624131
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.00016928350755429644,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0006950236308034474,
+       "drafts_changed": 0.0037531276063386154,
+       "tokens_gained_per_round": 0.0025020850708924102,
+       "tokens_lost_per_round": 0.003614122880177926
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 8.464175377720373e-05,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0005560189046427579,
+       "drafts_changed": 0.0026410897970531,
+       "tokens_gained_per_round": 0.0025020850708924102,
+       "tokens_lost_per_round": 0.0019460661662496525
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 0.00010580219222133813,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0004170141784820684,
+       "drafts_changed": 0.002363080344731721,
+       "tokens_gained_per_round": 0.0025020850708924102,
+       "tokens_lost_per_round": 0.001807061440088963
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.0012510425354462051,
+       "tokens_gained_per_round": 0.0009730330831248262,
+       "tokens_lost_per_round": 0.0009730330831248262
+      }
+     }
+    }
+   },
+   "step": 6000
+  },
+  {
+   "rounds": 7194,
+   "tokens_per_round_first_draft": 6.569085348901862,
+   "editors": {
+    "plain-ce": {
+     "gain_no_margin": -0.04621439756231749,
+     "best_margin": 4.0,
+     "gain_best_margin": 6.348131533284729e-05,
+     "gain_if_first_kept_as_backup": 0.02788945786956698,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.04621439756231749,
+       "edited_better": 0.08479288295802058,
+       "edited_worse": 0.16277453433416736,
+       "drafts_changed": 0.8297192104531554,
+       "tokens_gained_per_round": 0.1832082290797887,
+       "tokens_lost_per_round": 0.4867945510147345
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.0168648694400948,
+       "edited_better": 0.04197942730052822,
+       "edited_worse": 0.07242146232971922,
+       "drafts_changed": 0.6369196552682791,
+       "tokens_gained_per_round": 0.10439254934667778,
+       "tokens_lost_per_round": 0.2151793160967473
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.008146768801049586,
+       "edited_better": 0.018209619127050318,
+       "edited_worse": 0.03363914373088685,
+       "drafts_changed": 0.3680845148735057,
+       "tokens_gained_per_round": 0.04142340839588546,
+       "tokens_lost_per_round": 0.09494022796775091
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.004888061280629685,
+       "edited_better": 0.008340283569641367,
+       "edited_worse": 0.01751459549624687,
+       "drafts_changed": 0.1901584653878232,
+       "tokens_gained_per_round": 0.01834862385321101,
+       "tokens_lost_per_round": 0.05045871559633028
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.001967920775318488,
+       "edited_better": 0.004726160689463442,
+       "edited_worse": 0.008896302474284126,
+       "drafts_changed": 0.10147345009730331,
+       "tokens_gained_per_round": 0.011259382819015847,
+       "tokens_lost_per_round": 0.02418682235195997
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.0004232087688856856,
+       "edited_better": 0.0011120378092855157,
+       "edited_worse": 0.0029190992493744786,
+       "drafts_changed": 0.02543786488740617,
+       "tokens_gained_per_round": 0.0037531276063386154,
+       "tokens_lost_per_round": 0.006533222129552404
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 6.348131533284729e-05,
+       "edited_better": 0.0005560189046427579,
+       "edited_worse": 0.0006950236308034474,
+       "drafts_changed": 0.005838198498748957,
+       "tokens_gained_per_round": 0.0022240756185710315,
+       "tokens_lost_per_round": 0.001807061440088963
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 2.1160438444356444e-05,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.0008340283569641367,
+       "tokens_gained_per_round": 0.00027800945232137893,
+       "tokens_lost_per_round": 0.00013900472616068947
+      }
+     }
+    },
+    "ce": {
+     "gain_no_margin": -0.04907105675229595,
+     "best_margin": 6.0,
+     "gain_best_margin": 0.0,
+     "gain_if_first_kept_as_backup": 0.03772906174615942,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.04907105675229595,
+       "edited_better": 0.11509591326105087,
+       "edited_worse": 0.19947178204058938,
+       "drafts_changed": 0.8646093967194884,
+       "tokens_gained_per_round": 0.24784542674450932,
+       "tokens_lost_per_round": 0.5701973867111482
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.01921367810741037,
+       "edited_better": 0.05323881011954407,
+       "edited_worse": 0.08632193494578816,
+       "drafts_changed": 0.6442869057547956,
+       "tokens_gained_per_round": 0.11857103141506811,
+       "tokens_lost_per_round": 0.24478732276897414
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.010368614837699464,
+       "edited_better": 0.025020850708924104,
+       "edited_worse": 0.04239644147901029,
+       "drafts_changed": 0.4011676396997498,
+       "tokens_gained_per_round": 0.05004170141784821,
+       "tokens_lost_per_round": 0.11815401723658604
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.004612975580854051,
+       "edited_better": 0.012510425354462052,
+       "edited_worse": 0.019182652210175146,
+       "drafts_changed": 0.23324993049763693,
+       "tokens_gained_per_round": 0.02599388379204893,
+       "tokens_lost_per_round": 0.05629691409507923
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.002116043844428428,
+       "edited_better": 0.006811231581873784,
+       "edited_worse": 0.008896302474284126,
+       "drafts_changed": 0.11940505977203225,
+       "tokens_gained_per_round": 0.014456491520711705,
+       "tokens_lost_per_round": 0.02835696413678065
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.000296246138219991,
+       "edited_better": 0.0008340283569641367,
+       "edited_worse": 0.0008340283569641367,
+       "drafts_changed": 0.023491798721156518,
+       "tokens_gained_per_round": 0.0015290519877675841,
+       "tokens_lost_per_round": 0.0034751181540172366
+      },
+      "4.0": {
+       "gain_edited_replaces_first": -4.2320876888601866e-05,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.004031137058659994,
+       "tokens_gained_per_round": 0.00027800945232137893,
+       "tokens_lost_per_round": 0.0005560189046427579
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "ce-mix": {
+     "gain_no_margin": 0.0018832790215412842,
+     "best_margin": 0.5,
+     "gain_best_margin": 0.002518092174869757,
+     "gain_if_first_kept_as_backup": 0.01204028947479796,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": 0.0018832790215412842,
+       "edited_better": 0.04031137058659994,
+       "edited_worse": 0.035585209897136504,
+       "drafts_changed": 0.6708368084514873,
+       "tokens_gained_per_round": 0.0790936891854323,
+       "tokens_lost_per_round": 0.06672226855713094
+      },
+      "0.5": {
+       "gain_edited_replaces_first": 0.002518092174869757,
+       "edited_better": 0.012788434806783431,
+       "edited_worse": 0.008340283569641367,
+       "drafts_changed": 0.23992215735335,
+       "tokens_gained_per_round": 0.030859049207673062,
+       "tokens_lost_per_round": 0.014317486794551014
+      },
+      "1.0": {
+       "gain_edited_replaces_first": 0.0013119471835456586,
+       "edited_better": 0.0045871559633027525,
+       "edited_worse": 0.002085070892410342,
+       "drafts_changed": 0.06978037253266611,
+       "tokens_gained_per_round": 0.012232415902140673,
+       "tokens_lost_per_round": 0.003614122880177926
+      },
+      "1.5": {
+       "gain_edited_replaces_first": 0.0007194549071056766,
+       "edited_better": 0.0025020850708924102,
+       "edited_worse": 0.0006950236308034474,
+       "drafts_changed": 0.027800945232137893,
+       "tokens_gained_per_round": 0.006255212677231026,
+       "tokens_lost_per_round": 0.0015290519877675841
+      },
+      "2.0": {
+       "gain_edited_replaces_first": 0.0002327648228870327,
+       "edited_better": 0.0009730330831248262,
+       "edited_worse": 0.00027800945232137893,
+       "drafts_changed": 0.012788434806783431,
+       "tokens_gained_per_round": 0.0022240756185710315,
+       "tokens_lost_per_round": 0.0006950236308034474
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 4.2320876888490844e-05,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.0030581039755351682,
+       "tokens_gained_per_round": 0.0004170141784820684,
+       "tokens_lost_per_round": 0.00013900472616068947
+      },
+      "4.0": {
+       "gain_edited_replaces_first": -2.1160438444245422e-05,
+       "edited_better": 0.0,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.0008340283569641367,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.00013900472616068947
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.00027800945232137893,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "tv": {
+     "gain_no_margin": 0.001227305429768455,
+     "best_margin": 0.5,
+     "gain_best_margin": 0.001481230691099844,
+     "gain_if_first_kept_as_backup": 0.004993863472851245,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": 0.001227305429768455,
+       "edited_better": 0.01292743953294412,
+       "edited_worse": 0.0105643591882124,
+       "drafts_changed": 0.3031693077564637,
+       "tokens_gained_per_round": 0.032805115373922715,
+       "tokens_lost_per_round": 0.024742841256602723
+      },
+      "0.5": {
+       "gain_edited_replaces_first": 0.001481230691099844,
+       "edited_better": 0.004170141784820684,
+       "edited_worse": 0.0012510425354462051,
+       "drafts_changed": 0.06880733944954129,
+       "tokens_gained_per_round": 0.012371420628301362,
+       "tokens_lost_per_round": 0.0026410897970531
+      },
+      "1.0": {
+       "gain_edited_replaces_first": 0.0009098988531042185,
+       "edited_better": 0.0022240756185710315,
+       "edited_worse": 0.00027800945232137893,
+       "drafts_changed": 0.018209619127050318,
+       "tokens_gained_per_round": 0.006533222129552404,
+       "tokens_lost_per_round": 0.0005560189046427579
+      },
+      "1.5": {
+       "gain_edited_replaces_first": 0.0007406153455500331,
+       "edited_better": 0.0015290519877675841,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.008062274117319988,
+       "tokens_gained_per_round": 0.004865165415624131,
+       "tokens_lost_per_round": 0.0
+      },
+      "2.0": {
+       "gain_edited_replaces_first": 0.0003385670151085929,
+       "edited_better": 0.0009730330831248262,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.006811231581873784,
+       "tokens_gained_per_round": 0.0022240756185710315,
+       "tokens_lost_per_round": 0.0
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 0.00010580219222133813,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.003614122880177926,
+       "tokens_gained_per_round": 0.0006950236308034474,
+       "tokens_lost_per_round": 0.0
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 0.00010580219222133813,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0019460661662496525,
+       "tokens_gained_per_round": 0.0006950236308034474,
+       "tokens_lost_per_round": 0.0
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.00010580219222133813,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0009730330831248262,
+       "tokens_gained_per_round": 0.0006950236308034474,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "eal": {
+     "gain_no_margin": -0.0015447120064328024,
+     "best_margin": 4.0,
+     "gain_best_margin": -0.0009522197299928203,
+     "gain_if_first_kept_as_backup": 2.1160438444356444e-05,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.0015447120064328024,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0016680567139282735,
+       "drafts_changed": 0.0079232693911593,
+       "tokens_gained_per_round": 0.00013900472616068947,
+       "tokens_lost_per_round": 0.01028634973589102
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.001481230691099955,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0012510425354462051,
+       "drafts_changed": 0.0061162079510703364,
+       "tokens_gained_per_round": 0.00013900472616068947,
+       "tokens_lost_per_round": 0.009869335557408952
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.001481230691099955,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0012510425354462051,
+       "drafts_changed": 0.005560189046427579,
+       "tokens_gained_per_round": 0.00013900472616068947,
+       "tokens_lost_per_round": 0.009869335557408952
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.001481230691099955,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0012510425354462051,
+       "drafts_changed": 0.00514317486794551,
+       "tokens_gained_per_round": 0.00013900472616068947,
+       "tokens_lost_per_round": 0.009869335557408952
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.001481230691099955,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0012510425354462051,
+       "drafts_changed": 0.00514317486794551,
+       "tokens_gained_per_round": 0.00013900472616068947,
+       "tokens_lost_per_round": 0.009869335557408952
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.001184984552879964,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0009730330831248262,
+       "drafts_changed": 0.004448151237142063,
+       "tokens_gained_per_round": 0.00013900472616068947,
+       "tokens_lost_per_round": 0.0079232693911593
+      },
+      "4.0": {
+       "gain_edited_replaces_first": -0.0009522197299928203,
+       "edited_better": 0.0,
+       "edited_worse": 0.0008340283569641367,
+       "drafts_changed": 0.003614122880177926,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.006255212677231026
+      },
+      "6.0": {
+       "gain_edited_replaces_first": -0.0009522197299928203,
+       "edited_better": 0.0,
+       "edited_worse": 0.0008340283569641367,
+       "drafts_changed": 0.0026410897970531,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.006255212677231026
+      }
+     }
+    }
+   },
+   "step": 9000
+  },
+  {
+   "rounds": 7194,
+   "tokens_per_round_first_draft": 6.569085348901862,
+   "editors": {
+    "plain-ce": {
+     "gain_no_margin": -0.02956113250666559,
+     "best_margin": 4.0,
+     "gain_best_margin": 0.0006348131533284729,
+     "gain_if_first_kept_as_backup": 0.029476490752888385,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.02956113250666559,
+       "edited_better": 0.0870169585765916,
+       "edited_worse": 0.13539060328051153,
+       "drafts_changed": 0.8141506811231581,
+       "tokens_gained_per_round": 0.19363358354184043,
+       "tokens_lost_per_round": 0.3878231859883236
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.01058021922214225,
+       "edited_better": 0.038087294968028915,
+       "edited_worse": 0.053655824298026136,
+       "drafts_changed": 0.5476786210731165,
+       "tokens_gained_per_round": 0.09007506255212677,
+       "tokens_lost_per_round": 0.15957742563247151
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.003301028397308392,
+       "edited_better": 0.016402557686961357,
+       "edited_worse": 0.024325827078120657,
+       "drafts_changed": 0.27675840978593275,
+       "tokens_gained_per_round": 0.0435084792882958,
+       "tokens_lost_per_round": 0.06519321656936336
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.0025392526133141136,
+       "edited_better": 0.007228245760355852,
+       "edited_worse": 0.011676396997497914,
+       "drafts_changed": 0.12871837642479844,
+       "tokens_gained_per_round": 0.017097581317764805,
+       "tokens_lost_per_round": 0.03377814845704754
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.00038088789199708373,
+       "edited_better": 0.003614122880177926,
+       "edited_worse": 0.004448151237142063,
+       "drafts_changed": 0.05782596608284682,
+       "tokens_gained_per_round": 0.0105643591882124,
+       "tokens_lost_per_round": 0.013066444259104809
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 0.0002116043844428983,
+       "edited_better": 0.0013900472616068947,
+       "edited_worse": 0.0016680567139282735,
+       "drafts_changed": 0.014039477342229635,
+       "tokens_gained_per_round": 0.006255212677231026,
+       "tokens_lost_per_round": 0.004865165415624131
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 0.0006348131533284729,
+       "edited_better": 0.0009730330831248262,
+       "edited_worse": 0.0004170141784820684,
+       "drafts_changed": 0.004309146510981373,
+       "tokens_gained_per_round": 0.005560189046427579,
+       "tokens_lost_per_round": 0.0013900472616068947
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.00025392526133138915,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0004170141784820684,
+       "tokens_gained_per_round": 0.0016680567139282735,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "ce": {
+     "gain_no_margin": -0.043019171357230546,
+     "best_margin": 4.0,
+     "gain_best_margin": 4.2320876888490844e-05,
+     "gain_if_first_kept_as_backup": 0.03874476279148498,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.043019171357230546,
+       "edited_better": 0.11384487072560467,
+       "edited_worse": 0.18793438976925214,
+       "drafts_changed": 0.8596052265777037,
+       "tokens_gained_per_round": 0.2545176536002224,
+       "tokens_lost_per_round": 0.5371142618849041
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.0198696516991832,
+       "edited_better": 0.04559355018070614,
+       "edited_worse": 0.0779816513761468,
+       "drafts_changed": 0.6077286627745343,
+       "tokens_gained_per_round": 0.09980539338337503,
+       "tokens_lost_per_round": 0.23033083124826245
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.00797748529349529,
+       "edited_better": 0.021684737281067557,
+       "edited_worse": 0.035307200444815126,
+       "drafts_changed": 0.3484848484848485,
+       "tokens_gained_per_round": 0.046983597442313035,
+       "tokens_lost_per_round": 0.09938837920489296
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.003554953658639781,
+       "edited_better": 0.011398387545176535,
+       "edited_worse": 0.016541562413122046,
+       "drafts_changed": 0.18904642757853768,
+       "tokens_gained_per_round": 0.027661940505977204,
+       "tokens_lost_per_round": 0.05101473450097303
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.001523551567988446,
+       "edited_better": 0.005560189046427579,
+       "edited_worse": 0.007367250486516541,
+       "drafts_changed": 0.097581317764804,
+       "tokens_gained_per_round": 0.013483458437586878,
+       "tokens_lost_per_round": 0.023491798721156518
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.00010580219222144915,
+       "edited_better": 0.0011120378092855157,
+       "edited_worse": 0.0008340283569641367,
+       "drafts_changed": 0.021684737281067557,
+       "tokens_gained_per_round": 0.0029190992493744786,
+       "tokens_lost_per_round": 0.003614122880177926
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 4.2320876888490844e-05,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.003197108701695858,
+       "tokens_gained_per_round": 0.0008340283569641367,
+       "tokens_lost_per_round": 0.0005560189046427579
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "ce-mix": {
+     "gain_no_margin": 0.0011426636759914732,
+     "best_margin": 0.5,
+     "gain_best_margin": 0.003343349274196994,
+     "gain_if_first_kept_as_backup": 0.012971348766346535,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": 0.0011426636759914732,
+       "edited_better": 0.043369474562135114,
+       "edited_worse": 0.04142340839588546,
+       "drafts_changed": 0.6889074228523769,
+       "tokens_gained_per_round": 0.08520989713650264,
+       "tokens_lost_per_round": 0.07770364192382541
+      },
+      "0.5": {
+       "gain_edited_replaces_first": 0.003343349274196994,
+       "edited_better": 0.016124548234639977,
+       "edited_worse": 0.008618293021962747,
+       "drafts_changed": 0.28287461773700306,
+       "tokens_gained_per_round": 0.03753127606338615,
+       "tokens_lost_per_round": 0.01556852932999722
+      },
+      "1.0": {
+       "gain_edited_replaces_first": 0.0024757712979812663,
+       "edited_better": 0.00778426466499861,
+       "edited_worse": 0.0025020850708924102,
+       "drafts_changed": 0.10050041701417849,
+       "tokens_gained_per_round": 0.02098971365026411,
+       "tokens_lost_per_round": 0.004726160689463442
+      },
+      "1.5": {
+       "gain_edited_replaces_first": 0.0013119471835456586,
+       "edited_better": 0.0034751181540172366,
+       "edited_worse": 0.0004170141784820684,
+       "drafts_changed": 0.04156241312204615,
+       "tokens_gained_per_round": 0.009452321378926884,
+       "tokens_lost_per_round": 0.0008340283569641367
+      },
+      "2.0": {
+       "gain_edited_replaces_first": 0.0008040966608828803,
+       "edited_better": 0.002085070892410342,
+       "edited_worse": 0.00013900472616068947,
+       "drafts_changed": 0.021684737281067557,
+       "tokens_gained_per_round": 0.005421184320266889,
+       "tokens_lost_per_round": 0.00013900472616068947
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 0.00025392526133138915,
+       "edited_better": 0.0005560189046427579,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.00764525993883792,
+       "tokens_gained_per_round": 0.0016680567139282735,
+       "tokens_lost_per_round": 0.0
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 8.464175377720373e-05,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.003336113427856547,
+       "tokens_gained_per_round": 0.0005560189046427579,
+       "tokens_lost_per_round": 0.0
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.0,
+       "edited_better": 0.0,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0005560189046427579,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "tv": {
+     "gain_no_margin": 0.0022853273519827244,
+     "best_margin": 0.0,
+     "gain_best_margin": 0.0022853273519827244,
+     "gain_if_first_kept_as_backup": 0.005649837064624075,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": 0.0022853273519827244,
+       "edited_better": 0.014317486794551014,
+       "edited_worse": 0.01028634973589102,
+       "drafts_changed": 0.3350013900472616,
+       "tokens_gained_per_round": 0.03711426188490409,
+       "tokens_lost_per_round": 0.022101751459549623
+      },
+      "0.5": {
+       "gain_edited_replaces_first": 0.0018832790215412842,
+       "edited_better": 0.005421184320266889,
+       "edited_worse": 0.0013900472616068947,
+       "drafts_changed": 0.101612454823464,
+       "tokens_gained_per_round": 0.014734500973033082,
+       "tokens_lost_per_round": 0.002363080344731721
+      },
+      "1.0": {
+       "gain_edited_replaces_first": 0.0009098988531042185,
+       "edited_better": 0.0026410897970531,
+       "edited_worse": 0.0005560189046427579,
+       "drafts_changed": 0.03113705865999444,
+       "tokens_gained_per_round": 0.007228245760355852,
+       "tokens_lost_per_round": 0.0012510425354462051
+      },
+      "1.5": {
+       "gain_edited_replaces_first": 0.0005078505226627783,
+       "edited_better": 0.0015290519877675841,
+       "edited_worse": 0.0005560189046427579,
+       "drafts_changed": 0.012788434806783431,
+       "tokens_gained_per_round": 0.0045871559633027525,
+       "tokens_lost_per_round": 0.0012510425354462051
+      },
+      "2.0": {
+       "gain_edited_replaces_first": 0.000592492276439982,
+       "edited_better": 0.0013900472616068947,
+       "edited_worse": 0.00027800945232137893,
+       "drafts_changed": 0.008201278843480679,
+       "tokens_gained_per_round": 0.004448151237142063,
+       "tokens_lost_per_round": 0.0005560189046427579
+      },
+      "3.0": {
+       "gain_edited_replaces_first": 0.00038088789199708373,
+       "edited_better": 0.0009730330831248262,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0061162079510703364,
+       "tokens_gained_per_round": 0.0025020850708924102,
+       "tokens_lost_per_round": 0.0
+      },
+      "4.0": {
+       "gain_edited_replaces_first": 0.00016928350755418542,
+       "edited_better": 0.0004170141784820684,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.003336113427856547,
+       "tokens_gained_per_round": 0.0011120378092855157,
+       "tokens_lost_per_round": 0.0
+      },
+      "6.0": {
+       "gain_edited_replaces_first": 0.00010580219222133813,
+       "edited_better": 0.00027800945232137893,
+       "edited_worse": 0.0,
+       "drafts_changed": 0.0015290519877675841,
+       "tokens_gained_per_round": 0.0006950236308034474,
+       "tokens_lost_per_round": 0.0
+      }
+     }
+    },
+    "eal": {
+     "gain_no_margin": -0.001523551567988446,
+     "best_margin": 6.0,
+     "gain_best_margin": -0.0009522197299928203,
+     "gain_if_first_kept_as_backup": 2.1160438444356444e-05,
+     "by_margin": {
+      "0.0": {
+       "gain_edited_replaces_first": -0.001523551567988446,
+       "edited_better": 0.00013900472616068947,
+       "edited_worse": 0.0015290519877675841,
+       "drafts_changed": 0.006394217403391716,
+       "tokens_gained_per_round": 0.00013900472616068947,
+       "tokens_lost_per_round": 0.010147345009730331
+      },
+      "0.5": {
+       "gain_edited_replaces_first": -0.001523551567988446,
+       "edited_better": 0.0,
+       "edited_worse": 0.0013900472616068947,
+       "drafts_changed": 0.005699193772588268,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.010008340283569641
+      },
+      "1.0": {
+       "gain_edited_replaces_first": -0.001523551567988446,
+       "edited_better": 0.0,
+       "edited_worse": 0.0013900472616068947,
+       "drafts_changed": 0.005421184320266889,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.010008340283569641
+      },
+      "1.5": {
+       "gain_edited_replaces_first": -0.001375428498878506,
+       "edited_better": 0.0,
+       "edited_worse": 0.0012510425354462051,
+       "drafts_changed": 0.0045871559633027525,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.009035307200444815
+      },
+      "2.0": {
+       "gain_edited_replaces_first": -0.001375428498878506,
+       "edited_better": 0.0,
+       "edited_worse": 0.0012510425354462051,
+       "drafts_changed": 0.004309146510981373,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.009035307200444815
+      },
+      "3.0": {
+       "gain_edited_replaces_first": -0.0013542680604342605,
+       "edited_better": 0.0,
+       "edited_worse": 0.0011120378092855157,
+       "drafts_changed": 0.003614122880177926,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.008896302474284126
+      },
+      "4.0": {
+       "gain_edited_replaces_first": -0.0011003427991027603,
+       "edited_better": 0.0,
+       "edited_worse": 0.0009730330831248262,
+       "drafts_changed": 0.0027800945232137894,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.007228245760355852
+      },
+      "6.0": {
+       "gain_edited_replaces_first": -0.0009522197299928203,
+       "edited_better": 0.0,
+       "edited_worse": 0.0008340283569641367,
+       "drafts_changed": 0.0019460661662496525,
+       "tokens_gained_per_round": 0.0,
+       "tokens_lost_per_round": 0.006255212677231026
+      }
+     }
+    }
+   },
+   "step": 12000
+  }
+ ],
+ "step": 12000,
+ "hours": 0.825,
+ "loss": {
+  "plain-ce": 2.228921176068679,
+  "ce": 2.199765362310276,
+  "ce-mix": 1.709692603080257,
+  "tv": 0.7377133960931299,
+  "eal": -4.47687528734119
+ },
+ "problems": {},
+ "earlier_editors": {
+  "rounds": 7194,
+  "tokens_per_round_first_draft": 6.569085348901862,
+  "editors": {
+   "editor-v1-main.pt": {
+    "gain_no_margin": -0.060984383596428104,
+    "best_margin": 6.0,
+    "gain_best_margin": 0.0002750856997757456,
+    "gain_if_first_kept_as_backup": 0.032079224681535345,
+    "by_margin": {
+     "0.0": {
+      "gain_edited_replaces_first": -0.060984383596428104,
+      "edited_better": 0.09466221851542952,
+      "edited_worse": 0.1926605504587156,
+      "drafts_changed": 0.8461217681401167,
+      "tokens_gained_per_round": 0.21073116485960522,
+      "tokens_lost_per_round": 0.6113427856547122
+     },
+     "0.5": {
+      "gain_edited_replaces_first": -0.034343391595073824,
+      "edited_better": 0.05532388101195441,
+      "edited_worse": 0.10981373366694468,
+      "drafts_changed": 0.7265777036419239,
+      "tokens_gained_per_round": 0.12413122046149569,
+      "tokens_lost_per_round": 0.3497358910202947
+     },
+     "1.0": {
+      "gain_edited_replaces_first": -0.01906555503830043,
+      "edited_better": 0.03113705865999444,
+      "edited_worse": 0.06296914095079233,
+      "drafts_changed": 0.5269669168751737,
+      "tokens_gained_per_round": 0.06936335835418404,
+      "tokens_lost_per_round": 0.19460661662496526
+     },
+     "1.5": {
+      "gain_edited_replaces_first": -0.011722882898133613,
+      "edited_better": 0.015985543508479288,
+      "edited_worse": 0.0329441201000834,
+      "drafts_changed": 0.33666944676118987,
+      "tokens_gained_per_round": 0.032805115373922715,
+      "tokens_lost_per_round": 0.10981373366694468
+     },
+     "2.0": {
+      "gain_edited_replaces_first": -0.007279190824833859,
+      "edited_better": 0.008896302474284126,
+      "edited_worse": 0.019877675840978593,
+      "drafts_changed": 0.20475396163469559,
+      "tokens_gained_per_round": 0.016958576591604116,
+      "tokens_lost_per_round": 0.06477620239088129
+     },
+     "3.0": {
+      "gain_edited_replaces_first": -0.0019467603368741315,
+      "edited_better": 0.0030581039755351682,
+      "edited_worse": 0.006672226855713094,
+      "drafts_changed": 0.07033639143730887,
+      "tokens_gained_per_round": 0.007367250486516541,
+      "tokens_lost_per_round": 0.02015568529329997
+     },
+     "4.0": {
+      "gain_edited_replaces_first": -0.0006771340302170747,
+      "edited_better": 0.0006950236308034474,
+      "edited_worse": 0.0025020850708924102,
+      "drafts_changed": 0.023908812899638587,
+      "tokens_gained_per_round": 0.0025020850708924102,
+      "tokens_lost_per_round": 0.006950236308034473
+     },
+     "6.0": {
+      "gain_edited_replaces_first": 0.0002750856997757456,
+      "edited_better": 0.0005560189046427579,
+      "edited_worse": 0.00013900472616068947,
+      "drafts_changed": 0.003336113427856547,
+      "tokens_gained_per_round": 0.0019460661662496525,
+      "tokens_lost_per_round": 0.00013900472616068947
+     }
+    }
+   },
+   "editor-v1-tokens.pt": {
+    "gain_no_margin": -0.03512632781751235,
+    "best_margin": 3.0,
+    "gain_best_margin": 0.00014812306911005102,
+    "gain_if_first_kept_as_backup": 0.042722925219010444,
+    "by_margin": {
+     "0.0": {
+      "gain_edited_replaces_first": -0.03512632781751235,
+      "edited_better": 0.1267723102585488,
+      "edited_worse": 0.19099249374478733,
+      "drafts_changed": 0.8590492076730609,
+      "tokens_gained_per_round": 0.28065054211843204,
+      "tokens_lost_per_round": 0.5113983875451765
+     },
+     "0.5": {
+      "gain_edited_replaces_first": -0.011172711498582233,
+      "edited_better": 0.06574923547400612,
+      "edited_worse": 0.08534890186266333,
+      "drafts_changed": 0.7449263274951349,
+      "tokens_gained_per_round": 0.1491520711704198,
+      "tokens_lost_per_round": 0.22254656658326383
+     },
+     "1.0": {
+      "gain_edited_replaces_first": -0.003639595412416985,
+      "edited_better": 0.030442035029190993,
+      "edited_worse": 0.03600222407561857,
+      "drafts_changed": 0.5353072004448152,
+      "tokens_gained_per_round": 0.06144008896302474,
+      "tokens_lost_per_round": 0.08534890186266333
+     },
+     "1.5": {
+      "gain_edited_replaces_first": -0.001629353760209895,
+      "edited_better": 0.010425354462051709,
+      "edited_worse": 0.011537392271337226,
+      "drafts_changed": 0.286488740617181,
+      "tokens_gained_per_round": 0.019877675840978593,
+      "tokens_lost_per_round": 0.03058103975535168
+     },
+     "2.0": {
+      "gain_edited_replaces_first": -0.00038088789199708373,
+      "edited_better": 0.0029190992493744786,
+      "edited_worse": 0.0034751181540172366,
+      "drafts_changed": 0.10939671948846261,
+      "tokens_gained_per_round": 0.005699193772588268,
+      "tokens_lost_per_round": 0.008201278843480679
+     },
+     "3.0": {
+      "gain_edited_replaces_first": 0.00014812306911005102,
+      "edited_better": 0.0004170141784820684,
+      "edited_worse": 0.0,
+      "drafts_changed": 0.012232415902140673,
+      "tokens_gained_per_round": 0.0009730330831248262,
+      "tokens_lost_per_round": 0.0
+     },
+     "4.0": {
+      "gain_edited_replaces_first": 2.1160438444356444e-05,
+      "edited_better": 0.00013900472616068947,
+      "edited_worse": 0.0,
+      "drafts_changed": 0.0016680567139282735,
+      "tokens_gained_per_round": 0.00013900472616068947,
+      "tokens_lost_per_round": 0.0
+     },
+     "6.0": {
+      "gain_edited_replaces_first": 0.0,
+      "edited_better": 0.0,
+      "edited_worse": 0.0,
+      "drafts_changed": 0.0,
+      "tokens_gained_per_round": 0.0,
+      "tokens_lost_per_round": 0.0
+     }
+    }
+   },
+   "editor-v1-keepfirst.pt": {
+    "gain_no_margin": -0.04280756697278765,
+    "best_margin": 4.0,
+    "gain_best_margin": 0.00010580219222133813,
+    "gain_if_first_kept_as_backup": 0.026217783232468594,
+    "by_margin": {
+     "0.0": {
+      "gain_edited_replaces_first": -0.04280756697278765,
+      "edited_better": 0.0778426466499861,
+      "edited_worse": 0.15095913261050875,
+      "drafts_changed": 0.8268001112037809,
+      "tokens_gained_per_round": 0.17222685571309423,
+      "tokens_lost_per_round": 0.45343341673616905
+     },
+     "0.5": {
+      "gain_edited_replaces_first": -0.01936180117652042,
+      "edited_better": 0.04281345565749235,
+      "edited_worse": 0.07673060884070058,
+      "drafts_changed": 0.6494300806227412,
+      "tokens_gained_per_round": 0.10036141228801779,
+      "tokens_lost_per_round": 0.22755073672504866
+     },
+     "1.0": {
+      "gain_edited_replaces_first": -0.009374074230818041,
+      "edited_better": 0.022518765638031693,
+      "edited_worse": 0.036836252432582706,
+      "drafts_changed": 0.3893522379760912,
+      "tokens_gained_per_round": 0.05212677231025855,
+      "tokens_lost_per_round": 0.11370586599944398
+     },
+     "1.5": {
+      "gain_edited_replaces_first": -0.0035337932201955358,
+      "edited_better": 0.013622463163747567,
+      "edited_worse": 0.01751459549624687,
+      "drafts_changed": 0.20670002780094524,
+      "tokens_gained_per_round": 0.031554072838476506,
+      "tokens_lost_per_round": 0.054767862107311646
+     },
+     "2.0": {
+      "gain_edited_replaces_first": -0.0017351559524313442,
+      "edited_better": 0.006950236308034473,
+      "edited_worse": 0.008757297748123435,
+      "drafts_changed": 0.10397553516819572,
+      "tokens_gained_per_round": 0.017236586043925493,
+      "tokens_lost_per_round": 0.02863497358910203
+     },
+     "3.0": {
+      "gain_edited_replaces_first": -0.000444369207329931,
+      "edited_better": 0.0027800945232137894,
+      "edited_worse": 0.003336113427856547,
+      "drafts_changed": 0.030025020850708923,
+      "tokens_gained_per_round": 0.00778426466499861,
+      "tokens_lost_per_round": 0.010703363914373088
+     },
+     "4.0": {
+      "gain_edited_replaces_first": 0.00010580219222133813,
+      "edited_better": 0.0013900472616068947,
+      "edited_worse": 0.0012510425354462051,
+      "drafts_changed": 0.0105643591882124,
+      "tokens_gained_per_round": 0.003892132332499305,
+      "tokens_lost_per_round": 0.003197108701695858
+     },
+     "6.0": {
+      "gain_edited_replaces_first": -4.2320876888601866e-05,
+      "edited_better": 0.00013900472616068947,
+      "edited_worse": 0.00027800945232137893,
+      "drafts_changed": 0.0012510425354462051,
+      "tokens_gained_per_round": 0.00027800945232137893,
+      "tokens_lost_per_round": 0.0005560189046427579
+     }
+    }
+   },
+   "editor-v1-teacher.pt": {
+    "gain_no_margin": -0.04881713149096445,
+    "best_margin": 4.0,
+    "gain_best_margin": 0.0005713318379956256,
+    "gain_if_first_kept_as_backup": 0.027296965593127,
+    "by_margin": {
+     "0.0": {
+      "gain_edited_replaces_first": -0.04881713149096445,
+      "edited_better": 0.08270781206561023,
+      "edited_worse": 0.1675006950236308,
+      "drafts_changed": 0.8259660828468168,
+      "tokens_gained_per_round": 0.1793160967472894,
+      "tokens_lost_per_round": 0.5
+     },
+     "0.5": {
+      "gain_edited_replaces_first": -0.023488086673155828,
+      "edited_better": 0.0408673894912427,
+      "edited_worse": 0.0831248262440923,
+      "drafts_changed": 0.6666666666666666,
+      "tokens_gained_per_round": 0.09132610508757298,
+      "tokens_lost_per_round": 0.24562135112593828
+     },
+     "1.0": {
+      "gain_edited_replaces_first": -0.012463498243683646,
+      "edited_better": 0.019599666388657216,
+      "edited_worse": 0.04100639421740339,
+      "drafts_changed": 0.43438976925215456,
+      "tokens_gained_per_round": 0.04475952182374201,
+      "tokens_lost_per_round": 0.1266333055323881
+     },
+     "1.5": {
+      "gain_edited_replaces_first": -0.005797960133734015,
+      "edited_better": 0.009452321378926884,
+      "edited_worse": 0.02057269947178204,
+      "drafts_changed": 0.24450931331665277,
+      "tokens_gained_per_round": 0.02529886016124548,
+      "tokens_lost_per_round": 0.0633861551292744
+     },
+     "2.0": {
+      "gain_edited_replaces_first": -0.0026450548055355627,
+      "edited_better": 0.005421184320266889,
+      "edited_worse": 0.010981373366694467,
+      "drafts_changed": 0.13163747567417292,
+      "tokens_gained_per_round": 0.01529051987767584,
+      "tokens_lost_per_round": 0.03266611064776202
+     },
+     "3.0": {
+      "gain_edited_replaces_first": -0.0005290109611071347,
+      "edited_better": 0.0016680567139282735,
+      "edited_worse": 0.003336113427856547,
+      "drafts_changed": 0.034751181540172364,
+      "tokens_gained_per_round": 0.005977203224909647,
+      "tokens_lost_per_round": 0.009452321378926884
+     },
+     "4.0": {
+      "gain_edited_replaces_first": 0.0005713318379956256,
+      "edited_better": 0.0011120378092855157,
+      "edited_worse": 0.0008340283569641367,
+      "drafts_changed": 0.013483458437586878,
+      "tokens_gained_per_round": 0.0052821795941062,
+      "tokens_lost_per_round": 0.0015290519877675841
+     },
+     "6.0": {
+      "gain_edited_replaces_first": 0.0003385670151085929,
+      "edited_better": 0.00027800945232137893,
+      "edited_worse": 0.0,
+      "drafts_changed": 0.0016680567139282735,
+      "tokens_gained_per_round": 0.0022240756185710315,
+      "tokens_lost_per_round": 0.0
+     }
+    }
+   }
+  }
+ },
+ "seconds_per_step": 0.2335,
+ "best": {
+  "name": "ce-mix",
+  "path": "/fs/classhomes/sloka/specdec-ckpt/editor-v2-ce-mix.pt",
+  "margin": 0.5,
+  "gain_edited_replaces_first": 0.003343349274196994,
+  "step": 12000
+ }
+}

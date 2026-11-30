@@ -1,0 +1,49 @@
+== restart at 2026-11-30T08:47:03Z on nexusclass01.umiacs.umd.edu
+== uptime
+ 03:47:03 up 10 days,  9:50,  2 users,  load average: 0.21, 0.12, 0.10
+== tmux sessions
+specdec: 1 windows (created Thu Nov 26 23:14:08 2026)
+== processes of the runner
+670878 tmux new -d -s specdec bash /fs/classhomes/sloka/specdec-runner/nexus/runner.sh 2>&1 | tee -a /fs/classhomes/sloka/specdec-runner.log
+670879 bash -c bash /fs/classhomes/sloka/specdec-runner/nexus/runner.sh 2>&1 | tee -a /fs/classhomes/sloka/specdec-runner.log
+670881 bash /fs/classhomes/sloka/specdec-runner/nexus/runner.sh
+== last lines of the runner's own log
+hint:
+hint:     pick 968d9a44cd7768d4b74fdfceb8ab3c16b73a5482 # runner: status update
+hint:
+hint: It has been rescheduled; To edit the command before continuing, please
+hint: edit the todo list first:
+hint:
+hint:     git rebase --edit-todo
+hint:     git rebase --continue
+Created autostash: 9a6fa1c1
+Applied autostash.
+Created autostash: d4f7262e
+Applied autostash.
+Created autostash: 803bff46
+Applied autostash.
+Created autostash: e283c2cd
+Applied autostash.
+Created autostash: 65ea7584
+Applied autostash.
+Created autostash: 17c8c6d1
+Applied autostash.
+ssh: Could not resolve hostname github.com: Temporary failure in name resolution
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+ssh: Could not resolve hostname github.com: Temporary failure in name resolution
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+== git folder
+## nexus-jobs...origin/nexus-jobs
+== last commits
+2026-11-30 03:47:00 -0500 runner: status update
+2026-11-30 08:45:48 +0000 Runner and restart: move the clone onto the branch when its history was rewritten
+2026-11-30 03:41:34 -0500 runner: status update
+== jobs
+JOBID NAME STATE TIME TIME_LIMIT NODELIST(REASON)
+== pull at restart: ok

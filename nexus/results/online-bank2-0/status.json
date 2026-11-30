@@ -1,0 +1,1347 @@
+{
+ "done": true,
+ "answers": 25,
+ "answers_in_this_shard": 25,
+ "part": "validation",
+ "hours": 0.767,
+ "settings": [
+  {
+   "name": "hindsight-rate0.0001-steps1",
+   "rank": 32,
+   "rate": 0.0001,
+   "steps": 1,
+   "labels": "hindsight",
+   "decay": 0.0
+  },
+  {
+   "name": "hindsight-rate0.0001-steps4",
+   "rank": 32,
+   "rate": 0.0001,
+   "steps": 4,
+   "labels": "hindsight",
+   "decay": 0.0
+  },
+  {
+   "name": "hindsight-rate0.0003-steps1",
+   "rank": 32,
+   "rate": 0.0003,
+   "steps": 1,
+   "labels": "hindsight",
+   "decay": 0.0
+  },
+  {
+   "name": "hindsight-rate0.0003-steps4",
+   "rank": 32,
+   "rate": 0.0003,
+   "steps": 4,
+   "labels": "hindsight",
+   "decay": 0.0
+  },
+  {
+   "name": "hindsight-rate0.001-steps1",
+   "rank": 32,
+   "rate": 0.001,
+   "steps": 1,
+   "labels": "hindsight",
+   "decay": 0.0
+  },
+  {
+   "name": "hindsight-rate0.001-steps4",
+   "rank": 32,
+   "rate": 0.001,
+   "steps": 4,
+   "labels": "hindsight",
+   "decay": 0.0
+  },
+  {
+   "name": "immediate-rate0.0001-steps1",
+   "rank": 32,
+   "rate": 0.0001,
+   "steps": 1,
+   "labels": "immediate",
+   "decay": 0.0
+  },
+  {
+   "name": "immediate-rate0.0001-steps4",
+   "rank": 32,
+   "rate": 0.0001,
+   "steps": 4,
+   "labels": "immediate",
+   "decay": 0.0
+  },
+  {
+   "name": "immediate-rate0.0003-steps1",
+   "rank": 32,
+   "rate": 0.0003,
+   "steps": 1,
+   "labels": "immediate",
+   "decay": 0.0
+  },
+  {
+   "name": "immediate-rate0.0003-steps4",
+   "rank": 32,
+   "rate": 0.0003,
+   "steps": 4,
+   "labels": "immediate",
+   "decay": 0.0
+  },
+  {
+   "name": "immediate-rate0.001-steps1",
+   "rank": 32,
+   "rate": 0.001,
+   "steps": 1,
+   "labels": "immediate",
+   "decay": 0.0
+  },
+  {
+   "name": "immediate-rate0.001-steps4",
+   "rank": 32,
+   "rate": 0.001,
+   "steps": 4,
+   "labels": "immediate",
+   "decay": 0.0
+  },
+  {
+   "name": "hindsight-rate3e-05-steps1",
+   "rank": 32,
+   "rate": 3e-05,
+   "steps": 1,
+   "labels": "hindsight",
+   "decay": 0.0
+  },
+  {
+   "name": "hindsight-rate0.003-steps1",
+   "rank": 32,
+   "rate": 0.003,
+   "steps": 1,
+   "labels": "hindsight",
+   "decay": 0.0
+  },
+  {
+   "name": "hindsight-rate0.0003-steps1-rank128",
+   "rank": 128,
+   "rate": 0.0003,
+   "steps": 1,
+   "labels": "hindsight",
+   "decay": 0.0
+  },
+  {
+   "name": "hindsight-rate0.0003-steps1-rank8",
+   "rank": 8,
+   "rate": 0.0003,
+   "steps": 1,
+   "labels": "hindsight",
+   "decay": 0.0
+  }
+ ],
+ "margins": [
+  0.0,
+  0.5,
+  1.0,
+  2.0
+ ],
+ "groups": [
+  "0-2k",
+  "2k+",
+  "8k+",
+  "everything"
+ ],
+ "table_columns": [
+  "rounds",
+  "tokens",
+  "tokens_gained",
+  "rounds_changed"
+ ],
+ "milliseconds_per_round": {
+  "drafter": 8.733257763806469,
+  "training_all_settings": 46.42642849804309,
+  "editing_all_settings": 6.773308767472754
+ },
+ "more_tokens": {
+  "hindsight-rate0.0001-steps1": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.005126588927408342,
+     "rounds_changed": 0.9259642764690655
+    },
+    "2k+": {
+     "more_tokens": 0.012670450278406591,
+     "rounds_changed": 0.9599683771740692
+    },
+    "8k+": {
+     "more_tokens": 0.04114713216957606,
+     "rounds_changed": 0.9755843071786311
+    },
+    "everything": {
+     "more_tokens": 0.006654640493167808,
+     "rounds_changed": 0.9478280961182994
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": 0.0059249921210211155,
+     "rounds_changed": 0.6788765208387264
+    },
+    "2k+": {
+     "more_tokens": 0.02920318853329614,
+     "rounds_changed": 0.7843538881701883
+    },
+    "8k+": {
+     "more_tokens": 0.057281039824680725,
+     "rounds_changed": 0.8510016694490818
+    },
+    "everything": {
+     "more_tokens": 0.021334621175534786,
+     "rounds_changed": 0.7466959334565619
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": 0.00647126799033512,
+     "rounds_changed": 0.3621537665027181
+    },
+    "2k+": {
+     "more_tokens": 0.02419294274158075,
+     "rounds_changed": 0.4868118441857122
+    },
+    "8k+": {
+     "more_tokens": 0.04435879996977254,
+     "rounds_changed": 0.5878547579298832
+    },
+    "everything": {
+     "more_tokens": 0.018202607880457942,
+     "rounds_changed": 0.44230591497227356
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": 0.003424729488391638,
+     "rounds_changed": 0.0799249288118043
+    },
+    "2k+": {
+     "more_tokens": 0.010921692111276807,
+     "rounds_changed": 0.12246658042259595
+    },
+    "8k+": {
+     "more_tokens": 0.01647396659865488,
+     "rounds_changed": 0.16569282136894825
+    },
+    "everything": {
+     "more_tokens": 0.008387545808357717,
+     "rounds_changed": 0.10727818853974122
+    }
+   }
+  },
+  "hindsight-rate0.0001-steps4": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.039247820149175335,
+     "rounds_changed": 0.973725084131504
+    },
+    "2k+": {
+     "more_tokens": -0.03419197716958663,
+     "rounds_changed": 0.987746154951847
+    },
+    "8k+": {
+     "more_tokens": 0.002833824529585128,
+     "rounds_changed": 0.9937395659432388
+    },
+    "everything": {
+     "more_tokens": -0.03590096872247948,
+     "rounds_changed": 0.9827402957486137
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.018909549322407817,
+     "rounds_changed": 0.9128915350763656
+    },
+    "2k+": {
+     "more_tokens": 9.655719941207395e-05,
+     "rounds_changed": 0.9563748742273969
+    },
+    "8k+": {
+     "more_tokens": 0.035706189072772614,
+     "rounds_changed": 0.9683848080133556
+    },
+    "everything": {
+     "more_tokens": -0.0063279452288287266,
+     "rounds_changed": 0.9408502772643254
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.007563819728963126,
+     "rounds_changed": 0.7793165933212529
+    },
+    "2k+": {
+     "more_tokens": 0.016715124076001245,
+     "rounds_changed": 0.8673638062383211
+    },
+    "8k+": {
+     "more_tokens": 0.04942189979596463,
+     "rounds_changed": 0.8983722871452421
+    },
+    "everything": {
+     "more_tokens": 0.0085082810147439,
+     "rounds_changed": 0.8359288354898337
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": 0.0019329761529572433,
+     "rounds_changed": 0.4115324877038571
+    },
+    "2k+": {
+     "more_tokens": 0.019708397257775536,
+     "rounds_changed": 0.535036653730056
+    },
+    "8k+": {
+     "more_tokens": 0.03740648379052369,
+     "rounds_changed": 0.5949499165275459
+    },
+    "everything": {
+     "more_tokens": 0.013699894889349735,
+     "rounds_changed": 0.4909426987060998
+    }
+   }
+  },
+  "hindsight-rate0.0003-steps1": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.027271772244983717,
+     "rounds_changed": 0.963758736733109
+    },
+    "2k+": {
+     "more_tokens": -0.01890375392934159,
+     "rounds_changed": 0.9832542762685066
+    },
+    "8k+": {
+     "more_tokens": 0.02149928209778584,
+     "rounds_changed": 0.988626878130217
+    },
+    "everything": {
+     "more_tokens": -0.0217323371495128,
+     "rounds_changed": 0.9762939001848429
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.006975522638932661,
+     "rounds_changed": 0.8678488221589439
+    },
+    "2k+": {
+     "more_tokens": 0.015588623416193716,
+     "rounds_changed": 0.930825068276556
+    },
+    "8k+": {
+     "more_tokens": 0.053162548175017005,
+     "rounds_changed": 0.9496035058430717
+    },
+    "everything": {
+     "more_tokens": 0.007961421550524133,
+     "rounds_changed": 0.9083410351201479
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": 0.0003151591553734636,
+     "rounds_changed": 0.6781646388816982
+    },
+    "2k+": {
+     "more_tokens": 0.023753071055370188,
+     "rounds_changed": 0.7966077332183412
+    },
+    "8k+": {
+     "more_tokens": 0.05252021461497771,
+     "rounds_changed": 0.8382721202003339
+    },
+    "everything": {
+     "more_tokens": 0.015830516178517655,
+     "rounds_changed": 0.7543207024029575
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": 0.0027103687362117867,
+     "rounds_changed": 0.27944602640434896
+    },
+    "2k+": {
+     "more_tokens": 0.01867845379738008,
+     "rounds_changed": 0.4042331464711801
+    },
+    "8k+": {
+     "more_tokens": 0.031814403385475705,
+     "rounds_changed": 0.4625417362270451
+    },
+    "everything": {
+     "more_tokens": 0.013280872702480044,
+     "rounds_changed": 0.35968114602587803
+    }
+   }
+  },
+  "hindsight-rate0.0003-steps4": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.09385439647021745,
+     "rounds_changed": 0.9851151954439554
+    },
+    "2k+": {
+     "more_tokens": -0.11103005074617257,
+     "rounds_changed": 0.9945738105505246
+    },
+    "8k+": {
+     "more_tokens": -0.0625330612861785,
+     "rounds_changed": 0.9972871452420701
+    },
+    "everything": {
+     "more_tokens": -0.10522428340103974,
+     "rounds_changed": 0.9911968576709796
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.06685576215989074,
+     "rounds_changed": 0.9683536111830183
+    },
+    "2k+": {
+     "more_tokens": -0.07078715574676266,
+     "rounds_changed": 0.9879617651286474
+    },
+    "8k+": {
+     "more_tokens": -0.024559812589737776,
+     "rounds_changed": 0.9904006677796328
+    },
+    "everything": {
+     "more_tokens": -0.06945825402687424,
+     "rounds_changed": 0.9809611829944547
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.0450047273873306,
+     "rounds_changed": 0.9271938907584779
+    },
+    "2k+": {
+     "more_tokens": -0.042002381744252165,
+     "rounds_changed": 0.9692036797470174
+    },
+    "8k+": {
+     "more_tokens": -0.004307413284969395,
+     "rounds_changed": 0.9703672787979967
+    },
+    "everything": {
+     "more_tokens": -0.043017243828300335,
+     "rounds_changed": 0.9542051756007394
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": -0.020254228385334593,
+     "rounds_changed": 0.763461040641988
+    },
+    "2k+": {
+     "more_tokens": -0.006404960894334238,
+     "rounds_changed": 0.8612907862584447
+    },
+    "8k+": {
+     "more_tokens": 0.021612635078969242,
+     "rounds_changed": 0.8566360601001669
+    },
+    "everything": {
+     "more_tokens": -0.011086332774637084,
+     "rounds_changed": 0.8263632162661737
+    }
+   }
+  },
+  "hindsight-rate0.001-steps1": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.07004937493434184,
+     "rounds_changed": 0.9806497540771422
+    },
+    "2k+": {
+     "more_tokens": -0.07903743200763874,
+     "rounds_changed": 0.9926692539887882
+    },
+    "8k+": {
+     "more_tokens": -0.03166326607723116,
+     "rounds_changed": 0.9948873121869783
+    },
+    "everything": {
+     "more_tokens": -0.07599926138461975,
+     "rounds_changed": 0.9883780036968577
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.0450047273873306,
+     "rounds_changed": 0.9504271291742169
+    },
+    "2k+": {
+     "more_tokens": -0.04134793850379255,
+     "rounds_changed": 0.9773968664654304
+    },
+    "8k+": {
+     "more_tokens": 0.00464747222851961,
+     "rounds_changed": 0.9815317195325542
+    },
+    "everything": {
+     "more_tokens": -0.04258401749950286,
+     "rounds_changed": 0.967768022181146
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.02525475365059355,
+     "rounds_changed": 0.8809215635516437
+    },
+    "2k+": {
+     "more_tokens": -0.013882779559913742,
+     "rounds_changed": 0.9374011786689666
+    },
+    "8k+": {
+     "more_tokens": 0.02644902894279453,
+     "rounds_changed": 0.9400041736227045
+    },
+    "everything": {
+     "more_tokens": -0.017726769125877107,
+     "rounds_changed": 0.9172365988909427
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": -0.008068074377560668,
+     "rounds_changed": 0.6384286823712141
+    },
+    "2k+": {
+     "more_tokens": 0.008207361950026285,
+     "rounds_changed": 0.7410881126922524
+    },
+    "8k+": {
+     "more_tokens": 0.031814403385475705,
+     "rounds_changed": 0.7441569282136895
+    },
+    "everything": {
+     "more_tokens": 0.00270588903724326,
+     "rounds_changed": 0.7044362292051756
+    }
+   }
+  },
+  "hindsight-rate0.001-steps4": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.16306334699023006,
+     "rounds_changed": 0.9904219518508931
+    },
+    "2k+": {
+     "more_tokens": -0.17880247615573602,
+     "rounds_changed": 0.9969814575247952
+    },
+    "8k+": {
+     "more_tokens": -0.1251039068994181,
+     "rounds_changed": 0.9982262103505843
+    },
+    "everything": {
+     "more_tokens": -0.17348228743501606,
+     "rounds_changed": 0.9946395563770795
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.13366950309906503,
+     "rounds_changed": 0.9849857623608594
+    },
+    "2k+": {
+     "more_tokens": -0.14529712795974636,
+     "rounds_changed": 0.9946816156389249
+    },
+    "8k+": {
+     "more_tokens": -0.0952165041940603,
+     "rounds_changed": 0.9952003338898163
+    },
+    "everything": {
+     "more_tokens": -0.1413667225362916,
+     "rounds_changed": 0.9912199630314233
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.10664985817838009,
+     "rounds_changed": 0.973789800673052
+    },
+    "2k+": {
+     "more_tokens": -0.11646943964638608,
+     "rounds_changed": 0.9886085956590485
+    },
+    "8k+": {
+     "more_tokens": -0.07254590795737928,
+     "rounds_changed": 0.9857053422370617
+    },
+    "everything": {
+     "more_tokens": -0.11315019459674441,
+     "rounds_changed": 0.9833179297597042
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": -0.06746506986027945,
+     "rounds_changed": 0.9235050478902408
+    },
+    "2k+": {
+     "more_tokens": -0.07169908485232113,
+     "rounds_changed": 0.9536438119879258
+    },
+    "8k+": {
+     "more_tokens": -0.03770875840701277,
+     "rounds_changed": 0.9407345575959933
+    },
+    "everything": {
+     "more_tokens": -0.07026789011675805,
+     "rounds_changed": 0.9428835489833641
+    }
+   }
+  },
+  "immediate-rate0.0001-steps1": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.028175228490387647,
+     "rounds_changed": 0.9431141599792907
+    },
+    "2k+": {
+     "more_tokens": -0.0037979165102082417,
+     "rounds_changed": 0.9826433807675722
+    },
+    "8k+": {
+     "more_tokens": 0.028224892314667877,
+     "rounds_changed": 0.9942612687813022
+    },
+    "everything": {
+     "more_tokens": -0.012038010283798755,
+     "rounds_changed": 0.9685304990757856
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.00672339531463389,
+     "rounds_changed": 0.8466217965311934
+    },
+    "2k+": {
+     "more_tokens": 0.024450428606679613,
+     "rounds_changed": 0.9446600546212448
+    },
+    "8k+": {
+     "more_tokens": 0.053653744426811756,
+     "rounds_changed": 0.9792362270450752
+    },
+    "everything": {
+     "more_tokens": 0.013912957018266527,
+     "rounds_changed": 0.9096580406654344
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": 0.00323563399516756,
+     "rounds_changed": 0.6931141599792907
+    },
+    "2k+": {
+     "more_tokens": 0.03398813419305003,
+     "rounds_changed": 0.8577691533707058
+    },
+    "8k+": {
+     "more_tokens": 0.06510239552633568,
+     "rounds_changed": 0.9409432387312187
+    },
+    "everything": {
+     "more_tokens": 0.023593079742052783,
+     "rounds_changed": 0.7989833641404805
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": 0.004958504044542494,
+     "rounds_changed": 0.3392441107947191
+    },
+    "2k+": {
+     "more_tokens": 0.03135963265349913,
+     "rounds_changed": 0.5900531838436107
+    },
+    "8k+": {
+     "more_tokens": 0.06260862994030077,
+     "rounds_changed": 0.7748330550918197
+    },
+    "everything": {
+     "more_tokens": 0.022435442174938213,
+     "rounds_changed": 0.5005083179297597
+    }
+   }
+  },
+  "immediate-rate0.0001-steps4": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.07490282592709319,
+     "rounds_changed": 0.9776727931659333
+    },
+    "2k+": {
+     "more_tokens": -0.06440365200785332,
+     "rounds_changed": 0.992309903694121
+    },
+    "8k+": {
+     "more_tokens": -0.0353661301292224,
+     "rounds_changed": 0.9981218697829716
+    },
+    "everything": {
+     "more_tokens": -0.0679526149825289,
+     "rounds_changed": 0.9870841035120148
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.045319886542704066,
+     "rounds_changed": 0.9553455863318664
+    },
+    "2k+": {
+     "more_tokens": -0.03432072010213606,
+     "rounds_changed": 0.9878180250107805
+    },
+    "8k+": {
+     "more_tokens": -0.006007708002720472,
+     "rounds_changed": 0.9971828046744574
+    },
+    "everything": {
+     "more_tokens": -0.03803869208261129,
+     "rounds_changed": 0.976224584103512
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.025065658157369473,
+     "rounds_changed": 0.9169039606523427
+    },
+    "2k+": {
+     "more_tokens": -0.011619049662586232,
+     "rounds_changed": 0.979804513439701
+    },
+    "8k+": {
+     "more_tokens": 0.012695533892541374,
+     "rounds_changed": 0.9953046744574291
+    },
+    "everything": {
+     "more_tokens": -0.01616431351382063,
+     "rounds_changed": 0.9573475046210721
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": -0.005399726862065343,
+     "rounds_changed": 0.7707092932953663
+    },
+    "2k+": {
+     "more_tokens": 0.01720863865077407,
+     "rounds_changed": 0.9398447606727037
+    },
+    "8k+": {
+     "more_tokens": 0.04677699690168518,
+     "rounds_changed": 0.9817404006677797
+    },
+    "everything": {
+     "more_tokens": 0.009566489588363966,
+     "rounds_changed": 0.8794593345656192
+    }
+   }
+  },
+  "immediate-rate0.0003-steps1": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.057064817732955145,
+     "rounds_changed": 0.9740486668392441
+    },
+    "2k+": {
+     "more_tokens": -0.04702335611368001,
+     "rounds_changed": 0.9902975420439845
+    },
+    "8k+": {
+     "more_tokens": -0.01586941736567672,
+     "rounds_changed": 0.9976001669449082
+    },
+    "everything": {
+     "more_tokens": -0.050417601772676915,
+     "rounds_changed": 0.984496303142329
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.031179745771614666,
+     "rounds_changed": 0.9419492622314264
+    },
+    "2k+": {
+     "more_tokens": -0.016972609941100107,
+     "rounds_changed": 0.9827871208854392
+    },
+    "8k+": {
+     "more_tokens": 0.014471397264414721,
+     "rounds_changed": 0.9943656093489148
+    },
+    "everything": {
+     "more_tokens": -0.021774949575296156,
+     "rounds_changed": 0.9682070240295748
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.014875512133627481,
+     "rounds_changed": 0.8804038312192597
+    },
+    "2k+": {
+     "more_tokens": 0.006233303650934996,
+     "rounds_changed": 0.9669038378611471
+    },
+    "8k+": {
+     "more_tokens": 0.041033779188392655,
+     "rounds_changed": 0.9896702838063439
+    },
+    "everything": {
+     "more_tokens": -0.0009019630124144201,
+     "rounds_changed": 0.9360212569316081
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": 0.0008614350246874672,
+     "rounds_changed": 0.6674216929847269
+    },
+    "2k+": {
+     "more_tokens": 0.028559473870548982,
+     "rounds_changed": 0.894602558574098
+    },
+    "8k+": {
+     "more_tokens": 0.0627597672485453,
+     "rounds_changed": 0.9643155258764607
+    },
+    "everything": {
+     "more_tokens": 0.019196897815402972,
+     "rounds_changed": 0.8134935304990758
+    }
+   }
+  },
+  "immediate-rate0.0003-steps4": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.10927618447315894,
+     "rounds_changed": 0.986862542065752
+    },
+    "2k+": {
+     "more_tokens": -0.08877898057054576,
+     "rounds_changed": 0.994789420727325
+    },
+    "8k+": {
+     "more_tokens": -0.04016473966598655,
+     "rounds_changed": 0.9990609348914858
+    },
+    "everything": {
+     "more_tokens": -0.09570750830942303,
+     "rounds_changed": 0.9919593345656192
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.08217249711104108,
+     "rounds_changed": 0.976702045042713
+    },
+    "2k+": {
+     "more_tokens": -0.06396378032164277,
+     "rounds_changed": 0.9927411240477217
+    },
+    "8k+": {
+     "more_tokens": -0.01586941736567672,
+     "rounds_changed": 0.9982262103505843
+    },
+    "everything": {
+     "more_tokens": -0.07011874662651629,
+     "rounds_changed": 0.9870147874306839
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.058808698392688305,
+     "rounds_changed": 0.9615583743204763
+    },
+    "2k+": {
+     "more_tokens": -0.04246371058588763,
+     "rounds_changed": 0.9905490872502516
+    },
+    "8k+": {
+     "more_tokens": -0.0006045492329781607,
+     "rounds_changed": 0.9974958263772955
+    },
+    "everything": {
+     "more_tokens": -0.04798869350302548,
+     "rounds_changed": 0.9801987060998152
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": -0.028091186048954723,
+     "rounds_changed": 0.9009836914315299
+    },
+    "2k+": {
+     "more_tokens": -0.009505519853233058,
+     "rounds_changed": 0.9796607733218341
+    },
+    "8k+": {
+     "more_tokens": 0.029547343761807603,
+     "rounds_changed": 0.9955133555926544
+    },
+    "everything": {
+     "more_tokens": -0.015787903752734297,
+     "rounds_changed": 0.9515711645101663
+    }
+   }
+  },
+  "immediate-rate0.001-steps1": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.09608152116818994,
+     "rounds_changed": 0.9842091638622832
+    },
+    "2k+": {
+     "more_tokens": -0.07851173169972857,
+     "rounds_changed": 0.9937113698433233
+    },
+    "8k+": {
+     "more_tokens": -0.03317463915967657,
+     "rounds_changed": 0.9986435726210351
+    },
+    "everything": {
+     "more_tokens": -0.08445072583165252,
+     "rounds_changed": 0.990318853974122
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.06582624225233744,
+     "rounds_changed": 0.970230390887911
+    },
+    "2k+": {
+     "more_tokens": -0.051722473151734276,
+     "rounds_changed": 0.9907646974270519
+    },
+    "8k+": {
+     "more_tokens": -0.012015416005440944,
+     "rounds_changed": 0.9977045075125208
+    },
+    "everything": {
+     "more_tokens": -0.05648987244680549,
+     "rounds_changed": 0.9834334565619224
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.04290366635150751,
+     "rounds_changed": 0.9464147035982398
+    },
+    "2k+": {
+     "more_tokens": -0.027540258987865978,
+     "rounds_changed": 0.9857337933017105
+    },
+    "8k+": {
+     "more_tokens": 0.010692964558301217,
+     "rounds_changed": 0.9965567612687813
+    },
+    "everything": {
+     "more_tokens": -0.03273344507258317,
+     "rounds_changed": 0.9716959334565619
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": -0.015884021430822567,
+     "rounds_changed": 0.8516049702303908
+    },
+    "2k+": {
+     "more_tokens": 0.0051175315688399186,
+     "rounds_changed": 0.9668319678022136
+    },
+    "8k+": {
+     "more_tokens": 0.04144940678606514,
+     "rounds_changed": 0.9914440734557596
+    },
+    "everything": {
+     "more_tokens": -0.0019814777989261667,
+     "rounds_changed": 0.9256931608133087
+    }
+   }
+  },
+  "immediate-rate0.001-steps4": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.1360437020695451,
+     "rounds_changed": 0.989968936060057
+    },
+    "2k+": {
+     "more_tokens": -0.12775590339988627,
+     "rounds_changed": 0.9962986919649274
+    },
+    "8k+": {
+     "more_tokens": -0.07545530114108667,
+     "rounds_changed": 0.9994782971619366
+    },
+    "everything": {
+     "more_tokens": -0.13055737052924632,
+     "rounds_changed": 0.9940388170055453
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.11211261687152012,
+     "rounds_changed": 0.9854387781516956
+    },
+    "2k+": {
+     "more_tokens": -0.10839082062890923,
+     "rounds_changed": 0.9951847060514589
+    },
+    "8k+": {
+     "more_tokens": -0.06162623743671125,
+     "rounds_changed": 0.9994782971619366
+    },
+    "everything": {
+     "more_tokens": -0.10964887361154513,
+     "rounds_changed": 0.9917051756007393
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.0912280701754386,
+     "rounds_changed": 0.9765726119596169
+    },
+    "2k+": {
+     "more_tokens": -0.09045263869368837,
+     "rounds_changed": 0.9936754348138566
+    },
+    "8k+": {
+     "more_tokens": -0.047721605078213554,
+     "rounds_changed": 0.9990609348914858
+    },
+    "everything": {
+     "more_tokens": -0.0907147524218062,
+     "rounds_changed": 0.9875693160813309
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": -0.05727492383653745,
+     "rounds_changed": 0.9460911208904996
+    },
+    "2k+": {
+     "more_tokens": -0.0598976493686232,
+     "rounds_changed": 0.9892194911599828
+    },
+    "8k+": {
+     "more_tokens": -0.026222322980427717,
+     "rounds_changed": 0.9971828046744574
+    },
+    "everything": {
+     "more_tokens": -0.05901110763898753,
+     "rounds_changed": 0.9738216266173753
+    }
+   }
+  },
+  "hindsight-rate3e-05-steps1": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": 0.0018699443218825507,
+     "rounds_changed": 0.8406031581672275
+    },
+    "2k+": {
+     "more_tokens": 0.022562198929287944,
+     "rounds_changed": 0.9130731637199943
+    },
+    "8k+": {
+     "more_tokens": 0.03937126879770271,
+     "rounds_changed": 0.9433430717863105
+    },
+    "everything": {
+     "more_tokens": 0.015567739552853612,
+     "rounds_changed": 0.8871996303142329
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": 0.0046223342788108,
+     "rounds_changed": 0.37587367331089827
+    },
+    "2k+": {
+     "more_tokens": 0.02378525678850755,
+     "rounds_changed": 0.5321977864021848
+    },
+    "8k+": {
+     "more_tokens": 0.04046701428247563,
+     "rounds_changed": 0.6318864774624374
+    },
+    "everything": {
+     "more_tokens": 0.017307746939007416,
+     "rounds_changed": 0.47638632162661737
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": 0.0026263262947788632,
+     "rounds_changed": 0.11551902666321512
+    },
+    "2k+": {
+     "more_tokens": 0.012638264545269234,
+     "rounds_changed": 0.20845910593646685
+    },
+    "8k+": {
+     "more_tokens": 0.02055467392125746,
+     "rounds_changed": 0.2731636060100167
+    },
+    "everything": {
+     "more_tokens": 0.009253998465952672,
+     "rounds_changed": 0.17527726432532348
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": 0.000903456245403929,
+     "rounds_changed": 0.011648977478643541
+    },
+    "2k+": {
+     "more_tokens": 0.003915930865045221,
+     "rounds_changed": 0.03694121029179244
+    },
+    "8k+": {
+     "more_tokens": 0.003778432706113504,
+     "rounds_changed": 0.046118530884808016
+    },
+    "everything": {
+     "more_tokens": 0.002897644953268373,
+     "rounds_changed": 0.027911275415896487
+    }
+   }
+  },
+  "hindsight-rate0.003-steps1": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.12074797772875302,
+     "rounds_changed": 0.9886098886875485
+    },
+    "2k+": {
+     "more_tokens": -0.13605982254932464,
+     "rounds_changed": 0.9954003162282593
+    },
+    "8k+": {
+     "more_tokens": -0.094574170634021,
+     "rounds_changed": 0.9974958263772955
+    },
+    "everything": {
+     "more_tokens": -0.1308840657935854,
+     "rounds_changed": 0.9929759704251386
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.08885387120495851,
+     "rounds_changed": 0.9775433600828372
+    },
+    "2k+": {
+     "more_tokens": -0.09523758435344226,
+     "rounds_changed": 0.9899022567198505
+    },
+    "8k+": {
+     "more_tokens": -0.054749489911584674,
+     "rounds_changed": 0.9910267111853088
+    },
+    "everything": {
+     "more_tokens": -0.09307974205278259,
+     "rounds_changed": 0.9854898336414049
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.05927093182056939,
+     "rounds_changed": 0.9463499870566917
+    },
+    "2k+": {
+     "more_tokens": -0.06571253848877254,
+     "rounds_changed": 0.9749532844616933
+    },
+    "8k+": {
+     "more_tokens": -0.028602735585279225,
+     "rounds_changed": 0.9743322203672788
+    },
+    "everything": {
+     "more_tokens": -0.06353512684298741,
+     "rounds_changed": 0.9647412199630314
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": -0.0314738943166299,
+     "rounds_changed": 0.8285011648977478
+    },
+    "2k+": {
+     "more_tokens": -0.023077170659485672,
+     "rounds_changed": 0.8776771596952709
+    },
+    "8k+": {
+     "more_tokens": 0.0034005894355021537,
+     "rounds_changed": 0.8645659432387313
+    },
+    "everything": {
+     "more_tokens": -0.025915456947245816,
+     "rounds_changed": 0.8601201478743068
+    }
+   }
+  },
+  "hindsight-rate0.0003-steps1-rank128": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.04658052316419792,
+     "rounds_changed": 0.9779316593321253
+    },
+    "2k+": {
+     "more_tokens": -0.044759626216352495,
+     "rounds_changed": 0.9900459968377174
+    },
+    "8k+": {
+     "more_tokens": 0.003551726743746694,
+     "rounds_changed": 0.9945742904841403
+    },
+    "everything": {
+     "more_tokens": -0.04537513138831283,
+     "rounds_changed": 0.9857208872458411
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": -0.02485555205378716,
+     "rounds_changed": 0.9259642764690655
+    },
+    "2k+": {
+     "more_tokens": -0.006941389779956871,
+     "rounds_changed": 0.9686646543050166
+    },
+    "8k+": {
+     "more_tokens": 0.03789768004231844,
+     "rounds_changed": 0.9766277128547579
+    },
+    "everything": {
+     "more_tokens": -0.012996789863924321,
+     "rounds_changed": 0.9534195933456562
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": -0.008467275974367056,
+     "rounds_changed": 0.819117266373285
+    },
+    "2k+": {
+     "more_tokens": 0.011769249750560568,
+     "rounds_changed": 0.9062814431507834
+    },
+    "8k+": {
+     "more_tokens": 0.05070656691604322,
+     "rounds_changed": 0.9256051752921536
+    },
+    "everything": {
+     "more_tokens": 0.004928837248941792,
+     "rounds_changed": 0.8751617375231053
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": 0.0010505305179115453,
+     "rounds_changed": 0.4930106135128139
+    },
+    "2k+": {
+     "more_tokens": 0.022605113240137756,
+     "rounds_changed": 0.6360500215610176
+    },
+    "8k+": {
+     "more_tokens": 0.04398095669916119,
+     "rounds_changed": 0.6776919866444073
+    },
+    "everything": {
+     "more_tokens": 0.015319167069117354,
+     "rounds_changed": 0.5849815157116451
+    }
+   }
+  },
+  "hindsight-rate0.0003-steps1-rank8": {
+   "0.0": {
+    "0-2k": {
+     "more_tokens": -0.011492803865952306,
+     "rounds_changed": 0.940913797566658
+    },
+    "2k+": {
+     "more_tokens": 0.002682144428113165,
+     "rounds_changed": 0.9648914762110105
+    },
+    "8k+": {
+     "more_tokens": 0.02901836318295171,
+     "rounds_changed": 0.9740191986644408
+    },
+    "everything": {
+     "more_tokens": -0.0021093150762762423,
+     "rounds_changed": 0.9563308687615527
+    }
+   },
+   "0.5": {
+    "0-2k": {
+     "more_tokens": 0.0026053156844206326,
+     "rounds_changed": 0.7461170075071188
+    },
+    "2k+": {
+     "more_tokens": 0.01944018281496422,
+     "rounds_changed": 0.8184202961046428
+    },
+    "8k+": {
+     "more_tokens": 0.04564346708985113,
+     "rounds_changed": 0.8535058430717863
+    },
+    "everything": {
+     "more_tokens": 0.013749609386096985,
+     "rounds_changed": 0.7926062846580406
+    }
+   },
+   "1.0": {
+    "0-2k": {
+     "more_tokens": 0.0052736631999159575,
+     "rounds_changed": 0.4528863577530417
+    },
+    "2k+": {
+     "more_tokens": 0.019665482946925727,
+     "rounds_changed": 0.544954721862872
+    },
+    "8k+": {
+     "more_tokens": 0.03559283609158921,
+     "rounds_changed": 0.6005843071786311
+    },
+    "everything": {
+     "more_tokens": 0.01480071588875316,
+     "rounds_changed": 0.5120841035120148
+    }
+   },
+   "2.0": {
+    "0-2k": {
+     "more_tokens": 0.00323563399516756,
+     "rounds_changed": 0.12347916127362153
+    },
+    "2k+": {
+     "more_tokens": 0.010299434603954554,
+     "rounds_changed": 0.15782664941785252
+    },
+    "8k+": {
+     "more_tokens": 0.015264868132698556,
+     "rounds_changed": 0.18572621035058431
+    },
+    "everything": {
+     "more_tokens": 0.007911707053776881,
+     "rounds_changed": 0.1455637707948244
+    }
+   }
+  }
+ },
+ "gpu_memory_peak_gb": 12.11
+}

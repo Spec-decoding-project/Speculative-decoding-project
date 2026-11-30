@@ -1,0 +1,122 @@
+{
+ "variant": "edit",
+ "training_sequences": 19857,
+ "validation_sequences": 300,
+ "total_steps": 39714,
+ "trainable_parameters": 9175040,
+ "validation": [
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 6.607083333333334,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.007689374682257277,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.032916666666666664,
+   "step": 0
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.06375,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.07733858668022364,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.16666666666666666,
+   "step": 4000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.06,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.07676664972038627,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.17333333333333334,
+   "step": 8000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.105,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.08362989323843406,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.18041666666666667,
+   "step": 12000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.13,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.08744280630401624,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.1875,
+   "step": 16000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.187916666666666,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.09627605490594804,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.20291666666666666,
+   "step": 20000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.190416666666667,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.09665734621250643,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.20083333333333334,
+   "step": 24000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.169583333333334,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.09347991865785454,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.20041666666666666,
+   "step": 28000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.20125,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.09830960854092519,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.2075,
+   "step": 32000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.21125,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.0998347737671581,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.20875,
+   "step": 36000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.556666666666667,
+   "tokens_per_round_with_trained_second_look": 7.215416666666667,
+   "tokens_per_round_with_untrained_second_look": 6.607083333333334,
+   "gain_trained": 0.10047025927808839,
+   "gain_untrained": 0.007689374682257277,
+   "second_draft_wins": 0.20708333333333334,
+   "step": 39714
+  }
+ ],
+ "step": 39714,
+ "loss": 2.18740528117109,
+ "hours": 2.597
+}

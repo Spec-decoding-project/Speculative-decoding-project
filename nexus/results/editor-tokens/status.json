@@ -1,0 +1,136 @@
+{
+ "read_tokens": "all",
+ "read_states": false,
+ "first_slot": 1,
+ "teacher": false,
+ "training_sequences": 19857,
+ "validation_sequences": 300,
+ "total_steps": 39714,
+ "editor_parameters": 3024384,
+ "validation": [
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.55875,
+   "gain_edited_replaces_first": 0.0,
+   "edited_better": 0.0,
+   "edited_worse": 0.0,
+   "drafts_changed": 0.0,
+   "gain_if_first_kept_as_backup": 0.0,
+   "step": 0
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.3425,
+   "gain_edited_replaces_first": -0.03297122165046695,
+   "edited_better": 0.10375,
+   "edited_worse": 0.15583333333333332,
+   "drafts_changed": 0.8241666666666667,
+   "gain_if_first_kept_as_backup": 0.03373356203544886,
+   "step": 4000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.285833333333334,
+   "gain_edited_replaces_first": -0.041611079346928426,
+   "edited_better": 0.11,
+   "edited_worse": 0.17291666666666666,
+   "drafts_changed": 0.83375,
+   "gain_if_first_kept_as_backup": 0.03703703703703698,
+   "step": 8000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.30625,
+   "gain_edited_replaces_first": -0.03849818944158567,
+   "edited_better": 0.12291666666666666,
+   "edited_worse": 0.18416666666666667,
+   "drafts_changed": 0.8470833333333333,
+   "gain_if_first_kept_as_backup": 0.041039324058191884,
+   "step": 12000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.32625,
+   "gain_edited_replaces_first": -0.03544882790165804,
+   "edited_better": 0.12125,
+   "edited_worse": 0.18083333333333335,
+   "drafts_changed": 0.8575,
+   "gain_if_first_kept_as_backup": 0.0425640048281557,
+   "step": 16000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.240833333333334,
+   "gain_edited_replaces_first": -0.048472142811765484,
+   "edited_better": 0.12666666666666668,
+   "edited_worse": 0.19541666666666666,
+   "drafts_changed": 0.8595833333333334,
+   "gain_if_first_kept_as_backup": 0.040785210596531396,
+   "step": 20000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.3175,
+   "gain_edited_replaces_first": -0.03678292357537638,
+   "edited_better": 0.13166666666666665,
+   "edited_worse": 0.19083333333333333,
+   "drafts_changed": 0.8558333333333333,
+   "gain_if_first_kept_as_backup": 0.0447874976176863,
+   "step": 24000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.315416666666667,
+   "gain_edited_replaces_first": -0.03710056540245221,
+   "edited_better": 0.12875,
+   "edited_worse": 0.19,
+   "drafts_changed": 0.86375,
+   "gain_if_first_kept_as_backup": 0.04440632742519535,
+   "step": 28000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.3525,
+   "gain_edited_replaces_first": -0.03144654088050314,
+   "edited_better": 0.13875,
+   "edited_worse": 0.18583333333333332,
+   "drafts_changed": 0.8625,
+   "gain_if_first_kept_as_backup": 0.04662982021472595,
+   "step": 32000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.336666666666667,
+   "gain_edited_replaces_first": -0.033860618766279105,
+   "edited_better": 0.13291666666666666,
+   "edited_worse": 0.1875,
+   "drafts_changed": 0.8616666666666667,
+   "gain_if_first_kept_as_backup": 0.04643923511848036,
+   "step": 36000
+  },
+  {
+   "rounds": 2400,
+   "tokens_per_round_first_draft": 6.55875,
+   "tokens_per_round_edited_draft": 6.35,
+   "gain_edited_replaces_first": -0.03182771107299409,
+   "edited_better": 0.13333333333333333,
+   "edited_worse": 0.1825,
+   "drafts_changed": 0.8595833333333334,
+   "gain_if_first_kept_as_backup": 0.046312178387650116,
+   "step": 39714
+  }
+ ],
+ "step": 39714,
+ "loss": 1.976413923544181,
+ "hours": 1.77
+}
