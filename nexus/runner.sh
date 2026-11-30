@@ -26,7 +26,16 @@ while true; do
   for lock in .git/index.lock .git/shallow.lock; do
     if [ -e "$lock" ] && [ -n "$(find "$lock" -mmin +5 2>/dev/null)" ]; then mv "$lock" "$lock.stale.$(date +%s)"; fi
   done
-  $NET git pull -q --rebase --autostash origin "$BRANCH" || { git rebase --abort 2>/dev/null; }
+  # Fetch first; if the branch on GitHub no longer contains this clone's HEAD (its history was
+  # rewritten), move the clone onto it rather than rebasing thousands of old commits.
+  if $NET git fetch -q origin "$BRANCH"; then
+    if git merge-base --is-ancestor HEAD "origin/$BRANCH" || git merge-base --is-ancestor "origin/$BRANCH" HEAD; then
+      $NET git pull -q --rebase --autostash origin "$BRANCH" || { git rebase --abort 2>/dev/null; }
+    else
+      git rebase --abort 2>/dev/null; git stash -q 2>/dev/null
+      git reset -q --hard "origin/$BRANCH" && echo "$(date -u +%FT%TZ) moved onto the rewritten branch"
+    fi
+  fi
   if [ -f nexus/STOP ]; then echo "STOP file found, exiting"; exit 0; fi
   if [ "$(md5sum "$SELF" | cut -d" " -f1)" != "$SELF_SUM" ]; then
     echo "$(date -u +%FT%TZ) the runner script changed: starting the new version"

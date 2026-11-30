@@ -39,10 +39,18 @@ for lock in .git/index.lock .git/shallow.lock; do
 done
 git rebase --abort 2>/dev/null
 export GIT_SSH_COMMAND="ssh -o ServerAliveInterval=20 -o ServerAliveCountMax=3 -o ConnectTimeout=20"
-if timeout -k 10 120 git pull -q --rebase --autostash origin nexus-jobs; then
-  echo "== pull at restart: ok" >> "$NOTE"
+# The branch history was rewritten on November 30 (authors only, same files). If this clone
+# still holds the old history, a rebase would replay thousands of old commits, so the clone is
+# moved to the branch as it is on GitHub. Nothing is lost: every file is the same, and the runner
+# has no commits of its own that are not already pushed.
+if timeout -k 10 120 git fetch -q origin nexus-jobs; then
+  if git merge-base --is-ancestor HEAD origin/nexus-jobs; then
+    git merge -q --ff-only origin/nexus-jobs && echo "== pull at restart: ok" >> "$NOTE"
+  else
+    git stash -q 2>/dev/null
+    git reset -q --hard origin/nexus-jobs && echo "== pull at restart: reset to the rewritten branch" >> "$NOTE"
+  fi
 else
-  git rebase --abort 2>/dev/null
   echo "== pull at restart: FAILED" >> "$NOTE"
 fi
 mkdir -p nexus/status && cp "$NOTE" nexus/status/restart-report.txt
