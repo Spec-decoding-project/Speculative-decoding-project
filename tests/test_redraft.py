@@ -325,7 +325,9 @@ def test_editor_shortcut_matches_full_output_head():
         improver = EditorImprover(editor)
         short = improver._logits(state, editor.coefficients(states, embeddings))
         assert improver.folded is not None
-        assert torch.allclose(full, short, atol=1e-9)
+        # The shortcut folds the output head into the editor in 32-bit numbers (EditorImprover._logits), so the two
+        # agree to about 1e-7, not to 64-bit precision. A limit of 1e-9 passed or failed with the machine's rounding.
+        assert torch.allclose(full, short, atol=1e-6)
 
 
 def test_editor_with_confidence_shortcut_and_margin():
