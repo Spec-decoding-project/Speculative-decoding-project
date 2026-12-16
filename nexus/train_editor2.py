@@ -23,6 +23,11 @@ Variants are written as  name:key=value,key=value;name:...  with keys
   width=256     layers=2           size of the editor
   kl=0.5        also imitate a trained second drafter (needs --teacher)
   lr=0.001
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/train_editor2.py --data-dir DATA_DIR --variants VARIANTS --out-dir OUT_DIR --status STATUS [options]
+    python nexus/train_editor2.py --help        # every option
+The exact command used on the cluster is in nexus/queue/editor2-a-reward.sbatch.
 """
 
 import argparse
@@ -229,6 +234,7 @@ def learning_rate_factor(step, total_steps, warmup=200):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

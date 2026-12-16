@@ -1,3 +1,17 @@
+"""Benchmark runner behind `dflash benchmark`, and the model-loading helpers the scripts share.
+
+Runs a set of benchmark prompts (DATASETS: GSM8K, MATH-500, HumanEval, ...) through plain DFlash
+decoding with one of three backends (Transformers, MLX, or an OpenAI-compatible server) and prints
+the speedup over decoding with the target alone and the accepted tokens per round.
+
+Usage:
+    dflash benchmark transformers --model Qwen/Qwen3-4B --draft z-lab/Qwen3-4B-DFlash-b16 \
+        --dataset gsm8k --max-samples 20
+
+Also used as a library: load_transformers_models, stop_token_ids, apply_chat_template and
+load_and_process_dataset are imported by the scripts in nexus/. From the upstream DFlash repository.
+"""
+
 from __future__ import annotations
 
 import argparse
@@ -65,6 +79,7 @@ def apply_chat_template(
     messages: list[dict],
     reasoning: str | None,
 ) -> str:
+    """The chat prompt for `messages` as text, with the model's reasoning mode set if `reasoning` is given."""
     return tokenizer.apply_chat_template(
         messages,
         tokenize=False,
@@ -74,6 +89,10 @@ def apply_chat_template(
 
 
 def load_transformers_models(model_id: str, draft_id: str, device):
+    """Load the target and the drafter (both in 16-bit, in eval mode, on `device`) and the tokenizer.
+
+    Returns (target, drafter, tokenizer). The drafter class is chosen from the checkpoint's config.
+    """
     import torch
     from transformers import (
         AutoConfig,
@@ -110,6 +129,7 @@ def load_transformers_models(model_id: str, draft_id: str, device):
 
 
 def load_mlx_models(model_id: str, draft_id: str, draft_bits: int | None):
+    """Load the target, the drafter (optionally quantized to draft_bits) and the tokenizer for the MLX backend."""
     import mlx.core as mx
     from mlx import nn
 
@@ -124,6 +144,7 @@ def load_mlx_models(model_id: str, draft_id: str, draft_bits: int | None):
 
 
 def stop_token_ids(model, tokenizer) -> list[int]:
+    """The token ids that end generation for this model, as a list."""
     token_ids = model.generation_config.eos_token_id or tokenizer.eos_token_id
     return [token_ids] if isinstance(token_ids, int) else list(token_ids)
 
@@ -140,6 +161,7 @@ def send_openai(
     timeout_s: int,
     reasoning: str | None = None,
 ) -> dict:
+    """Send one chat completion request to an OpenAI-compatible server and return its JSON response."""
     body: dict = {
         "model": model,
         "messages": messages,
@@ -161,6 +183,7 @@ def send_openai(
 
 
 def load_and_process_dataset(data_name: str) -> list[dict]:
+    """Load a benchmark by name (see DATASETS) and return its prompts as [{'turns': [text, ...]}]."""
     from datasets import load_dataset
 
     if data_name not in DATASETS:
@@ -417,6 +440,7 @@ def _run_openai(args: argparse.Namespace) -> None:
     ]
 
     def send_one(messages: list[dict], max_new_tokens=args.max_new_tokens) -> dict:
+        """Send one request with this benchmark run's settings."""
         return send_openai(
             args.base_url,
             messages,
@@ -472,6 +496,7 @@ def _run_openai(args: argparse.Namespace) -> None:
 
 
 def run(args: argparse.Namespace) -> None:
+    """Run the benchmark with the backend named in args.backend."""
     if args.backend == "transformers":
         _run_transformers(args)
     elif args.backend == "mlx":

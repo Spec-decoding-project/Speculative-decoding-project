@@ -13,6 +13,7 @@ from nexus import fit_gate
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     rows = []
     for path in sys.argv[1:]:
         with open(path) as handle:

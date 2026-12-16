@@ -52,6 +52,7 @@ class Ends:
     replace = True
 
     def __init__(self, budget, width=WIDTH):
+        """Set up the object from its settings (see the class docstring above)."""
         self.tree, self.width, self.rows = DraftTree(budget), width, []
 
     def begin(self, ids, prompt_length, repetition_from, answer):
@@ -132,6 +133,7 @@ def summary(table, width=WIDTH):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16", help='a drafter, or "opd" for Draft-OPD')

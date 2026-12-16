@@ -2,7 +2,7 @@
 
     python nexus/restart_probe.py --data-dir ~/specdec-data/long1 --results-dir nexus/results/NAME
 
-The study of why a second draft helps (docs/WHY_A_SECOND_DRAFT_HELPS.md) found that with the right
+The study of why a second draft helps (docs/notes/WHY_A_SECOND_DRAFT_HELPS.md) found that with the right
 token at the break the first draft's old tokens give 0.55 more tokens, a second pass that rewrites
 them inside the block 0.64, and the drafter in the next round, with the target's hidden states,
 2.03. So the one thing a second run can add that a swapped token or a tree cannot is a RESTART: the
@@ -95,6 +95,7 @@ class Restart:
     """The replay's plug-in: makes no second draft, measures the restarts of every round with a break."""
 
     def __init__(self, k=4, width=WIDTH, predictor=None, reanchor=False, more=False, second=None):
+        """Set up the object from its settings (see the class docstring above)."""
         self.inner, self.k, self.rows, self.width, self.predictor = SelfRedraft(), k, [], width, predictor
         self.second = second                   # a SEPARATE drafter for the restarts (a trained second drafter), or None
         self.arms = ARMS + (("predicted",) if predictor is not None else ())
@@ -310,6 +311,7 @@ def summary(table, columns=COLUMNS):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16", help='a drafter, or "opd" for Draft-OPD')

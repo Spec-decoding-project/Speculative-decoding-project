@@ -235,6 +235,7 @@ def _matches(proposed, truth):
 
 
 def _clock(device):
+    """The time now, after the GPU has finished its queued work."""
     import time
 
     if device.type == "cuda":

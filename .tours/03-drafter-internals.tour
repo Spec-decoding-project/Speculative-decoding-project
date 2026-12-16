@@ -11,7 +11,7 @@
     },
     {
       "file": "dflash/model.py",
-      "pattern": "^\\ \\ \\ \\ \\ \\ \\ \\ target_hidden\\ =\\ self\\.hidden_norm\\(self\\.fc\\(target_hidden\\)\\)$",
+      "pattern": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ target_hidden\\ =\\ self\\.hidden_norm\\(self\\.fc\\(target_hidden\\)\\)$",
       "title": "Project context into the draft width",
       "description": "The answer to 3A is `[1, 10, 32]`. `fc` compresses the concatenated feature width to the draft hidden width, followed by normalization. Separately, `noise_embedding` initializes the block states from the target anchor and mask-token embeddings. Thus the forward pass has two inputs with distinct roles: accepted-context features and a block to fill. The checkpoint configuration must make their widths compatible; arbitrary target and draft models are not interchangeable."
     },

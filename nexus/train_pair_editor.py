@@ -21,6 +21,11 @@ Variants are written as  name:key=value,key=value;name:...  with keys
   conf=full|fast  how the editor reads the first pass's confidence: probabilities and
                 entropy over the whole vocabulary (full), or only the gaps between the
                 top candidates' logits (fast, cheaper at decoding time)
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/train_pair_editor.py --data-dir DATA_DIR --variants VARIANTS --out-dir OUT_DIR --status STATUS [options]
+    python nexus/train_pair_editor.py --help        # every option
+The exact command used on the cluster is in nexus/queue/pair-editor-a.sbatch.
 """
 
 import argparse
@@ -206,6 +211,7 @@ def learning_rate_factor(step, total_steps, warmup=200):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

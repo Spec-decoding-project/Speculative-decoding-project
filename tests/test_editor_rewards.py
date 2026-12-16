@@ -1,4 +1,10 @@
-"""What the draft editor is rewarded for, and its keep-unless-sure rule."""
+"""Unit tests of the draft editor's training signal (editor-experiment/, dflash/draft_editor.py).
+
+Covers what the editor is rewarded for and its keep-unless-sure rule, on small hand-made cases.
+
+Run:
+    python -m pytest tests/test_editor_rewards.py -q
+"""
 
 import math
 import os

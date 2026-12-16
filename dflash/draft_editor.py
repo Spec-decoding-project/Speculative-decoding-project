@@ -57,6 +57,7 @@ class DraftEditor(nn.Module):
 
     def __init__(self, hidden_size, rank=256, block_size=16, heads=4, layers=2,
                  read_tokens="all", read_states=True, first_slot=1, normalize=False, confidence=False):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         if read_tokens not in ("all", "first", "none"):
             raise ValueError("read_tokens must be 'all', 'first' or 'none'")
@@ -128,6 +129,7 @@ def keep_unless_sure(logits, draft_tokens, margin):
 
 
 def save_editor(editor, path, margin=0.0):
+    """Save the editor's settings, its margin and its weights to `path`."""
     torch.save({
         "config": editor.config, "margin": float(margin),
         "state": {k: v.detach().cpu() for k, v in editor.state_dict().items()},
@@ -135,6 +137,7 @@ def save_editor(editor, path, margin=0.0):
 
 
 def load_editor(path, device, dtype):
+    """Load an editor saved by save_editor, in eval mode on `device` with number type `dtype`."""
     saved = torch.load(path, map_location="cpu")
     editor = DraftEditor(**saved["config"])
     editor.load_state_dict(saved["state"])
@@ -152,12 +155,14 @@ class EditorImprover:
     """
 
     def __init__(self, editor, replace=True, margin=None):
+        """Set up the object from its settings (see the class docstring above)."""
         self.editor = editor
         self.replace = replace
         self.margin = float(getattr(editor, "margin", 0.0)) if margin is None else float(margin)
         self.folded = None  # output head folded into the editor: (vocabulary, rank)
 
     def start(self, first_drafter):
+        """Nothing to prepare at the start of an answer (kept for the plug-in interface)."""
         pass
 
     def _logits(self, s, coefficients):

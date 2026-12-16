@@ -1,3 +1,17 @@
+"""Command line of the dflash package: `dflash generate` and `dflash benchmark`.
+
+Usage:
+    dflash generate transformers --model Qwen/Qwen3-4B --draft z-lab/Qwen3-4B-DFlash-b16 \
+        "What is 17 * 23?" --check-greedy
+    dflash benchmark transformers --model Qwen/Qwen3-4B --draft z-lab/Qwen3-4B-DFlash-b16 \
+        --dataset gsm8k --max-samples 20
+    dflash generate --help            # every option
+
+The first argument after the command is the backend: transformers, mlx or openai. --check-greedy
+compares the output with the target decoding alone (dflash/validation.py). Model libraries are
+imported only when a command runs, so --help is instant. From the upstream DFlash repository.
+"""
+
 from __future__ import annotations
 
 import argparse
@@ -156,6 +170,9 @@ def _generate_openai(args) -> None:
 
 
 def main(argv=None) -> None:
+    """Entry point of the `dflash` command: check the options, then generate one response or run a
+    benchmark with the chosen backend.
+    """
     parser = _parser()
     args = parser.parse_args(argv)
     if args.backend != "openai" and args.draft is None:

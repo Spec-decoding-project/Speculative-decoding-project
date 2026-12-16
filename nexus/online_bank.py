@@ -9,6 +9,11 @@ are scored at the same rounds and can be compared directly.
 
 Only answers from the validation part are used here (the same fixed split as
 nexus/fit_gate.py), so that the test part stays untouched for the final numbers.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/online_bank.py --data-dir DATA_DIR --results-dir RESULTS_DIR [options]
+    python nexus/online_bank.py --help        # every option
+The exact command used on the cluster is in nexus/queue/online-bank-0.sbatch.
 """
 
 import argparse
@@ -70,6 +75,7 @@ def run(draft, target, stops, answers, bank, args, device, report):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

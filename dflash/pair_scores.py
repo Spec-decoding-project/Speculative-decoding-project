@@ -3,7 +3,7 @@
 A second drafter (restart_layers.py) corrects the first run's probabilities at a place once it knows
 the tokens before the place. Trained at every place it is right far more often than the first run
 after a branch has left the first run's first choices, but its pass through a layer costs more of a
-round than the tokens it adds (docs/SECOND_DRAFTER_RESEARCH.md). Most of what "knowing the tokens
+round than the tokens it adds (docs/notes/SECOND_DRAFTER_RESEARCH.md). Most of what "knowing the tokens
 before" gives lies in the token right before and the one before that (DSpark's pair table gets
 nearly what its recurrent head gets, arXiv 2607.05147). That part needs no pass:
 
@@ -26,11 +26,22 @@ from torch import nn
 
 
 class PairScores(nn.Module):
+    """Trained corrections to a candidate's score from the two tokens before it, without a second pass.
+
+    The change for a candidate after the token before it (and the one two before) is a dot
+    product of small codes: a code of the earlier token, scaled by the first run's own state
+    at the place, with a code of the candidate (the formula is in the module header). `tables`
+    gives the change for all candidates of all places at once. on_path and off_path weight
+    the counts' lift on and off the first draft's own path. `sizes` holds the constructor's
+    settings and is saved with the weights.
+    """
     def __init__(self, size: int, rank: int = 256, hidden: int = 1024, on_path: float = 0.3, off_path: float = 0.6,
                  sure: bool = False, sure_inputs: str = "all", sure_scalar: bool = False, branch: bool = False):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
 
         def code(last_zero: bool = False):
+            """A small network from a token's vector to its low-rank code (with last_zero, it starts at zero)."""
             layers = nn.Sequential(nn.Linear(size, hidden, bias=False), nn.SiLU(), nn.Linear(hidden, rank, bias=False))
             if last_zero:
                 nn.init.zeros_(layers[2].weight)
@@ -42,7 +53,7 @@ class PairScores(nn.Module):
         # first choice there. Without it the scores cannot tell a token the first run was sure of (nothing to
         # correct: its states were made expecting it) from one it did not expect; on the same rounds they got less
         # far than DDTree in 13% of the rounds and shortened the chain of first choices
-        # (docs/SECOND_DRAFTER_RESEARCH.md, the diagnosis). The three numbers scale the token's code, by 1 at the
+        # (docs/notes/SECOND_DRAFTER_RESEARCH.md, the diagnosis). The three numbers scale the token's code, by 1 at the
         # start; they are numbers of a place's candidate, so the tables keep their form.
         # To learn which of the three numbers matter, and whether they matter as a shape (one scale per rank) or
         # only as a strength (one scale for the whole code): sure_inputs names the numbers kept, "all" or a
@@ -63,6 +74,10 @@ class PairScores(nn.Module):
                 self.sizes["sure_scalar"] = True
 
             def scale():
+                """A small network, starting at zero, from the three numbers that say how the first run stood
+                to a token (its log-probability, whether it was the first choice, the first choice's
+                log-probability) to a scale of that token's code.
+                """
                 layers = nn.Sequential(nn.Linear(3, 32), nn.SiLU(), nn.Linear(32, 1 if sure_scalar else rank))
                 nn.init.zeros_(layers[2].weight)
                 nn.init.zeros_(layers[2].bias)
@@ -71,7 +86,7 @@ class PairScores(nn.Module):
             self.sure_before, self.sure_two = scale(), scale()
         # branch: the strength of the whole correction is a learned function of how far the branch has strayed from
         # the first run's path of first choices, which a flag about the token before cannot say (the first run's
-        # states get staler with every token of a detour, docs/WHY_A_SECOND_DRAFT_HELPS.md): four numbers of the
+        # states get staler with every token of a detour, docs/notes/WHY_A_SECOND_DRAFT_HELPS.md): four numbers of the
         # branch, branch_inputs(): places since its first fork, places since its last fork, forks so far, and the
         # sum over its tokens of the first run's log-probability of the token taken minus its first choice's.
         # The gate is 1 + tanh(mlp(numbers)), 1 at the start.
@@ -91,6 +106,7 @@ class PairScores(nn.Module):
         self.off_path = nn.Parameter(torch.tensor(float(off_path)))
 
     def _unit(self, vectors: torch.Tensor) -> torch.Tensor:
+        """The vectors scaled to mean square 1."""
         vectors = vectors.float()
         return vectors * torch.rsqrt(vectors.pow(2).mean(dim=-1, keepdim=True) + 1e-6)
 
@@ -147,11 +163,13 @@ class PairScores(nn.Module):
 
 
 def save_pair_scores(path: str, scores: PairScores, notes: dict | None = None) -> None:
+    """Save the scores' settings, weights (as 16-bit numbers) and notes to `path`."""
     torch.save({"sizes": scores.sizes, "state": {name: value.detach().half().cpu() for name, value in scores.state_dict().items()},
                 "notes": notes or {}}, path)
 
 
 def load_pair_scores(path: str, device) -> tuple[PairScores, dict]:
+    """Load scores saved by save_pair_scores; returns (the scores in eval mode on `device`, their notes)."""
     saved = torch.load(path, map_location="cpu", weights_only=False)
     scores = PairScores(**saved["sizes"])
     scores.load_state_dict({name: value.float() for name, value in saved["state"].items()})

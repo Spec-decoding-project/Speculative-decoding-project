@@ -5,6 +5,11 @@ come from the target (greedy, thinking off), not from the original datasets.
 None of the evaluation sets (GSM8K test, MATH-500, HumanEval, MT-Bench) is used.
 
 Each shard is saved as a torch file: {"sequences": [int32 tensor], "prompt_lengths": [int], "sources": [str]}.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/gen_data.py --out-dir OUT_DIR --status STATUS [options]
+    python nexus/gen_data.py --help        # every option
+The exact command used on the cluster is in nexus/queue/gen-data-0.sbatch.
 """
 
 import argparse
@@ -63,6 +68,7 @@ def load_prompts(total, seed):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--total", type=int, default=21000, help="prompts across all shards")

@@ -142,6 +142,7 @@ class TeachSecond:
     def __init__(self, second, predictor, optimizer, drafter, target, every=8, window=2048, vector_weight=0.1, decay=0.8,
                  width=16, seed=0, compare_every=4, train_predictor=True, distill=0.0, real_share=0.0, earlier=True,
                  none_share=0.0):
+        """Set up the object from its settings (see the class docstring above)."""
         self.second, self.predictor, self.optimizer, self.drafter, self.target = second, predictor, optimizer, drafter, target
         self.every, self.window, self.vector_weight, self.width = every, window, vector_weight, width
         self.compare_every, self.train_predictor = compare_every, train_predictor
@@ -327,6 +328,13 @@ def more_answers(folders, held_out, seen):
 
 
 def main():
+    """Train the second drafter's layers and measure them.
+
+    Loads the target and the drafter, builds the layers (dflash/restart_layers.py) and the
+    state predictor, trains on the training answers for --max-hours, saves warm-<name>.pt
+    to --adapter-dir, measures the result on validation answers and writes status.json to
+    --results-dir.
+    """
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16", help='a drafter, or "opd" for Draft-OPD')
@@ -414,6 +422,7 @@ def main():
     curve, started = [], time.time()
 
     def report(done, learned, measured=None):
+        """Write status.json: the settings, the progress, the training curve and the validation numbers."""
         status = {"done": done, "answers": learned, "answers_to_learn_from": len(answers), "part": args.part,
                   "hours": round((time.time() - started) / 3600, 3), "draft": args.draft, "save": args.save,
                   "layers": args.layers, "of_the_drafters_layers": len(draft.layers), "rank": args.rank, "rate": args.rate,
@@ -431,6 +440,7 @@ def main():
         write_json(status_path, status, indent=1)
 
     def save(learned):
+        """Save the layers as warm-<name>.pt and, if it was trained too, the predictor as restart-<name>.pt."""
         notes = {"draft": args.draft, "answers": learned, "rounds": teach.rounds, "predictor": args.predictor,
                  "predictor_trained_too": not args.freeze_predictor, "curve_end": curve[-1] if curve else None}
         save_restart_layers(os.path.join(args.adapter_dir, f"warm-{args.save}.pt"), second, notes)

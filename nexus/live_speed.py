@@ -30,6 +30,14 @@ of them the pass itself decided otherwise. --free turns this off.
 Decoding is lossless whatever the setting, so every setting should write the same tokens; this
 is checked against the plain drafter's output and the saved answer. The order of the settings
 changes from prompt to prompt, so that no setting always runs first.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    # wall-clock speed of plain DFlash, DLayer as a second drafter and DDTree on 8 long answers:
+    python nexus/live_speed.py --draft opd --data-dir DATA/long1 --results-dir OUT --part validation \
+        --rank 16 --min-tokens 2000 --max-answers 8 --count-data DATA/think1 \
+        --settings "plain,plain+restart4n~opd-r1,plain+tree63"
+    python nexus/live_speed.py --help        # every option
+The exact command used on the cluster is in nexus/queue/cmp1-small.sbatch.
 """
 
 import argparse
@@ -82,6 +90,10 @@ def by_position(round_clock):
 
 
 def summarize(records, names):
+    """Per setting and per group of rounds: rounds, tokens per round, tokens per second and
+    milliseconds per round, and how many more tokens per round and per second than plain
+    decoding on the same answers.
+    """
     out = {}
     for name in names:
         rows = {}
@@ -143,6 +155,12 @@ def by_source(records, names):
 
 
 def main():
+    """Decode each answer's prompt with every setting and time it.
+
+    Plain decoding goes first; the settings with alternatives follow its answer (unless
+    --free), and their order is rotated from answer to answer. status.json and answers.json
+    are written to --results-dir after every answer.
+    """
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16", help='a drafter, or "opd" for Draft-OPD')
@@ -202,6 +220,7 @@ def main():
         assert swap is None or trainers[base].optimizer is None, f"{name}: the swap goes with a drafter that does not learn"
 
     def improver_of(name):
+        """The plug-in of a setting, started for a new answer, and its context window."""
         base, swap = swaps[name]
         trainer = trainers[base]
         trainer.begin()
@@ -209,8 +228,11 @@ def main():
         return (trainer if trainer.optimizer is not None else swap), int(trainer.context_window or 0)
 
     def decode(name, prompt, plain_ids=None):
+        """Decode one prompt with a setting; returns (the result, its timers, its clock of rounds)."""
         improver, window = improver_of(name)
         timers, round_clock = {}, []
+        if hasattr(improver, "round_timers"):                       # the tree and the second drafter timed apart
+            improver.round_timers = timers
         follow = plain_ids if swaps[name][1] is not None and not args.free else None
         result = dflash_generate_redraft(draft, target, prompt, args.max_new_tokens, stops, improver=improver,
                                          block_size=16, return_stats=True, timers=timers, round_clock=round_clock,
@@ -218,6 +240,7 @@ def main():
         return result, timers, round_clock
 
     def report(done):
+        """Write status.json (the summary by setting and by source) and answers.json (every answer's record)."""
         status = {"done": done, "answers": len(records), "hours": round((time.time() - started) / 3600, 3),
                   "settings": settings, "settings_from": settings_from, "saved_adapters_used": started_from,
                   "counts_from": FOLLOW.get("from"),

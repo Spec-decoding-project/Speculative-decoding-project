@@ -33,6 +33,10 @@ the drafter's ranking (first pass, and each second pass), and the kind of error.
 
 The rounds are saved as tables (rounds-N.npz, COLUMNS) and a sample of rounds as text
 (examples-N.json) to read. nexus/why_report.py turns the tables into the comparison.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/why_redraft.py --data-dir DATA_DIR --results-dir RESULTS_DIR [options]
+    python nexus/why_redraft.py --help        # every option
 """
 
 import argparse
@@ -70,6 +74,7 @@ class Why:
     """The plug-in that makes all the second drafts of a round. It never changes the decoding."""
 
     def __init__(self, second=None, control=None, tokenizer=None, examples_every=0, k=4, edit=None):
+        """Set up the object from its settings (see the class docstring above)."""
         self.inner = SelfRedraft(keep=1)
         self.second = None if second is None else SelfRedraft(model=second, keep=1)
         self.control = None if control is None else SelfRedraft(model=control, keep=1)
@@ -281,6 +286,7 @@ def summary(table):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16", help='a drafter, or "opd" for Draft-OPD')

@@ -1,4 +1,10 @@
-"""Gate fitting on recorded rounds: the scoring walk and the inputs are checked on small cases."""
+"""Unit tests of gate fitting on recorded rounds (nexus/fit_gate.py).
+
+The scoring walk and the gate's inputs are checked on small hand-made cases.
+
+Run:
+    python -m pytest tests/test_fit_gate.py -q
+"""
 
 import glob
 import json

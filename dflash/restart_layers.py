@@ -45,6 +45,7 @@ class CandidateScores(nn.Module):
     in the same way. Nothing here reads the whole vocabulary."""
 
     def __init__(self, size: int, on_path: float = 0.3, off_path: float = 0.6, own: bool = False):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         # own: for a layer that starts from NEW weights (the control of nexus/train_every.py --fresh). Its states
         # mean nothing to the output head at first, so its correction is read through a map of its own that
@@ -85,23 +86,42 @@ def candidate_scores(drafter: nn.Module, output_head: nn.Module, states: torch.T
 
 
 def _draft_setting(drafter, name, default=None):
+    """A setting of the drafter's configuration (see dflash.model._draft_value)."""
     from .model import _draft_value
 
     return _draft_value(drafter.config, name, default)
 
 
 def _capped(drafter) -> bool:
+    """Whether the drafter caps its output scores (final_logit_softcapping)."""
     cap = _draft_setting(drafter, "final_logit_softcapping")
     return cap is not None and float(cap) > 0
 
 
 def _multiplier(drafter) -> float:
+    """The number the drafter multiplies its output scores by."""
     return float(_draft_setting(drafter, "output_multiplier", 1.0))
 
 
 class RestartLayers(nn.Module):
+    """DLayer: copies of the drafter's last `count` layers with low-rank (LoRA) updates.
+
+    The copies go on from what the drafter's earlier layers gave in the first draft's pass, with
+    the restart's first token written in at its place (see enter and enter_block), and give new
+    predictions for the places after it. Only the low-rank updates and a few small maps are
+    trained; the drafter is never changed.
+
+        count            how many of the drafter's last layers are copied (1 for DLayer)
+        rank             rank of the low-rank updates
+        reveal           the known tokens of the block are written in at their places
+        states_in_block  stand-ins of the target's states are written into the block too
+        scores           the layers correct the first draft's candidate scores instead of
+                         predicting over the whole vocabulary (the corrector; CandidateScores)
+        fresh, full      controls: a new layer, or the copied layer with all weights trained
+    """
     def __init__(self, drafter: nn.Module, count: int = 1, rank: int = 64, seed: int = 0, reveal: bool = False,
                  states_in_block: bool = False, scores: bool = False, fresh: bool = False, full: bool = False):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         total = len(drafter.layers)
         if not 1 <= count <= total or (count == total and not reveal):
@@ -200,6 +220,8 @@ class RestartLayers(nn.Module):
         return torch.cat((states[..., :1, :], written, states[..., 1 + known :, :]), dim=-2)
 
     def _written(self, states, tokens_in, mask_in):
+        """States with the mask's embedding replaced by the given tokens' embeddings, plus the trained map of the tokens.
+        """
         unit = tokens_in.float() * tokens_in.float().pow(2).mean(dim=-1, keepdim=True).clamp_min(1e-8).rsqrt()
         added = self.token_up(self.token_down(unit.to(self.token_down.weight.dtype)))
         return states + (tokens_in - mask_in).to(states.dtype) + added.to(states.dtype)

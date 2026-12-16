@@ -1,5 +1,13 @@
-"""Running the drafter more than once in a round: redrafts from the likely breaks of the first
-draft (as D2SD places them), all in one pass, and one redraft after the other."""
+"""Unit tests of running the drafter more than once in a round (dflash/redraft.py: Branches, Chain,
+the draft tree; nexus/redraft_long.py: make_method).
+
+Covers: redrafts from the likely breaks of the first draft (as D2SD places them), all in one pass
+and one after the other; the tree of drafts and the mask that keeps branches apart; and that every
+variant still writes exactly what the target writes alone.
+
+Run:
+    python -m pytest tests/test_branches.py -q
+"""
 
 import time
 from types import SimpleNamespace

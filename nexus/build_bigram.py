@@ -1,6 +1,12 @@
 """Count which token follows which in the target's own training answers, and save
 the table for the left-to-right editor (dflash/pair_editor.py). The held-out
-answers used for validation are left out."""
+answers used for validation are left out.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/build_bigram.py --data-dir DATA_DIR --out OUT --vocabulary VOCABULARY [options]
+    python nexus/build_bigram.py --help        # every option
+The exact command used on the cluster is in nexus/queue/bigram-editor.sbatch.
+"""
 
 import argparse
 

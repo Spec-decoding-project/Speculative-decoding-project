@@ -81,6 +81,13 @@ methods can be compared in real time before any of them is built into decoding: 
 check and the first draft as measured by text length on this GPU type (nexus/cost_check.py),
 plus the extra drafter pass as timed in this run. It assumes that checking the redrafts next to
 the first draft costs no more than checking the first draft alone.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    # replay saved answers and count the tokens each method would have accepted per round:
+    python nexus/redraft_long.py --draft opd --data-dir DATA/long1 --results-dir OUT --part validation \
+        --settings "plain,tree63,restart4n~opd-r1,tree63m_restart4n~opd-r1"
+    python nexus/redraft_long.py --help        # every option
+The exact command used on the cluster is in nexus/queue/abl1-top1.sbatch.
 """
 
 import argparse
@@ -151,16 +158,20 @@ class TrueBreak:
     saved answer. Decoding cannot do this: it shows the most that finding the break could give."""
 
     def __init__(self, model=None, differ=None):
+        """Set up the object from its settings (see the class docstring above)."""
         self.inner = SelfRedraft(model=model, keep=1)
         self.differ = differ
         self.answer = None      # (1, length): the prompt and the answer, set before the replay
         self.kept = []
 
     def start(self, first_drafter):
+        """Begin a new answer: prepare the second drafter and forget the last round's break."""
         self.inner.start(first_drafter)
         self.kept = []
 
     def __call__(self, s):
+        """One redraft from the place where the saved answer shows the first draft breaks (None if it does not break inside the block).
+        """
         width = s.block_ids.shape[1]
         own = _matches(s.block_ids[:, 1:], self.answer[:, s.start + 1 : s.start + width])
         if not lowest_break(self.inner, self.differ) <= own <= width - 2:
@@ -228,6 +239,7 @@ def make_method(name, ckpt_dir, like=None):
     """The plug-in of a method name (None for "plain"). like: the first drafter, whose number
     type and device a saved second drafter takes."""
     def saved(folder):
+        """Load a saved second drafter from `folder` (a path, or a name in the checkpoint folder)."""
         path = os.path.expanduser(folder)
         model = bench_redraft.load_second(path if os.path.isdir(path) else os.path.join(ckpt_dir, folder))
         return model if like is None else model.to(like.fc.weight)     # not an add-on's weights: they are 32-bit
@@ -350,13 +362,15 @@ def make_method(name, ckpt_dir, like=None):
             method.cheap.pairs = pairs
             method.mix = {"t": "teacher_order", "c": "cheap_order", "b": "cheap_both", "x": "teacher_both"}[found[8]]
         return method
-    found = re.fullmatch(r"(c?)tree(\d+)_((?:restart|echo|reanchor).+)", name)
+    found = re.fullmatch(r"(c?)tree(\d+)(m?)_((?:restart|echo|reanchor|branches).+)", name)
     if found:                                                       # DDTree with restarts on top, in the same check
         from dflash.redraft import CountTree, TreeWithRestarts
 
-        # ctreeB_...: the tree is the tree with counts (the paper's weights)
+        # ctreeB_...: the tree is the tree with counts (the paper's weights). treeBm_...: a matched budget, B nodes
+        # in all, the second drafter's rows taking the place of the tree's least likely nodes. _branchesK@SAVED:
+        # the rows of a saved second drafter (D2SD) redrafting from the K likely breaks.
         tree = CountTree(int(found[2]), FOLLOW.get("counts")) if found[1] else DraftTree(int(found[2]))
-        return TreeWithRestarts(tree, make_method(found[3], ckpt_dir, like))
+        return TreeWithRestarts(tree, make_method(found[4], ckpt_dir, like), total=int(found[2]) if found[3] else None)
     found = re.fullmatch(r"restart(\d+)p([ex]?)(m?)(?:c(\d))?(?:r(\d+))?(s?)(?:t(\d+))?(?:b(\d+))?(?:v(\d+))?(?:g(\d+))?@(.+)", name)
     if found:                                                       # a restart with predicted states
         from dflash.stand_in import load_predictor
@@ -375,6 +389,18 @@ def make_method(name, ckpt_dir, like=None):
             from dflash.restart_layers import load_restart_layers
 
             method.second = load_restart_layers(os.path.join(ckpt_dir, f"warm-{second}.pt"), like)[0].merge()
+        return method
+    if "~" in name and "@" not in name and name.startswith("restart"):
+        # restartK...~SECOND: a restart that writes its new tokens through the tiny second drafter
+        # warm-SECOND.pt (dflash/restart_layers.py) instead of the whole drafter: the small second
+        # drafter run as a real second drafter, at the K likely breaks, with no predicted states.
+        from dflash.restart_layers import load_restart_layers
+
+        base, _, small = name.partition("~")
+        method = make_method(base, ckpt_dir, like)
+        if not isinstance(method, Restarts):
+            raise ValueError(f"cannot read the method {name}: ~SECOND goes after a restart")
+        method.second = load_restart_layers(os.path.join(ckpt_dir, f"warm-{small}.pt"), like)[0].merge()
         return method
     body, _, second = name.partition("@")
     model = saved(second) if second else None
@@ -431,6 +457,7 @@ class Watched:
     and the tokens that added."""
 
     def __init__(self, improver, ids, prompt_length, repetition_from, block=16, features=None):
+        """Set up the object from its settings (see the class docstring above)."""
         self.improver = improver
         if hasattr(improver, "features"):                       # a restart with the answer's real states
             improver.features = features
@@ -445,9 +472,12 @@ class Watched:
             improver.answer = ids
 
     def start(self, first_drafter):
+        """Begin a new answer (passed on to the watched plug-in)."""
         self.improver.start(first_drafter)
 
     def __call__(self, s):
+        """Run the method's plug-in for this round, time it, and count how its rows did against the saved answer; returns the rows.
+        """
         clock = _clock(s.block_ids.device)
         drafts = self.improver(s)
         seconds = _clock(s.block_ids.device) - clock
@@ -549,6 +579,7 @@ def time_the_passes(target, draft, ids, features, lengths, repeats=24, skip=4, b
     cache, target_cache, held, rows = _make_cache(draft.config), _make_cache(target.config), 0, []
 
     def timed(work):
+        """The median time in milliseconds of `repeats` runs of `work`, without the first few (slower) ones."""
         times = []
         for _ in range(repeats):
             start = _clock(device)
@@ -564,6 +595,7 @@ def time_the_passes(target, draft, ids, features, lengths, repeats=24, skip=4, b
         noise = _raw_input_embeddings(target, block_ids, scale)
 
         def first(new=features[:, :0], begin=length):
+            """One first-draft pass of the drafter at this context length; the cache is left as it was."""
             states = draft(target_hidden=new, noise_embedding=noise, position_ids=positions[:, begin : length + block],
                            past_key_values=cache, use_cache=True)[:, -block:, :]
             logits = draft.compute_logits(states[:, 1:, :], head)
@@ -594,6 +626,7 @@ def time_the_passes(target, draft, ids, features, lengths, repeats=24, skip=4, b
                 break
 
             def check():
+                """One checking pass of the target over `tokens` tokens; the cache is left as it was."""
                 output = target(ids[:, length : length + tokens], position_ids=positions[:, length : length + tokens],
                                 past_key_values=target_cache, use_cache=True, output_hidden_states=True)
                 output.logits.argmax(dim=-1)
@@ -623,6 +656,11 @@ def find_drafter(name):
 
 
 def main():
+    """Replay the saved answers with every setting and count what each would have accepted.
+
+    Writes status.json (tokens per round by setting, with estimates in real time from the
+    measured pass times) and answers.json to --results-dir after every answer.
+    """
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16", help='a drafter, or "opd" for Draft-OPD')
@@ -693,6 +731,7 @@ def main():
     records, started = [], time.time()
 
     def report(done):
+        """Write status.json and answers.json with everything measured so far."""
         status = {"done": done, "answers": len(records), "answers_in_this_job": len(answers), "part": args.part,
                   "hours": round((time.time() - started) / 3600, 3), "draft": args.draft,
                   "settings": settings, "settings_from": settings_from, "saved_adapters_used": saved_notes,

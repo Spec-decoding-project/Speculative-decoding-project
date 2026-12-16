@@ -18,6 +18,11 @@ import torch
 
 
 class Shortlist:
+    """The output head restricted to a short list of tokens (see the module header).
+
+    Scores only the listed tokens, plus any added for a call, so finding the best token costs
+    far less than reading the whole vocabulary.
+    """
     def __init__(self, head, tokens: torch.Tensor):
         """head: the output head (a linear layer without bias); tokens: the listed tokens' numbers."""
         if getattr(head, "bias", None) is not None:
@@ -43,6 +48,7 @@ class Shortlist:
 
 
 def _scores(self, states, also):
+    """Scores of the listed tokens and of the tokens `also` (each once), and which tokens they are."""
     scores, tokens = states @ self.weight.T, self.tokens
     if also is not None:
         more = also.flatten()
@@ -80,5 +86,6 @@ def common_tokens(path: str, most: int) -> torch.Tensor:
 
 
 def save_counts(path: str, counts: torch.Tensor, notes: dict | None = None) -> None:
+    """Save token counts and notes to `path` (through a temporary file, so a reader never sees half a file)."""
     torch.save({"counts": counts.to(torch.int32), "notes": notes or {}}, path + ".tmp")
     os.replace(path + ".tmp", path)

@@ -51,6 +51,7 @@ class Teach:
     predictor the round's first token and accepted draft tokens with their real vectors."""
 
     def __init__(self, predictor, optimizer, every=8, width=16):
+        """Set up the object from its settings (see the class docstring above)."""
         self.predictor, self.optimizer, self.every, self.width = predictor, optimizer, every, width
         self.rounds = self.examples = self.steps = 0
         self.recent = []            # [loss, loss of repeating the last real vector, likeness to the real vector]
@@ -137,6 +138,7 @@ class TeachByTokens:
 
     def __init__(self, predictor, optimizer, drafter, target, every=8, window=2048, vector_weight=0.1, decay=0.8, width=16, seed=0,
                  compare_every=4, where="breaks", earlier=True):
+        """Set up the object from its settings (see the class docstring above)."""
         self.predictor, self.optimizer, self.drafter, self.target = predictor, optimizer, drafter, target
         self.every, self.window, self.vector_weight, self.width = every, window, vector_weight, width
         # where="breaks": the restart is where the first draft of the round really breaks, as in use: the
@@ -255,6 +257,7 @@ class TeachByTokens:
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16", help='a drafter, or "opd" for Draft-OPD')

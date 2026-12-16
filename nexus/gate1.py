@@ -169,6 +169,7 @@ def report(columns, answers):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     columns, answers = load(sys.argv[1:])
     out = report(columns, answers)
     out["by_source"] = {}

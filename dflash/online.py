@@ -39,6 +39,8 @@ GROUPS = (("0-2k", 0, 2000), ("2k+", 2000, 10**9), ("8k+", 8000, 10**9), ("every
 
 @dataclass(frozen=True)
 class Setting:
+    """One way of learning during the answer: the adapter's rank, the learning rate, steps per round, labels and decay.
+    """
     name: str
     rank: int = 32
     rate: float = 1e-3        # Adam learning rate
@@ -65,6 +67,7 @@ class OnlineBank:
 
     def __init__(self, settings, top_k=16, batch=256, capacity=16384, margins=(0.0, 0.5, 1.0, 2.0),
                  replace_with=None, seed=0):
+        """Set up the object from its settings (see the class docstring above)."""
         self.settings, self.top_k, self.batch, self.capacity = list(settings), top_k, batch, capacity
         self.margins, self.seed = tuple(margins), seed
         self.replace_with = replace_with            # (setting name, margin): decode with that editor's draft
@@ -75,6 +78,7 @@ class OnlineBank:
         self.begin()
 
     def start(self, first_drafter):
+        """Nothing to prepare at the start of an answer (kept for the plug-in interface)."""
         pass
 
     def begin(self):

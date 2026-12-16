@@ -1,3 +1,12 @@
+"""Unit tests of the command line's option checking (dflash/cli.py).
+
+Invalid combinations of options must be refused before any model is loaded, and --help must not
+import the model libraries.
+
+Run:
+    python -m pytest tests/test_cli.py -q
+"""
+
 import subprocess
 import sys
 

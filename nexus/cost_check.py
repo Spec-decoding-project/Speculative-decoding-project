@@ -19,6 +19,11 @@ of the update's cost that hides.
 The text itself does not matter for the timing, so one saved answer is repeated to make it long
 enough. Nothing is decoded and nothing is learned here; the numbers go into the estimate of real
 tokens per second for each way of learning.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/cost_check.py --data-dir DATA_DIR --results-dir RESULTS_DIR [options]
+    python nexus/cost_check.py --help        # every option
+The exact command used on the cluster is in nexus/queue/cost-check.sbatch.
 """
 
 import argparse
@@ -241,6 +246,7 @@ def time_overlap(target, model, head, adapters, trained, ids, features, noise, p
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

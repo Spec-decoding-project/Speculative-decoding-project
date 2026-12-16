@@ -1,4 +1,18 @@
-"""The probe of restarts after the break (nexus/restart_probe.py)."""
+"""Tests of restarts after the break, of DLayer inside the decoding loop, and of the scripts that
+train and measure it (dflash/redraft.py: Restarts, TreeWithRestarts, CountTree; dflash/restart_layers.py;
+nexus/restart_probe.py, nexus/train_second.py, nexus/train_every.py, nexus/redraft_long.py,
+nexus/live_speed.py).
+
+These tests exercise the parts together on a very small target and drafter: that every method
+writes exactly what the target writes alone, that replay and real decoding agree round by round,
+and that training steps see what decoding sees. The fine-grained unit tests of single functions
+and classes are in the per-file test files: test_restart_layers.py, test_follow.py,
+test_validation.py, test_redraft_units.py, test_live_speed.py, test_demo_round.py,
+test_stand_in.py, test_shortlist.py, test_gen_text.py and test_train_helpers.py.
+
+Run:
+    python -m pytest tests/test_restart.py -q
+"""
 import math
 
 import pytest
@@ -3234,3 +3248,94 @@ def test_pair_scores_gated_by_the_branch():
         teach.learn_from(ids, features, said, length, 12, None)
         losses.append(teach.progress()["loss"])
     assert losses[-1] < losses[0]
+
+
+def test_restart_through_the_small_second_drafter_by_name(tmp_path):
+    """restartK...~NAME: the restarts write their tokens through the one-layer second drafter warm-NAME.pt in
+    real decoding, with no predicted states; the text is the same as the plain draft's."""
+    from dflash.redraft import Restarts, dflash_generate_redraft
+    from dflash.restart_layers import RestartLayers, save_restart_layers
+    from nexus.redraft_long import make_method
+
+    target, draft = make_models(layers=3)
+    plain, length = answer(target, draft, budget=200)
+    reader = RestartLayers(draft, count=1, rank=4, reveal=True)
+    torch.manual_seed(3)
+    with torch.no_grad():
+        for adapter in reader.adapters:
+            adapter.up.normal_(std=0.3)
+    save_restart_layers(str(tmp_path / "warm-small.pt"), reader)
+    method = make_method("restart3n~small", str(tmp_path), like=draft)
+    assert isinstance(method, Restarts) and method.stand_in == "none" and method.second is not None
+    assert method.second.reveal and len(method.second.layers) == 1
+    with pytest.raises(ValueError):
+        make_method("tree15~small", str(tmp_path), like=draft)
+    prompt = torch.tensor([[1, 2, 3, 4, 5]])
+    with_it = dflash_generate_redraft(draft, target, prompt, 200, None, improver=method, block_size=BLOCK, return_stats=True)
+    method.close()
+    assert torch.equal(with_it.output_ids, plain.output_ids)
+    assert len(with_it.acceptance_lengths) <= len(plain.acceptance_lengths)
+
+
+def test_small_second_drafter_on_top_of_ddtree_by_name(tmp_path):
+    """treeB_restartK...~NAME: DDTree with the one-layer second drafter's restarts in the same check writes the same text."""
+    from dflash.redraft import Restarts, TreeWithRestarts, dflash_generate_redraft
+    from dflash.restart_layers import RestartLayers, save_restart_layers
+    from nexus.redraft_long import make_method
+
+    target, draft = make_models(layers=3)
+    plain, _ = answer(target, draft, budget=200)
+    save_restart_layers(str(tmp_path / "warm-small.pt"), RestartLayers(draft, count=1, rank=4, reveal=True))
+    method = make_method("tree15_restart3n~small", str(tmp_path), like=draft)
+    assert isinstance(method, TreeWithRestarts) and isinstance(method.restarts, Restarts) and method.restarts.second is not None
+    with_it = dflash_generate_redraft(draft, target, torch.tensor([[1, 2, 3, 4, 5]]), 200, None, improver=method,
+                                      block_size=BLOCK, return_stats=True)
+    method.restarts.close()
+    assert torch.equal(with_it.output_ids, plain.output_ids)
+
+
+def test_matched_budget_tree_with_second_drafters(tmp_path):
+    """treeBm_...: the second drafter's rows take the place of the tree's least likely nodes, so the target never
+    reads more than B nodes; the same text as plain, for the one-layer drafter and for a separate second drafter
+    (D2SD's branches); the tree and the second drafter are timed apart and the verified nodes are counted."""
+    import copy
+
+    from dflash.redraft import Branches, DraftTree, TreeWithRestarts, dflash_generate_redraft
+    from dflash.restart_layers import RestartLayers, save_restart_layers
+    from nexus.redraft_long import make_method
+
+    target, draft = make_models(layers=3)
+    plain, _ = answer(target, draft, budget=200)
+    save_restart_layers(str(tmp_path / "warm-small.pt"), RestartLayers(draft, count=1, rank=4, reveal=True))
+    small = make_method("tree15m_restart3n~small", str(tmp_path), like=draft)
+    assert small.total == 15 and make_method("tree15_restart3n~small", str(tmp_path), like=draft).total is None
+    second = copy.deepcopy(draft)
+    torch.manual_seed(7)
+    with torch.no_grad():
+        for parameter in second.parameters():
+            parameter.add_(0.05 * torch.randn_like(parameter))
+    d2sd = TreeWithRestarts(DraftTree(15), Branches(k=3, model=second), total=15)
+    prompt = torch.tensor([[1, 2, 3, 4, 5]])
+    for method in (small, d2sd):
+        seen = []
+
+        class Watch:
+            replace = True
+
+            def __getattr__(self, name):
+                return getattr(method, name)
+
+            def __call__(self, s):
+                rows = method(s)
+                seen.append((method.nodes, method.tree.budget))
+                return rows
+
+        timers = {}
+        method.round_timers = timers
+        result = dflash_generate_redraft(draft, target, prompt, 200, None, improver=Watch(), block_size=BLOCK,
+                                         return_stats=True, timers=timers)
+        assert torch.equal(result.output_ids, plain.output_ids)
+        assert seen and all(nodes <= 15 for nodes, _ in seen) and all(budget == 15 for _, budget in seen)
+        assert timers["tree"] > 0 and timers["second"] > 0 and timers["nodes_verified"] >= len(seen)
+        if hasattr(method.restarts, "close"):
+            method.restarts.close()
