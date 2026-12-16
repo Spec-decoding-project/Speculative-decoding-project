@@ -1,4 +1,10 @@
-"""The Week 1 gate is read from per-answer counts; these checks pin down that reading."""
+"""Unit tests of the Week 1 gate report (nexus/gate1.py, dflash/hindsight.py).
+
+The gate is read from per-answer counts; these tests pin down that reading on small inputs.
+
+Run:
+    python -m pytest tests/test_gate1.py -q
+"""
 
 from dflash.hindsight import column_names
 from nexus.gate1 import report

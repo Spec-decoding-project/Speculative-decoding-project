@@ -1,5 +1,12 @@
-"""Training the drafter's adapters during a request: lossless, exact labels, and the same
-in decoding and in replay."""
+"""Unit tests of training the drafter's adapters during a request (dflash/adapt.py,
+nexus/adapt_drafter.py).
+
+The adapters must leave decoding lossless, learn from exact labels, and behave the same in real
+decoding and in replay.
+
+Run:
+    python -m pytest tests/test_adapt.py -q
+"""
 
 import time
 

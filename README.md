@@ -22,14 +22,29 @@ DLayer is the cheapest second drafter we built. It is a LoRA-tuned copy of the d
 
 In real decoding on 8 long answers (record C21), DLayer is 4.3% faster than the plain draft on its own. Inside DDTree's 63-node budget it is 8.5% faster, while DDTree alone is 22.4% faster, because its branches are worth fewer tokens than the DDTree nodes they replace. `nexus/demo_round.py` prints one real round of DLayer drafting in words (`nexus/results/demo-round/demo.txt`).
 
+## How to run it
+
+[`docs/USER_GUIDE.md`](docs/USER_GUIDE.md) is the user guide: install, run the tests, train DLayer, measure speed, and which files matter. In short:
+
+```
+python -m pip install -e '.[local]' -e '.[test]'
+export PYTHONPATH=$PWD
+python -m pytest tests -q                                    # the tests (CPU, no downloads)
+python nexus/train_second.py --help                          # train DLayer as a second drafter
+python nexus/train_every.py --help                           # train DLayer as a corrector
+python nexus/live_speed.py --help                            # measure speed against DFlash and DDTree
+python nexus/demo_round.py --results-dir OUT --questions 4   # one round in words
+```
+
 ## Where to read more
 
+- [`docs/USER_GUIDE.md`](docs/USER_GUIDE.md) is the user guide.
 - [`docs/REPORT_DRAFT.md`](docs/REPORT_DRAFT.md) is the report, with ten experiments in order.
 - [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md) gives the script, jobs, weights and numbers for each experiment, and a map of the repository.
 - [`docs/PROJECT_RECORD.md`](docs/PROJECT_RECORD.md) is the full record of every experiment since September. Where a number elsewhere differs from it, the record is the reconciled one.
 - `docs/notes/` holds the working notes from each stage of the project, kept as they were written.
 
-## What's here
+## Repository structure
 
 | Folder | Contents |
 |---|---|
@@ -37,6 +52,7 @@ In real decoding on 8 long answers (record C21), DLayer is 4.3% faster than the 
 | `docs/notes/` | Working notes from each stage: the November plan, why a second draft helps, the second run, learning during the answer. |
 | `nexus/` | Everything that runs on the class GPU cluster: the runner (`runner.sh`), one job file per experiment in `queue/`, results in `results/`, and one script per kind of experiment (see `docs/EXPERIMENTS.md`). |
 | [`dflash/`](dflash/README.md) | The DFlash drafter we build on, real decoding with alternative drafts (`redraft.py`), the replay (`replay.py`), plus Frank's token-only secondary drafter. Install and usage notes there. |
+| `tests/` | The tests: one unit test file per code file, and tests of the methods working together on very small models. The table is in [`docs/USER_GUIDE.md`](docs/USER_GUIDE.md). |
 | [`editor-experiment/`](editor-experiment/README.md) | The earlier experiment: a 3M-parameter editor trained to imitate a full second drafting pass. |
 | [`results/`](results/SUMMARY.md) | One-page summary of everything tried up to early November, the D2SD paper note, and the run write-ups behind the numbers. |
 | `docs/`, `.tours/` | Code tours for reading DFlash. |

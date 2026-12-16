@@ -20,6 +20,7 @@ class BigramTable:
     """Counts of (token, next token) in the target's own answers."""
 
     def __init__(self, keys, counts, unigram, previous, total, vocabulary):
+        """Set up the object from its settings (see the class docstring above)."""
         self.keys, self.counts, self.unigram, self.previous = keys, counts, unigram, previous
         self.total, self.vocabulary = float(total), int(vocabulary)
         self.prior = (unigram + 1.0) / (self.total + self.vocabulary)
@@ -38,16 +39,19 @@ class BigramTable:
                    torch.bincount(first, minlength=vocabulary).float(), second.numel(), vocabulary)
 
     def save(self, path):
+        """Save the table to `path`."""
         torch.save({"keys": self.keys.cpu(), "counts": self.counts.cpu(), "unigram": self.unigram.cpu(),
                     "previous": self.previous.cpu(), "total": self.total, "vocabulary": self.vocabulary}, path)
 
     @classmethod
     def load(cls, path, device="cpu"):
+        """Load a table saved by save, onto `device`."""
         saved = torch.load(path, map_location="cpu")
         return cls(saved["keys"], saved["counts"], saved["unigram"], saved["previous"],
                    saved["total"], saved["vocabulary"]).to(device)
 
     def to(self, device):
+        """A copy of the table on `device`."""
         return BigramTable(self.keys.to(device), self.counts.to(device), self.unigram.to(device),
                            self.previous.to(device), self.total, self.vocabulary)
 
@@ -94,10 +98,12 @@ class BigramImprover:
     margin: a draft token is changed only if another candidate beats it by this much."""
 
     def __init__(self, table, top_k=16, weight=0.25, smoothing=10.0, margin=0.0, replace=True):
+        """Set up the object from its settings (see the class docstring above)."""
         self.table, self.top_k, self.weight, self.smoothing = table, top_k, weight, smoothing
         self.margin, self.replace = margin, replace
 
     def start(self, first_drafter):
+        """Nothing to prepare at the start of an answer (kept for the plug-in interface)."""
         pass
 
     def __call__(self, round_state):
@@ -143,6 +149,7 @@ class PairEditor(torch.nn.Module):
 
     def __init__(self, hidden_size, rank=256, block_size=16, read_states=True, top_k=16,
                  bigram_weight=0.0, smoothing=10.0, confidence="full"):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         nn = torch.nn
         if confidence not in ("full", "fast"):
@@ -236,11 +243,13 @@ def walk_rows(first, pair, top_tokens, margin=0.0):
 
 
 def save_pair_editor(editor, path, margin=0.0):
+    """Save the editor's settings, its margin and its weights to `path`."""
     torch.save({"config": editor.config, "margin": float(margin),
                 "state": {k: v.detach().cpu() for k, v in editor.state_dict().items()}}, path)
 
 
 def load_pair_editor(path, device, dtype):
+    """Load an editor saved by save_pair_editor, in eval mode on `device` with number type `dtype`."""
     saved = torch.load(path, map_location="cpu")
     editor = PairEditor(**saved["config"])
     editor.load_state_dict(saved["state"])
@@ -257,11 +266,13 @@ class PairImprover:
     in one pass and the walk itself runs on the CPU. reference() is the plain version."""
 
     def __init__(self, editor, table=None, margin=None, replace=True):
+        """Set up the object from its settings (see the class docstring above)."""
         self.editor, self.table, self.replace = editor, table, replace
         self.margin = float(editor.margin) if margin is None else float(margin)
         self.folded = None
 
     def start(self, first_drafter):
+        """Nothing to prepare at the start of an answer (kept for the plug-in interface)."""
         pass
 
     @torch.no_grad()

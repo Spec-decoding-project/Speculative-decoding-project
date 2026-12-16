@@ -1,4 +1,18 @@
-"""The probe of restarts after the break (nexus/restart_probe.py)."""
+"""Tests of restarts after the break, of DLayer inside the decoding loop, and of the scripts that
+train and measure it (dflash/redraft.py: Restarts, TreeWithRestarts, CountTree; dflash/restart_layers.py;
+nexus/restart_probe.py, nexus/train_second.py, nexus/train_every.py, nexus/redraft_long.py,
+nexus/live_speed.py).
+
+These tests exercise the parts together on a very small target and drafter: that every method
+writes exactly what the target writes alone, that replay and real decoding agree round by round,
+and that training steps see what decoding sees. The fine-grained unit tests of single functions
+and classes are in the per-file test files: test_restart_layers.py, test_follow.py,
+test_validation.py, test_redraft_units.py, test_live_speed.py, test_demo_round.py,
+test_stand_in.py, test_shortlist.py, test_gen_text.py and test_train_helpers.py.
+
+Run:
+    python -m pytest tests/test_restart.py -q
+"""
 import math
 
 import pytest

@@ -20,6 +20,11 @@ norm and head; the last layer is the drafter's real output) it records, over the
   - the time of the readout (norm and head over a block of 16 places) and of the layers it skips.
 Answers only EVALUATE the readouts; they never choose breaks or tokens. Results in --results-dir:
 status.json with every number by layer and by place of the block.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/early_readout.py --data-dir DATA_DIR --results-dir RESULTS_DIR [options]
+    python nexus/early_readout.py --help        # every option
+The exact command used on the cluster is in nexus/queue/probe1-readout.sbatch.
 """
 import argparse
 import json
@@ -133,6 +138,7 @@ class Tally:
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="opd")

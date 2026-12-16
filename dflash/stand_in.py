@@ -31,6 +31,7 @@ from .model import _draft_value, _raw_input_embeddings
 
 
 def _unit(values: torch.Tensor) -> torch.Tensor:
+    """The vectors scaled to mean square 1."""
     return values * values.pow(2).mean(dim=-1, keepdim=True).clamp_min(1e-8).rsqrt()
 
 
@@ -40,6 +41,7 @@ class Mixer(nn.Module):
     real vectors."""
 
     def __init__(self, hidden: int, heads: int, remember: bool):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         self.before_own, self.own = nn.LayerNorm(hidden), nn.MultiheadAttention(hidden, heads, batch_first=True)
         self.before_recall = nn.LayerNorm(hidden) if remember else None
@@ -48,6 +50,9 @@ class Mixer(nn.Module):
         self.wide = nn.Sequential(nn.Linear(hidden, 2 * hidden), nn.GELU(), nn.Linear(2 * hidden, hidden))
 
     def forward(self, values: torch.Tensor, memory: torch.Tensor | None) -> torch.Tensor:
+        """One mixing step: each place looks at the places before it, then (if given) at the memory of
+        earlier context, then goes through a small feed-forward part. Returns the new values.
+        """
         count = values.shape[1]
         later = torch.ones(count, count, dtype=torch.bool, device=values.device).triu(1)
         seen = self.before_own(values)
@@ -58,8 +63,17 @@ class Mixer(nn.Module):
 
 
 class StatePredictor(nn.Module):
+    """A small network that predicts the target's states of tokens the target has not read yet.
+
+    A second drafting pass in the same round has no target states for the round's new tokens.
+    The predictor guesses them from the drafter's own states at those tokens, the tokens'
+    embeddings, the last state the target did give and each token's place in the block, so the
+    pass can be given stand-ins. `sizes` holds the constructor's settings and is saved with
+    the weights.
+    """
     def __init__(self, size: int, inner: int = 512, hidden: int = 1024, block: int = 16, coming: bool = False,
                  layers: int = 0, heads: int = 8, memory: int = 0):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         self.sizes = {"size": size, "inner": inner, "hidden": hidden, "block": block, "coming": coming,
                       "layers": layers, "heads": heads, "memory": memory}
@@ -173,11 +187,13 @@ def predicted_for(predictor: StatePredictor, s, places: list[int], tokens: list[
 
 
 def save_predictor(path: str, predictor: StatePredictor, notes: dict | None = None) -> None:
+    """Save a predictor's settings, notes and weights (as 16-bit numbers) to `path`."""
     torch.save({"sizes": predictor.sizes, "notes": notes or {},
                 "state": {name: value.detach().half().cpu() for name, value in predictor.state_dict().items()}}, path)
 
 
 def load_predictor(path: str, device) -> tuple[StatePredictor, dict]:
+    """Load a predictor saved by save_predictor; returns (predictor in eval mode on `device`, its notes)."""
     saved = torch.load(path, map_location="cpu")
     predictor = StatePredictor(**saved["sizes"])
     predictor.load_state_dict({name: value.float() for name, value in saved["state"].items()})

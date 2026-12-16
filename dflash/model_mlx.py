@@ -1,3 +1,16 @@
+"""The DFlash drafter and plain DFlash decoding for Apple's MLX (the `mlx` backend of the command line).
+
+The same model as dflash/model.py, written for MLX so that it runs on Apple silicon:
+DFlashDraftModel and DFlash2DraftModel, load() and load_draft() for the target and the drafter,
+and stream_generate(), which yields the text as it is decoded.
+
+Usage:
+    dflash generate mlx --model MODEL --draft DRAFT "prompt"
+
+From the upstream DFlash repository. None of our experiments use this backend; it is kept so the
+package's command line stays complete.
+"""
+
 import json
 import time
 from dataclasses import dataclass, field

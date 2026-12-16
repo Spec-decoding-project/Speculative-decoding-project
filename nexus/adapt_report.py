@@ -87,6 +87,7 @@ def without_one_option(name):
 
 
 def main(arguments):
+    """Read the command line and run the script (usage is in the file header)."""
     extra, paths = [], []
     while arguments:
         if arguments[0] == "--over":

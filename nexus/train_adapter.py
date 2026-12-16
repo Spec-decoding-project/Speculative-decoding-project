@@ -11,6 +11,11 @@ The answer has not been seen before, so "frozen" over "plain" is what carries ov
 other answers. Then the answer is replayed a third time with training ("online"), which
 continues the learning. The adapters are saved every few answers, for use as a starting
 state by nexus/adapt_drafter.py (settings ending in @name).
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/train_adapter.py --data-dir DATA_DIR --results-dir RESULTS_DIR --out OUT [options]
+    python nexus/train_adapter.py --help        # every option
+The exact command used on the cluster is in nexus/queue/lora-offline-a.sbatch.
 """
 
 import argparse
@@ -53,6 +58,7 @@ def summarize(records, block=10):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

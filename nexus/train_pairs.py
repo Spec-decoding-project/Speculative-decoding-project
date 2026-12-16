@@ -39,6 +39,7 @@ class TeachPairs(TeachEvery):
 
     def __init__(self, pairs, optimizer, drafter, target, candidates=32, group=32, soft=0.5, window=2048, width=16, seed=0,
                  depth_decay=7.0, warm=100, teacher=None, teacher_weight=0.0, teacher_places=4):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__(None, optimizer, drafter, target, candidates, 1, group, 1, soft=soft, window=window, width=width, seed=seed,
                          depth_decay=depth_decay, warm=warm)
         self.pairs = pairs
@@ -191,6 +192,7 @@ class TeachPairs(TeachEvery):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

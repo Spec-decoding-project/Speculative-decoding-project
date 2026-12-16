@@ -31,6 +31,10 @@ What is exact and what is not:
   - On the editor's draft, what the editor would draft after a changed token is not in
     the record. "at least" counts one gained token per rescue (a lower bound), and
     "one edit" continues with the editor's recorded tokens (an estimate).
+
+Usage: this file is a library and is not run by itself. nexus/gate_pipeline.py calls it:
+    python nexus/gate_pipeline.py --mode fit --work-dir WORK --results-dir OUT
+Other scripts import split_of from it to know an answer's part (train, validation or test).
 """
 
 import hashlib
@@ -132,6 +136,7 @@ class Gate(torch.nn.Module):
     """Scores each candidate: the drafter's log-probability, a preference for the starting draft, and a small network."""
 
     def __init__(self, inputs, mask, prior=0.0, hidden=48):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         self.register_buffer("mask", mask)
         self.prior = torch.nn.Parameter(torch.tensor(float(prior)))

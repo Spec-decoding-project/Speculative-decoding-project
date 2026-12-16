@@ -8,6 +8,11 @@ and whether both outputs are the same tokens as each other and as the saved answ
 
 The adapters are used as they are (not merged into the drafter's weights), so their small
 extra cost per draft is part of the measured time.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/live_check.py --data-dir DATA_DIR --results-dir RESULTS_DIR [options]
+    python nexus/live_check.py --help        # every option
+The exact command used on the cluster is in nexus/queue/live-check.sbatch.
 """
 
 import argparse
@@ -35,6 +40,8 @@ def first_difference(first, second):
 
 
 def summarize(records):
+    """Tokens per round, tokens per second and milliseconds per round of each kind over all answers, and how often the outputs agree.
+    """
     out = {}
     for kind in KINDS:
         tokens = sum(record[kind]["tokens"] for record in records)
@@ -54,6 +61,7 @@ def summarize(records):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")
@@ -85,6 +93,7 @@ def main():
     learned, notes = load_adapters(path, adapters), adapter_notes(path)
 
     def decode(kind, prompt):
+        """Decode one prompt with the plain or the frozen adapted drafter; returns (result, seconds, timers)."""
         for number, adapter in enumerate(adapters):
             adapter.reset(learned[number] if kind == "frozen" else None)
         timers = {}

@@ -14,6 +14,11 @@ On held-out answers the frozen drafter writes its first draft. Then, per block:
                it just chose in the training answers (counted, not learned)
 
 The edited draft replaces the first draft in every case.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/editor_headroom.py --data-dir DATA_DIR --out OUT [options]
+    python nexus/editor_headroom.py --help        # every option
+The exact command used on the cluster is in nexus/queue/editor-headroom.sbatch.
 """
 
 import argparse
@@ -68,6 +73,7 @@ def bigram_walk(top_values, top_tokens, anchor, table, k, weight, smoothing):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

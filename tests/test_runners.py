@@ -1,3 +1,14 @@
+"""Unit tests of how the command line and the benchmark runner wire things together
+(dflash/cli.py, dflash/benchmark.py).
+
+The models and the decoding function are replaced by stubs, so only the wiring is tested: which
+options reach the decoder, what the benchmark reports, and that a mismatch with the target's own
+output is reported as a failure.
+
+Run:
+    python -m pytest tests/test_runners.py -q
+"""
+
 from types import SimpleNamespace
 from unittest.mock import Mock
 

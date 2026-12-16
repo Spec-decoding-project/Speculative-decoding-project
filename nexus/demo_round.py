@@ -7,6 +7,12 @@ recorded: the first draft (what plain DFlash would check at that point), the bra
 drafter wrote at its likely breaks, and how many tokens of each the target accepts (the target's
 choices are plain decoding's tokens). The rounds where a branch beat the first draft by the most
 are written out in words to demo.txt, with the whole answer's tokens per round for both settings.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    # print real decoding rounds in words (4 GSM8K questions) to OUT/demo.txt:
+    python nexus/demo_round.py --results-dir OUT --questions 4
+    python nexus/demo_round.py --help        # every option
+The exact command used on the cluster is in nexus/queue/demo-round.sbatch.
 """
 
 import argparse
@@ -28,16 +34,21 @@ class Spy:
     """Passes everything to the second drafter and keeps what it was given and what it returned."""
 
     def __init__(self, inner):
+        """inner: the second drafter to wrap; rounds: what was recorded, one entry per round."""
         self.__dict__["inner"] = inner
         self.__dict__["rounds"] = []
 
     def __getattr__(self, name):
+        """Anything else is read from the wrapped second drafter."""
         return getattr(self.__dict__["inner"], name)
 
     def __setattr__(self, name, value):
+        """Attributes are set on the wrapped second drafter, so the decoding loop's settings reach it."""
         setattr(self.__dict__["inner"], name, value)
 
     def __call__(self, s):
+        """Run the second drafter for this round and record the block, the confidences and its rows; returns the rows unchanged.
+        """
         rows = self.__dict__["inner"](s)
         confidence = s.draft_logits.float().softmax(dim=-1).amax(dim=-1)[0].tolist()
         self.__dict__["rounds"].append({
@@ -55,6 +66,9 @@ def leading(row, truth):
 
 
 def main():
+    """Decode a few GSM8K questions with plain DFlash and with DLayer, and write the rounds where
+    a DLayer branch beat the first draft by the most, token by token, to demo.txt.
+    """
     parser = argparse.ArgumentParser()
     parser.add_argument("--results-dir", required=True)
     parser.add_argument("--adapter-dir", default=os.path.expanduser("~/specdec-ckpt"))
@@ -73,12 +87,15 @@ def main():
     tail = getattr(second, "alternative_tail", None)
 
     def words(ids):
+        """Each token of `ids` as text (the -1 padding of a row is left out)."""
         return [tokenizer.decode([token]) for token in ids if token >= 0]
 
     def text(ids):
+        """The tokens of `ids` as one piece of text (the -1 padding is left out)."""
         return tokenizer.decode([token for token in ids if token >= 0])
 
     def decode(improver, prompt, follow=None):
+        """Decode one prompt with the given plug-in; returns (the result, its clock of rounds)."""
         trainers["plain"].begin()
         clock = []
         result = dflash_generate_redraft(draft, target, prompt, args.max_new_tokens, stops, improver=improver,

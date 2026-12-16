@@ -79,6 +79,7 @@ class TeachLoop:
 
     def __init__(self, drafter, target, optimizer, recipe="dloop", beta=0.7, tau=7.0, gamma=7.0, group=16, width=16,
                  window=2048, seed=0, mixed=False):
+        """Set up the object from its settings (see the class docstring above)."""
         self.drafter, self.target, self.optimizer, self.mixed = drafter, target, optimizer, mixed
         self.recipe, self.beta, self.tau, self.gamma = recipe, beta, tau, gamma
         self.group, self.width, self.window = group, width, window
@@ -229,6 +230,7 @@ def load_saved_drafter(draft, folder: str) -> None:
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16", help='a drafter, or "opd" for Draft-OPD')

@@ -14,6 +14,11 @@ repeated with richer settings:
 The results folder gets the same files as probe_memory.py (status.json, and the
 per-answer records in parts, answers-00.json and so on), so nexus/gate1.py reads
 them the same way.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/replay_memory.py --data-dir DATA_DIR --out-dir OUT_DIR --results-dir RESULTS_DIR [options]
+    python nexus/replay_memory.py --help        # every option
+The exact command used on the cluster is in nexus/queue/replay-probe-0.sbatch.
 """
 
 import argparse
@@ -80,6 +85,7 @@ def run(draft, target, stops, answers, probe, args, device, report):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

@@ -15,8 +15,15 @@ import torch
 
 
 class FollowCounts:
+    """Counts of which token follows which one or two tokens, in text the target wrote.
+
+    Built with FollowCounts.count. lift and lift_of_places turn the counts into how much more
+    (or less) likely a candidate is after the tokens before it than it is anywhere, which is what
+    the tree with counts (dflash/redraft.py: CountTree) adds to the first draft's scores.
+    """
     def __init__(self, vocabulary, single, pair_keys, pair_counts, before_one, triple_keys, triple_counts,
                  two_keys, two_counts, strength=20.0, clip=10.0):
+        """Set up the object from its settings (see the class docstring above)."""
         self.vocabulary, self.strength, self.clip = int(vocabulary), float(strength), float(clip)
         total = float(single.sum())
         self.tokens = int(total)
@@ -52,12 +59,14 @@ class FollowCounts:
                    tensor(two_keys), tensor(two_counts), **more)
 
     def to(self, device):
+        """Move the count tables to `device`; returns self."""
         for name in ("anywhere", "pair_keys", "pair_counts", "before_one", "triple_keys", "triple_counts",
                      "two_keys", "two_counts"):
             setattr(self, name, getattr(self, name).to(device))
         return self
 
     def sizes(self):
+        """How many tokens were counted and how many different pairs and triples were seen."""
         return {"tokens_counted": self.tokens, "different_pairs": int(self.pair_keys.shape[0]),
                 "different_triples": int(self.triple_keys.shape[0])}
 

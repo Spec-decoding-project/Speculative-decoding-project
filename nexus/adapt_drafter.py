@@ -29,6 +29,11 @@ training during the answer. The labels "canvas" and "canvas+hindsight" need what
 predicted on every draft, so for those settings the target checks each draft again as it
 does in decoding (slower: about as slow as decoding itself). The same answers are used for every setting, so they can be compared
 answer by answer. Only validation answers are used here unless another part is named.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/adapt_drafter.py --data-dir DATA_DIR --results-dir RESULTS_DIR [options]
+    python nexus/adapt_drafter.py --help        # every option
+The exact command used on the cluster is in nexus/queue/adapt-amount-0.sbatch.
 """
 
 import argparse
@@ -198,6 +203,7 @@ def summarize(records, names):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

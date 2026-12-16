@@ -1,5 +1,11 @@
-"""The editor trained during the answer: it must learn from hindsight labels, leave decoding
-lossless, and behave the same in decoding and in replay."""
+"""Unit tests of the editor trained during the answer (dflash/online.py).
+
+It must learn from hindsight labels, leave decoding lossless, and behave the same in real decoding
+and in replay.
+
+Run:
+    python -m pytest tests/test_online.py -q
+"""
 
 import time
 from types import SimpleNamespace

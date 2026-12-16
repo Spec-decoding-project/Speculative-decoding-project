@@ -14,6 +14,11 @@ Three variants, which differ only in what the second pass is shown:
 Labels are always the target model's own tokens. Validation mimics decoding:
 keep the first draft, add the second draft, count how far the target would
 accept each, and report the best of the two.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/train_redraft.py --data-dir DATA_DIR --variant VARIANT --out OUT --status STATUS [options]
+    python nexus/train_redraft.py --help        # every option
+The exact command used on the cluster is in nexus/queue/train-control.sbatch.
 """
 
 import argparse
@@ -237,6 +242,7 @@ class Trainer:
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

@@ -1,3 +1,15 @@
+"""Unit tests of the token-only secondary drafter (dflash/secondary.py) and of the output check
+(dflash/validation.py).
+
+Covers: redraft_suffix keeps the block's first two tokens and rewrites the rest with a fresh cache;
+the loader refuses a model whose tokens differ from the target's; decoding with the secondary
+drafter still equals the target decoding alone; and assert_same_tokens reports where two outputs
+first differ.
+
+Run:
+    python -m pytest tests/test_secondary.py -q
+"""
+
 import copy
 import time
 from types import SimpleNamespace

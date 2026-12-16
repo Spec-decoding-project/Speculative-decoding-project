@@ -77,6 +77,7 @@ def _sees(context: int, begins: torch.Tensor, spans: torch.Tensor, width: int) -
 
 
 def _positions(low: int, high: int, starts: torch.Tensor, width: int) -> torch.Tensor:
+    """Position numbers of the context (low to high) followed by each block's own positions: [1, total]."""
     return torch.cat((torch.arange(low, high, device=starts.device), (starts[:, None] + torch.arange(width, device=starts.device)[None, :]).flatten()))[None]
 
 
@@ -139,6 +140,7 @@ class TeachEvery:
 
     def __init__(self, second, optimizer, drafter, target, candidates=32, reach=2, group=32, depths=4, shallow=0.85,
                  soft=0.5, window=2048, width=16, seed=0, depth_decay=7.0, warm=100, reach_decay=0.5, reveal_last=0):
+        """Set up the object from its settings (see the class docstring above)."""
         self.second, self.optimizer, self.drafter, self.target = second, optimizer, drafter, target
         self.reveal_last = reveal_last                 # only the last N true tokens are written in (0: all), see second_rows
         self.candidates, self.reach, self.group, self.depths, self.shallow = candidates, reach, group, depths, shallow
@@ -150,9 +152,11 @@ class TeachEvery:
         self.reset()
 
     def reset(self):
+        """Empty the running sums of the training curve."""
         self.sums = {}
 
     def _add(self, name, value, count):
+        """Add a value and a count to the running sum `name`."""
         had = self.sums.get(name, (0.0, 0))
         self.sums[name] = (had[0] + float(value), had[1] + int(count))
 
@@ -191,6 +195,14 @@ class TeachEvery:
             self.step(ids, features, said, starts[begin : begin + size], follow, learn)
 
     def step(self, ids, features, said, starts, follow=None, learn=True):
+        """One training (or measuring) step on the rounds that start at `starts`.
+
+        ids: the prompt and answer; features: the target's states of them; said: what the target
+        said after every token. The drafter writes its first draft of each round, the target's true
+        tokens are written in up to a random depth, and the layer's corrected scores of the next
+        places' candidates are compared with what the target said. With learn=False nothing is
+        updated. The step's loss and accuracies are added to the running sums.
+        """
         drafter, target, second, width, device = self.drafter, self.target, self.second, self.width, ids.device
         head, top, reach = _output_head(target), self.candidates, self.reach
         low = max(int(starts.max()) - self.window, 0)
@@ -298,10 +310,17 @@ def halves(answers):
 
 
 def counts_of(answers, vocabulary, device):
+    """The counts of which token follows which (dflash/follow.py) over the given answers, on `device`."""
     return FollowCounts.count([(answer[2], answer[3]) for answer in answers], vocabulary).to(device)
 
 
 def main():
+    """Train the layer as a corrector of the first draft's candidates and measure it.
+
+    Loads the target and the drafter, builds the layers with candidate scores, trains for
+    --passes over the answers (or --max-hours), saves warm-<name>.pt, measures on validation
+    answers and writes status.json to --results-dir.
+    """
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16", help='a drafter, or "opd" for Draft-OPD')
@@ -381,6 +400,7 @@ def main():
     curve, started = [], time.time()
 
     def report(done, learned, measured=None):
+        """Write status.json: the settings, the progress, the training curve and the validation numbers."""
         write_json(status_path, {
             "done": done, "answers": learned, "answers_to_learn_from": len(answers), "updates": teach.updates, "rows": teach.rows_seen,
             "draft": args.draft, "layers": args.layers, "rank": args.rank, "saved_as": "" if args.fresh or args.full else args.save,
@@ -395,6 +415,7 @@ def main():
         }, indent=1)
 
     def save(learned):
+        """Save the trained layers as warm-<name>.pt (the control layers are measured but not kept)."""
         if args.fresh or args.full:                   # the controls are whole layers (about 200 MB): measured, not kept
             return
         notes = {"draft": args.draft, "answers": learned, "updates": teach.updates, "trained_by": "train_every", "counts": bool(args.counts),
@@ -403,6 +424,7 @@ def main():
         save_restart_layers(os.path.join(args.adapter_dir, f"warm-{args.save}.pt"), second, notes)
 
     def said_and_states(ids):
+        """The target's states of `ids` and what it said after every token."""
         features, said = target_features(target, draft, ids, top=args.said)
         return features.clone(), (said[0].clone(), said[1].clone())
 

@@ -11,6 +11,13 @@ seed, and every prompt that long1 already has is left out, so that none of its v
 written again. The list is built by the first job and saved (prompts.json); each job writes the
 answers of its own share of it (--shard of --num-shards). The files have the format of nexus/gen_data.py:
 {"sequences": [int32 tensor], "prompt_lengths": [int], "sources": [str]}.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    # have the target write answers to train on (no drafter involved):
+    python nexus/gen_text.py --out-dir DATA/think1 --known DATA/long1 --total 8000 --seed 7 \
+        --shard 0 --num-shards 4 --max-new-tokens 3072 --results-dir OUT
+    python nexus/gen_text.py --help        # every option
+The exact command used on the cluster is in nexus/queue/gen-think-0.sbatch.
 """
 
 import argparse
@@ -92,6 +99,9 @@ def write_batch_in_parts(target, batch, pad, stops, max_new_tokens, device):
 
 
 def main():
+    """Write this shard's answers with the target alone (greedy), a batch of prompts at a time,
+    and save them with a status file after every batch.
+    """
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--reasoning", default="on")
@@ -166,6 +176,7 @@ def main():
     tokens_written, batch_seconds = 0, []
 
     def save(done):
+        """Save the answers written so far (through a temporary file) and the status file."""
         torch.save({"sequences": sequences, "prompt_lengths": prompt_lengths, "sources": sources, "ended": ended},
                    out_path + ".tmp")
         os.replace(out_path + ".tmp", out_path)

@@ -49,6 +49,7 @@ class SelfRedraft:
         self, model: nn.Module | None = None, keep: int | str = "confidence",
         condition: str = "draft", seed: int = 0, show_rest: bool = False,
     ):
+        """Set up the object from its settings (see the class docstring above)."""
         # keep=0 shows the second drafter none of the draft. It only makes sense
         # with separate weights (the same weights would repeat the first draft),
         # and serves as the control for "does seeing the draft matter".
@@ -91,6 +92,8 @@ class SelfRedraft:
                 else torch.cat((self.waiting, s.context_features), dim=1)
 
     def _new_context(self, s: SimpleNamespace) -> torch.Tensor:
+        """The target's features this drafter has not read yet: those held back from skipped rounds, then this round's.
+        """
         context = s.context_features if self.waiting is None else torch.cat((self.waiting, s.context_features), dim=1)
         self.waiting = None
         return context
@@ -109,6 +112,8 @@ class SelfRedraft:
             self.cache.crop(-tokens)
 
     def _keep_length(self, draft_logits: torch.Tensor, block_len: int) -> int:
+        """How many draft tokens to keep before redrafting: the fixed number, or the likeliest break by the drafter's confidence.
+        """
         most = block_len - 2  # leave at least one position to redraft
         if self.keep != "confidence":
             return min(int(self.keep), most)
@@ -119,6 +124,8 @@ class SelfRedraft:
         return int(boundary.argmax().item()) + 1
 
     def __call__(self, round_state: SimpleNamespace) -> torch.Tensor | None:
+        """One redraft of the round's block after the kept tokens; returns its row (None if there is nothing to redraft).
+        """
         s = round_state
         keep = self._keep_length(s.draft_logits, s.block_ids.shape[1])
         self.kept = [keep]
@@ -259,6 +266,7 @@ class Branches:
 
     def __init__(self, k: int = 4, model: nn.Module | None = None, differ: str | None = None, together: bool = True,
                  tail: int | None = None):
+        """Set up the object from its settings (see the class docstring above)."""
         if k < 1:
             raise ValueError("k must be at least 1")
         if differ not in (None, "late", "early", "switch"):
@@ -273,10 +281,17 @@ class Branches:
         self.kept = []          # the breaks of the last round, most likely first
 
     def start(self, first_drafter: nn.Module) -> None:
+        """Begin a new answer: prepare the second drafter and forget the last round's breaks."""
         self.inner.start(first_drafter)
         self.kept = []
 
     def choose(self, s: SimpleNamespace) -> list[int]:
+        """The k positions of the block most likely to be the first break, most likely first.
+
+        Each position is scored by break_scores from the first draft's confidences: the chance
+        that every earlier token is right and this one is wrong. The last position is left out,
+        so that at least one token remains to redraft.
+        """
         most = s.block_ids.shape[1] - 2  # leave at least one position to redraft
         confidence = s.draft_logits.float().softmax(dim=-1).amax(dim=-1)[0]
         lowest = lowest_break(self.inner, self.differ)
@@ -284,11 +299,15 @@ class Branches:
         return (scores.topk(min(self.k, scores.shape[0])).indices + lowest).tolist()
 
     def __call__(self, round_state: SimpleNamespace) -> torch.Tensor | None:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring), or None when it has none this round.
+        """
         s = round_state
         self.kept = self.choose(s)
         return redrafts_from(self.inner, s, self.kept, self.differ, self.together)
 
     def roll_back(self, tokens: int) -> None:
+        """Drop the last `tokens` tokens from the second drafter's own context."""
         self.inner.roll_back(tokens)
 
 
@@ -343,6 +362,7 @@ class Chain:
     are checked together; the one the target accepts furthest counts (replay only)."""
 
     def __init__(self, depth: int = 3, model: nn.Module | None = None):
+        """Set up the object from its settings (see the class docstring above)."""
         if depth < 2:
             raise ValueError("depth counts the first draft, so it is at least 2")
         self.depth = depth
@@ -351,10 +371,14 @@ class Chain:
         self.levels = []        # how many tokens each redraft of the last round kept
 
     def start(self, first_drafter: nn.Module) -> None:
+        """Begin a new answer: prepare the second drafter and forget the last round's break and levels."""
         self.inner.start(first_drafter)
         self.kept, self.levels = [], []
 
     def __call__(self, round_state: SimpleNamespace) -> torch.Tensor | None:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring), or None when it has none this round.
+        """
         s = round_state
         most = s.block_ids.shape[1] - 2
         confidence = s.draft_logits.float().softmax(dim=-1).amax(dim=-1)[0]
@@ -378,6 +402,7 @@ class Chain:
         return torch.cat(drafts, dim=0)
 
     def roll_back(self, tokens: int) -> None:
+        """Drop the last `tokens` tokens from the second drafter's own context."""
         self.inner.roll_back(tokens)
 
 
@@ -594,6 +619,7 @@ class Restarts:
     def __init__(self, k: int = 4, stand_in: str = "none", swap: bool = False, tail: int | None = None,
                  choices: int = 1, kind: str = "choice", gate: float | None = None, block: int | None = None,
                  best: int | None = None, stale: bool = False):
+        """Set up the object from its settings (see the class docstring above)."""
         if stand_in not in ("none", "last", "real", "predicted"):
             raise ValueError("stand_in must be 'none', 'last', 'real' or 'predicted'")
         if choices < 1:
@@ -658,6 +684,12 @@ class Restarts:
             self._hook = None
 
     def start(self, first_drafter: nn.Module) -> None:
+        """Begin a new answer.
+
+        With a small second drafter (DLayer, dflash/restart_layers.py), also hook the drafter layer
+        just before the second drafter's first layer, so that what it gave in the first draft's pass
+        is kept for the second pass to go on from.
+        """
         self.kept = []
         self.close()
         if self.second is not None and self.second.first > 0:
@@ -683,6 +715,9 @@ class Restarts:
         return hits, project(s.first_drafter, left["features"][None, [shift + at for at in hits]])[0]
 
     def __call__(self, round_state: SimpleNamespace) -> torch.Tensor | None:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring), or None when it has none this round.
+        """
         # A pass of the drafter is a few milliseconds, and so were the hundreds of small steps on the GPU
         # that this method once took to pick the restarts, lay them out and put the rows together. So:
         # what is decided here is decided from a few lists read from the GPU once, and what the pass needs
@@ -899,6 +934,7 @@ class Reanchor:
 
     def __init__(self, k: int | None = None, tail: int | None = None, block: int | None = None, fixed: bool = False,
                  ahead: bool = True, corrections: bool = False, whole: bool = False):
+        """Set up the object from its settings (see the class docstring above)."""
         self.k, self.alternative_tail, self.block, self.fixed = k, tail, block, fixed
         # whole: on top of DDTree, the target also reads the whole first draft (TreeWithRestarts adds it
         # as a row). DDTree leaves out the first draft's late tokens, which are rarely accepted; but
@@ -917,6 +953,7 @@ class Reanchor:
                        "corrections": 0, "same_token_before_and_the_same_next": 0}
 
     def start(self, drafter: nn.Module) -> None:
+        """Begin a new answer: forget the last round's breaks."""
         self.kept = []
 
     def blocks(self, s: SimpleNamespace):
@@ -943,6 +980,9 @@ class Reanchor:
         return left["tokens"][place - 1 - left["start"]]
 
     def __call__(self, s: SimpleNamespace) -> torch.Tensor | None:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring), or None when it has none this round.
+        """
         self.counts["rounds"] += 1
         width = s.block_ids.shape[1]
         if getattr(s, "ahead", None) is not None:                   # written in the first draft's pass
@@ -1003,12 +1043,14 @@ class DraftTree:
     replace = True
 
     def __init__(self, budget: int):
+        """Set up the object from its settings (see the class docstring above)."""
         if budget < 1:
             raise ValueError("budget must be at least 1")
         self.budget = budget
         self.nodes = 0
 
     def start(self, drafter: nn.Module) -> None:
+        """Begin a new answer: reset the count of tree nodes."""
         self.nodes = 0
 
     def paths(self, scores: list[list[float]]) -> list[tuple[int, ...]]:
@@ -1034,6 +1076,9 @@ class DraftTree:
         return chosen, {ranks: sum(scores[at][rank] for at, rank in enumerate(ranks)) for ranks in chosen}
 
     def __call__(self, s: SimpleNamespace) -> torch.Tensor:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring).
+        """
         logits = s.draft_logits[0].float()
         best = logits.log_softmax(dim=-1).topk(min(self.budget, logits.shape[-1]), dim=-1)
         tokens = best.indices.tolist()
@@ -1068,6 +1113,7 @@ class CountTree(DraftTree):
 
     def __init__(self, budget: int, follow=None, candidates: int = 16, on_path: float = 0.3, off_path: float = 0.6,
                  fast: bool = False, graph: bool = False):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__(budget)
         self.follow, self.candidates, self.on_path, self.off_path = follow, candidates, on_path, off_path
         self.table = None                              # the last round's lifts [places - 1, a, b, c], where they were computed
@@ -1154,6 +1200,14 @@ class CountTree(DraftTree):
         return states[0] if states.dim() == 3 else states
 
     def choose(self, s: SimpleNamespace, best, scores: list[list[float]]):
+        """Choose the tree's nodes after correcting each candidate's score for the tokens before it.
+
+        best: the first draft's top candidates of every place; scores: their log-probabilities.
+        A candidate's score on a branch is the first draft's score plus a correction from the
+        counts of which token follows which (dflash/follow.py) and, if given, the trained pair
+        scores, weighted differently on and off the first draft's own path. The tree is then the
+        budget's most probable nodes under the corrected scores.
+        """
         if self.follow is None and self.pairs is None:
             raise ValueError("the tree with counts needs the counts (dflash/follow.py: FollowCounts)")
         many = min(self.candidates, best.indices.shape[1])
@@ -1232,6 +1286,7 @@ class CountTree(DraftTree):
         ranks_of = {}
 
         def ranks(depth, at):
+            """The candidate ranks on the path from the root to node `at` of `depth` (remembered once found)."""
             if (depth, at) not in ranks_of:
                 _, last_here, parent_here = depths[depth]
                 above = ranks(depth - 1, int(parent_here[at])) if depth else ()
@@ -1340,6 +1395,9 @@ class CountTree(DraftTree):
         return torch.cat(all_ranks)[order], scores[order]
 
     def __call__(self, s: SimpleNamespace) -> torch.Tensor:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring).
+        """
         if not self.fast or getattr(self, "keep_last", False):
             return super().__call__(s)
         if self.follow is None and self.pairs is None:
@@ -1376,6 +1434,7 @@ class CountTree(DraftTree):
         return rows.clone()
 
     def _rows_in_tensors(self, s: SimpleNamespace) -> torch.Tensor:
+        """The tree's rows built with tensor operations on the device (the fast path of __call__)."""
         logits = s.draft_logits[0].float()
         many = min(self.candidates, self.budget, logits.shape[-1])
         best = logits.log_softmax(dim=-1).topk(many, dim=-1)
@@ -1428,6 +1487,7 @@ class BranchTree:
 
     def __init__(self, budget: int, first: int, tail: int = 2, stand_in: str = "predicted", choices: int = 2,
                  block: int | None = None):
+        """Set up the object from its settings (see the class docstring above)."""
         if not 1 <= first <= budget:
             raise ValueError("the first tree has at least one node and at most the whole budget")
         if stand_in not in ("none", "real", "predicted"):
@@ -1441,11 +1501,15 @@ class BranchTree:
                        "second_run_tokens_the_first_tree_had": 0}
 
     def close(self) -> None:
+        """Stop watching the drafter's first pass (remove the hook, if any)."""
         if self._hook is not None:
             self._hook.remove()
             self._hook = None
 
     def start(self, drafter: nn.Module) -> None:
+        """Begin a new answer: reset the node count and, with a small second drafter, hook the drafter
+        layer just before its first layer so the first pass's output there is kept.
+        """
         self.nodes = 0
         self.close()
         if self.second is not None and self.second.first > 0:
@@ -1453,6 +1517,9 @@ class BranchTree:
                 lambda layer, came, output: setattr(self, "_first_run", output))
 
     def __call__(self, s: SimpleNamespace) -> torch.Tensor:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring).
+        """
         width, device = s.block_ids.shape[1], s.block_ids.device
         logits = s.draft_logits[0].float()
         best = logits.log_softmax(dim=-1).topk(min(self.first, logits.shape[-1]), dim=-1)
@@ -1601,6 +1668,7 @@ class SecondTree(BranchTree):
     layer over the whole first tree. Rows as DraftTree returns them."""
 
     def __init__(self, budget: int, first: int | None = None, tail: int = 2, top: int = 32):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__(budget, budget, tail=tail, stand_in="none")
         if first is not None:
             # The first tree may be LARGER than the tree that is checked: rows for more nodes in the one pass, so that
@@ -1638,11 +1706,15 @@ class SecondTree(BranchTree):
                        "first_tree_nodes_dropped": 0}
 
     def _lap(self, name: str, since: float) -> float:
+        """Add the milliseconds since `since` to the timer `name`; returns the time now."""
         now = _cuda_time()
         self.counts[name] = self.counts.get(name, 0.0) + (now - since) * 1000.0
         return now
 
     def __call__(self, s: SimpleNamespace) -> torch.Tensor:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring).
+        """
         second = self.second
         if second is None or second.scores is None or not second.reveal:
             raise ValueError("this tree needs a second drafter that reads the tokens and scores candidates (nexus/train_every.py)")
@@ -1891,17 +1963,22 @@ class OracleBranches:
     replace = True
 
     def __init__(self, tree, breaks: int = 4, tail: int = 3):
+        """Set up the object from its settings (see the class docstring above)."""
         self.tree, self.breaks, self.tail = tree, breaks, tail
         self.answer_ids = None
         self.nodes = 0
         self.counts = {"rounds": 0, "branches": 0, "alternative_right": 0}
 
     def start(self, drafter) -> None:
+        """Begin a new answer. The oracle reads the answer's tokens (answer_ids), so it works in replay only."""
         self.tree.start(drafter)
         if self.answer_ids is None:
             raise ValueError("the oracle branches need the answer (answer_ids): replay only")
 
     def __call__(self, s: SimpleNamespace) -> torch.Tensor:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring).
+        """
         rows = self.tree(s)
         self.nodes = self.tree.nodes
         logits = s.draft_logits[0].float()
@@ -1951,6 +2028,7 @@ class EchoRows:
     alternative_tail = None
 
     def __init__(self, k: int = 4, choices: int = 1, order: int = 3, reach: int = 12, least: int = 2):
+        """Set up the object from its settings (see the class docstring above)."""
         if not 1 <= least <= order:
             raise ValueError("least must be between 1 and order")
         self.k, self.choices, self.order, self.reach, self.least = k, choices, order, reach, least
@@ -1958,10 +2036,14 @@ class EchoRows:
         self.rows = self.tokens = self.entries_heard = 0
 
     def start(self, drafter: nn.Module) -> None:
+        """Begin a new answer: empty the table of what followed what, and the counters."""
         self.table, self.text, self.kept = {}, [], []
         self.rows = self.tokens = self.entries_heard = 0
 
     def learn(self, before: list[int], said: int) -> None:
+        """Record that the token `said` followed the end of `before`, for every context length from
+        `least` to `order` tokens.
+        """
         for count in range(self.least, min(self.order, len(before)) + 1):
             self.table[tuple(before[-count:])] = said
 
@@ -1994,6 +2076,9 @@ class EchoRows:
         self.entries_heard += len(said)
 
     def __call__(self, round_state: SimpleNamespace) -> torch.Tensor | None:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring), or None when it has none this round.
+        """
         s = round_state
         width = s.block_ids.shape[1]
         new = s.accepted_ids[0, len(self.text) :].tolist() + s.block_ids[0, :1].tolist()   # ... and the block's first token
@@ -2048,6 +2133,7 @@ class TreeWithRestarts:
     replace = True
 
     def __init__(self, tree: DraftTree, restarts, total: int | None = None):
+        """Set up the object from its settings (see the class docstring above)."""
         if getattr(restarts, "swap", False):
             raise ValueError("the tree has the swaps: use the restarts without them")
         self.tree, self.restarts, self.nodes = tree, restarts, 0      # restarts: Restarts, EchoRows, any maker of rows
@@ -2063,41 +2149,51 @@ class TreeWithRestarts:
 
     @property
     def features(self):
+        """The target's features the restarts read (kept on the restarts object)."""
         return self.restarts.features                                 # (no such thing for rows that need no states)
 
     @features.setter
     def features(self, value):
+        """Hand the target's features on to the restarts."""
         self.restarts.features = value
 
     @property
     def kept(self):
+        """The break positions the restarts chose in the last round."""
         return getattr(self.restarts, "kept", [])
 
     @property
     def counts(self):
+        """The restarts' own counters, or None if they keep none."""
         return getattr(self.restarts, "counts", None)
 
     @property
     def ahead(self):                                                  # blocks written in the first draft's pass
+        """True when the restarts' blocks are written in the first draft's pass."""
         return getattr(self.restarts, "ahead", False)
 
     @property
     def block(self):
+        """The restarts' limit on how many tokens one restart writes, or None if they have none."""
         return getattr(self.restarts, "block", None)
 
     def blocks(self, s: SimpleNamespace):
+        """The restarts' blocks for this round (passed through to the restarts)."""
         return self.restarts.blocks(s)
 
     def heard(self, before_block, tokens, parents, said) -> None:
+        """Tell the restarts what the target said this round, if they learn from it."""
         if hasattr(self.restarts, "heard"):
             self.restarts.heard(before_block, tokens, parents, said)
 
     def start(self, drafter: nn.Module) -> None:
+        """Begin a new answer: reset the tree, the restarts and the node count."""
         self.tree.start(drafter)
         self.restarts.start(drafter)
         self.nodes = 0
 
     def roll_back(self, tokens: int) -> None:
+        """Drop tokens from a separate second drafter's own context, if it keeps one."""
         if hasattr(self.restarts, "roll_back"):                       # a separate second drafter's own context
             self.restarts.roll_back(tokens)
 
@@ -2118,6 +2214,8 @@ class TreeWithRestarts:
         return nodes
 
     def _rows(self, s: SimpleNamespace, width: int):
+        """The restarts' rows as lists, each cut to the tokens the target is to check after its break (None if there are none).
+        """
         more = self.restarts(s)
         if more is None:
             return None
@@ -2131,6 +2229,9 @@ class TreeWithRestarts:
         return more
 
     def __call__(self, s: SimpleNamespace) -> torch.Tensor:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring).
+        """
         timers = self.round_timers
         width = s.block_ids.shape[1]
         more = None
@@ -2190,13 +2291,18 @@ class Resample:
     from the probabilities the first pass already produced."""
 
     def __init__(self, seed: int = 0):
+        """Set up the object from its settings (see the class docstring above)."""
         self.seed = seed
         self.generator = None
 
     def start(self, first_drafter: nn.Module) -> None:
+        """Begin a new answer: the random generator is made anew at the first round."""
         self.generator = None
 
     def __call__(self, round_state: SimpleNamespace) -> torch.Tensor | None:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring), or None when it has none this round.
+        """
         s = round_state
         if self.generator is None:
             self.generator = torch.Generator(device=s.draft_logits.device).manual_seed(self.seed)
@@ -2221,6 +2327,7 @@ class Gated:
     draft's confidences says the second draft is likely to win."""
 
     def __init__(self, inner, weights: list[float], bias: float, threshold: float = 0.0):
+        """Set up the object from its settings (see the class docstring above)."""
         self.inner = inner
         self.weights = torch.tensor(weights, dtype=torch.float32)
         self.bias = bias
@@ -2228,10 +2335,14 @@ class Gated:
         self.fired = 0
 
     def start(self, first_drafter: nn.Module) -> None:
+        """Begin a new answer: reset the inner method and the count of rounds the gate let through."""
         self.inner.start(first_drafter)
         self.fired = 0
 
     def __call__(self, round_state: SimpleNamespace) -> torch.Tensor | None:
+        """Called by the decoding loop once a round with the round's state. Returns this method's rows of
+        tokens for the target to check (their layout is in the class docstring), or None when it has none this round.
+        """
         features = confidence_features(round_state.draft_logits)
         if features.shape[0] != self.weights.shape[0]:
             return None  # short final block
@@ -2243,6 +2354,7 @@ class Gated:
 
 
 def _leading_matches(proposed: torch.Tensor, verified: torch.Tensor) -> int:
+    """How many of the proposed tokens equal the verified ones from the first token on."""
     return int((proposed == verified).cumprod(dim=1).sum(dim=1)[0].item())
 
 
@@ -2297,6 +2409,7 @@ def _tree_of_drafts(trunk: list[int], rows: list[list[int]], deepest: int):
     tokens, depths, parents, children = [trunk[0]], [0], [-1], [{}]
 
     def walk(row):
+        """Add one draft row to the tree; rows that begin alike share their first nodes."""
         at = 0
         for depth, token in enumerate(row[1:], start=1):
             if token < 0 or depth > deepest:
@@ -2538,6 +2651,7 @@ def dflash_generate_redraft(
                 chain = block_ids[0].tolist()
 
                 def along(row):
+                    """How many leading tokens `row` shares with the first draft."""
                     count = 0
                     while count < min(len(row), len(chain)) and row[count] == chain[count]:
                         count += 1

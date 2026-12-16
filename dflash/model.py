@@ -1,3 +1,26 @@
+"""The DFlash drafter and plain DFlash speculative decoding (Transformers backend).
+
+DFlash (Chen, Liang and Liu, arXiv 2602.06036) drafts a whole block of tokens in one pass: the
+block's places enter as mask tokens, and a few transformer layers fill them in, conditioned on the
+target model's hidden features, which are injected into every layer's keys and values.
+
+    DFlashDraftModel     the drafter: its layers, the projection of the target's features, forward()
+    DFlash2DraftModel    the DFlash 2 variant (causal convolutions and a candidate selector)
+    dflash_generate      the plain decoding loop: draft a block, check it with the target, keep the
+                         longest run the target agrees with
+    extract_context_feature, sample, build_target_layer_ids   helpers used across the package
+
+Usage:
+    from dflash.model import DFlashDraftModel, dflash_generate
+    draft = DFlashDraftModel.from_pretrained("z-lab/Qwen3-4B-DFlash-b16")
+    output_ids = dflash_generate(draft, target, input_ids, max_new_tokens=256, stop_token_ids=stops)
+
+From the upstream DFlash repository (MIT license). Our additions here are small and marked by
+comments: running only some layers in forward() (used by DLayer, dflash/restart_layers.py),
+context_states, the no_copies attention path and query_scale. Our own decoding loop, with second
+drafters and trees, is dflash/redraft.py.
+"""
+
 import time
 from types import SimpleNamespace
 from typing import ClassVar
@@ -25,6 +48,11 @@ from .secondary import redraft_suffix
 # ---------------------------------------------------------------------------
 
 def build_target_layer_ids(num_target_layers: int, num_draft_layers: int):
+    """Which of the target's layers the drafter reads its context features from.
+
+    The layers are spread evenly from the target's second layer to its third-to-last, one per
+    drafter layer (a single-layer drafter reads the middle layer).
+    """
     if num_draft_layers == 1:
         return [num_target_layers // 2]
     start = 1
@@ -40,6 +68,11 @@ def extract_context_feature(
     hidden_states: list[torch.Tensor],
     layer_ids: list[int] | None,
 ) -> torch.Tensor:
+    """The target's hidden states of the chosen layers, joined along the last dimension.
+
+    hidden_states is the target's output_hidden_states (entry 0 is the embeddings, so layer i
+    is entry i + 1). The result is what the drafter is conditioned on.
+    """
     offset = 1
     selected_states = [hidden_states[layer_id + offset] for layer_id in layer_ids]
     return torch.cat(selected_states, dim=-1)
@@ -51,6 +84,8 @@ def _sampling_probs(
     top_p: float = 1.0,
     top_k: int = 0,
 ) -> torch.Tensor:
+    """Probabilities to sample from: the logits at the given temperature, limited to the top-k tokens and the top-p mass.
+    """
     scores = logits.float() / temperature
     vocab_size = scores.shape[-1]
     if 0 < top_k < vocab_size:
@@ -72,11 +107,13 @@ def _sampling_probs(
 
 
 def _sample_probs(probs: torch.Tensor) -> torch.Tensor:
+    """One sampled token for each row of probabilities."""
     shape = probs.shape[:-1]
     return torch.multinomial(probs.view(-1, probs.shape[-1]), 1).view(shape)
 
 
 def _validate_sampling(temperature: float, top_p: float, top_k: int) -> None:
+    """Raise ValueError for sampling settings outside their ranges."""
     if temperature < 0 or not 0 < top_p <= 1 or top_k < 0:
         raise ValueError("temperature and top_k must be non-negative, and top_p in (0, 1].")
 
@@ -87,6 +124,8 @@ def sample(
     top_p: float = 1.0,
     top_k: int = 0,
 ) -> torch.Tensor:
+    """The next token for each row of logits: the most likely one at temperature 0, otherwise a sample (top-p, top-k).
+    """
     _validate_sampling(temperature, top_p, top_k)
     if temperature <= 0:
         return torch.argmax(logits, dim=-1)
@@ -99,6 +138,13 @@ def _rejection_sample(
     draft_probs: torch.Tensor,
     draft_indices: torch.Tensor | None = None,
 ) -> tuple[int, torch.Tensor]:
+    """The standard acceptance step of speculative sampling.
+
+    Each draft token is accepted with probability min(1, p / q) (p: the target's probability of it,
+    q: the drafter's), in order, until one is rejected. Returns how many were accepted and the next
+    token: sampled from the target if all were accepted, otherwise from what the target has left
+    over the drafter at the rejected place.
+    """
     gamma = draft_tokens.shape[1]
     p = target_probs[:, :gamma].gather(-1, draft_tokens[..., None])[..., 0]
     if draft_indices is None:
@@ -127,36 +173,46 @@ def _rejection_sample(
 
 
 def _draft_config(config):
+    """The drafter's own settings inside a model configuration ({} if there are none)."""
     return getattr(config, "dflash_config", {})
 
 
 def _draft_value(config, name, default=None):
+    """A drafter setting by name: from the drafter's settings, else the configuration's attribute, else the default.
+    """
     return _draft_config(config).get(name, getattr(config, name, default))
 
 
 def _raw_input_embeddings(
     target: nn.Module, input_ids: torch.Tensor, scale: float = 1.0
 ) -> torch.Tensor:
+    """The target's input embeddings of the tokens, times `scale`."""
     return F.embedding(input_ids, target.get_input_embeddings().weight) * scale
 
 
 def _output_head(target: nn.Module) -> nn.Module:
+    """The target's output head (lm_head, or its output embeddings)."""
     head = getattr(target, "lm_head", None)
     return head if head is not None else target.get_output_embeddings()
 
 
 def _make_cache(config):
+    """A new, empty key-value cache that records what passes through it."""
     cache = DynamicCache(config=config)
     cache.activate_past_recording()
     return cache
 
 
 def _crop_to(cache, length):
+    """Cut a cache back to its first `length` tokens."""
     remove = cache.get_seq_length() - length
     cache.crop(-remove)
 
 
 def _attention_mask(query, key, *, is_causal, sliding_window):
+    """Which keys each query may see: [1, 1, queries, keys] of booleans. The queries are the last
+    positions of the keys; is_causal hides later keys, sliding_window hides keys further away than it.
+    """
     query_position = key.shape[-2] - query.shape[-2] + torch.arange(
         query.shape[-2], device=query.device
     )[:, None]
@@ -198,6 +254,7 @@ def _masked_attention(q, k, v, visible, scaling):
 
 
 def _cuda_time() -> float:
+    """The time now, after the GPU has finished its queued work."""
     torch.cuda.synchronize()
     return time.perf_counter()
 
@@ -216,6 +273,15 @@ def dflash_generate(
     return_stats: bool = False,
     secondary_model: nn.Module | None = None,
 ):
+    """Plain DFlash speculative decoding of one prompt.
+
+    In every round the drafter fills a block of block_size tokens in one pass, the target
+    checks the block in one pass, and the longest run the target agrees with is kept, plus the
+    target's own next token. Returns the token ids (prompt and answer), or with
+    return_stats=True a namespace that also holds the timings and each round's accepted length.
+    secondary_model: an optional token-only drafter that rewrites the block's suffix
+    (dflash/secondary.py; greedy decoding only).
+    """
     _validate_sampling(temperature, top_p, top_k)
     if secondary_model is not None and temperature != 0:
         raise ValueError("Secondary drafting currently requires greedy decoding (temperature=0)")
@@ -364,6 +430,7 @@ def dflash_generate(
 # ---------------------------------------------------------------------------
 
 def apply_rotary_pos_emb(q, k, cos, sin, unsqueeze_dim=1):
+    """Apply rotary position embeddings to queries and keys (the queries use the last positions)."""
     cos = cos.unsqueeze(unsqueeze_dim)
     sin = sin.unsqueeze(unsqueeze_dim)
     q_len = q.size(-2)
@@ -373,7 +440,14 @@ def apply_rotary_pos_emb(q, k, cos, sin, unsqueeze_dim=1):
 
 
 class Qwen3DFlashAttention(nn.Module):
+    """Attention of a DFlash drafter layer.
+
+    The block's places attend to the target's context features and to each other. The context
+    enters through the key and value projections only (KV injection), and its keys and values
+    are kept in the cache between rounds.
+    """
     def __init__(self, config: Qwen3Config, layer_idx: int):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         self.config = config
         self.layer_idx = layer_idx
@@ -414,6 +488,11 @@ class Qwen3DFlashAttention(nn.Module):
         cache_position: torch.LongTensor | None = None,
         **kwargs,
     ) -> tuple[torch.Tensor, torch.Tensor | None]:
+        """Attend from the block (hidden_states) to the context (target_hidden) and the block itself.
+
+        Returns (output, attention weights or None). With no_copies=True and a true/false mask,
+        attention is computed without copying the keys for every head.
+        """
         bsz, q_len = hidden_states.shape[:-1]
         ctx_len = target_hidden.shape[1]
         # no_copies: with a mask of true/false, attend without copying the keys for every head
@@ -471,7 +550,9 @@ class Qwen3DFlashAttention(nn.Module):
 
 
 class Qwen3DFlashDecoderLayer(GradientCheckpointingLayer):
+    """One drafter layer: attention over the context and the block, then an MLP, each with a residual connection."""
     def __init__(self, config: Qwen3Config, layer_idx: int):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         self.self_attn = Qwen3DFlashAttention(config=config, layer_idx=layer_idx)
         self.mlp = Qwen3MLP(config)
@@ -493,6 +574,7 @@ class Qwen3DFlashDecoderLayer(GradientCheckpointingLayer):
         position_embeddings: tuple[torch.Tensor, torch.Tensor] | None = None,
         **kwargs,
     ) -> torch.Tensor:
+        """Run the layer on the block's states; returns the new states."""
         residual = hidden_states
         hidden_states = self.input_layernorm(hidden_states)
         attention_kernel = None
@@ -526,6 +608,9 @@ class Qwen3DFlashDecoderLayer(GradientCheckpointingLayer):
 
 
 def _grouped_dynamic_convolve(hidden, dynamic, base, group_size):
+    """A causal convolution over the sequence inside groups of channels: each position adds its
+    earlier positions weighted by a fixed kernel (`base`) plus a kernel computed per position (`dynamic`).
+    """
     batch, length, hidden_size = hidden.shape
     groups = hidden_size // group_size
     blocks = hidden.view(batch, length, groups, group_size)
@@ -540,7 +625,9 @@ def _grouped_dynamic_convolve(hidden, dynamic, base, group_size):
 
 
 class GroupedDynamicCausalConv(nn.Module):
+    """A small causal convolution over the block whose kernel depends on the input (used by DFlash 2 drafters)."""
     def __init__(self, hidden_size, kernel_size, group_size):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         self.kernel_size = kernel_size
         self.group_size = group_size
@@ -549,6 +636,7 @@ class GroupedDynamicCausalConv(nn.Module):
         self.kernel_projection = nn.Linear(hidden_size, 2 * kernel_size * groups, bias=False)
 
     def prepare(self, hidden):
+        """Apply the first half of the convolution; returns (the result, the kernel for finish)."""
         groups = hidden.shape[-1] // self.group_size
         dynamic = self.kernel_projection(hidden).view(
             *hidden.shape[:-1], 2, self.kernel_size, groups
@@ -559,11 +647,14 @@ class GroupedDynamicCausalConv(nn.Module):
         )
 
     def finish(self, hidden, dynamic):
+        """Apply the second half of the convolution with the kernel that prepare returned."""
         return _grouped_dynamic_convolve(hidden, dynamic, self.base_kernel[1], self.group_size)
 
 
 class CandidateSelector(nn.Module):
+    """DFlash 2's selector: picks each place's token among its top candidates, given the token chosen before it."""
     def __init__(self, config):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         rank = int(_draft_value(config, "selector_rank"))
         self.top_k = int(_draft_value(config, "selector_top_k"))
@@ -572,6 +663,11 @@ class CandidateSelector(nn.Module):
         self.hidden_projection = nn.Linear(config.hidden_size, rank, bias=False)
 
     def select(self, hidden, logits, anchor_ids, temperature):
+        """Choose a path through the top-k candidates of every place, left to right.
+
+        Returns (the chosen tokens, the candidates of every place, the sampling probabilities or
+        None at temperature 0).
+        """
         unary, candidates = torch.topk(logits, self.top_k, dim=-1, sorted=False)
         hidden = self.hidden_projection(hidden)
         predecessor = anchor_ids
@@ -598,10 +694,17 @@ class CandidateSelector(nn.Module):
 
 
 class DFlashDraftModel(Qwen3PreTrainedModel):
+    """The DFlash block-diffusion drafter.
+
+    A few transformer layers that fill a block of masked places in one pass, conditioned on
+    the target's hidden features (projected by fc and injected into every layer's keys and
+    values). It has no embedding table or output head of its own: it uses the target's.
+    """
     config_class = Qwen3Config
     _no_split_modules: ClassVar[list[str]] = ["Qwen3DFlashDecoderLayer"]
 
     def __init__(self, config) -> None:
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__(config)
         self.config = config
         self.layers = nn.ModuleList(
@@ -632,6 +735,14 @@ class DFlashDraftModel(Qwen3PreTrainedModel):
         layers=None,
         **kwargs,
     ) -> torch.Tensor:
+        """One pass of the drafter over a block; returns the block's final states.
+
+        noise_embedding: the block's input states (the first token's embedding, then masks);
+        target_hidden: the target's features of newly accepted tokens, added to the cache;
+        context_states: optional stand-ins for target features, already in the drafter's space;
+        layers: run only these layers (numbers, or trained copies of layers), going on from the
+        states an earlier pass had before the first of them.
+        """
         # layers: run only these of the drafter's layers (their numbers, in this order; None: all).
         # The cache entries of the other layers are neither read nor made longer. With
         # noise_embedding holding the states an earlier pass had before the first of them, this
@@ -665,6 +776,8 @@ class DFlashDraftModel(Qwen3PreTrainedModel):
         return self.norm(hidden_states)
 
     def compute_logits(self, hidden, output_head):
+        """Token scores from the block's final states, through the target's output head (with the drafter's scaling).
+        """
         logits = output_head(hidden)
         logits = logits * float(_draft_value(self.config, "output_multiplier", 1.0))
         softcap = _draft_value(self.config, "final_logit_softcapping")
@@ -683,6 +796,7 @@ class DFlashDraftModel(Qwen3PreTrainedModel):
         top_k: int = 0,
         secondary_model: nn.Module | None = None,
     ):
+        """Plain DFlash decoding with this drafter (see dflash_generate)."""
         self.eval()
         return dflash_generate(
             self,
@@ -698,8 +812,10 @@ class DFlashDraftModel(Qwen3PreTrainedModel):
 
 
 class DFlash2DraftModel(DFlashDraftModel):
+    """The DFlash 2 drafter: DFlash with causal convolutions in every layer and a candidate selector."""
     @classmethod
     def from_pretrained(cls, *args, **kwargs):
+        """Load a DFlash 2 checkpoint, mapping the selector's codebook names to this module's."""
         kwargs.setdefault("key_mapping", {
             f"candidate_selector.{name}": f"candidate_selector.{name}.weight"
             for name in ("predecessor_codebook", "successor_codebook")
@@ -707,6 +823,7 @@ class DFlash2DraftModel(DFlashDraftModel):
         return super().from_pretrained(*args, **kwargs)
 
     def __init__(self, config) -> None:
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__(config)
         kernel_size = int(_draft_value(config, "conv_kernel_size"))
         group_size = int(_draft_value(config, "conv_group_size"))
@@ -721,6 +838,7 @@ class DFlash2DraftModel(DFlashDraftModel):
         self.post_init()
 
     def propose(self, hidden, anchor_ids, output_head, temperature):
+        """The selector's choice of tokens for a block from its final states (see CandidateSelector.select)."""
         return self.candidate_selector.select(
             hidden,
             self.compute_logits(hidden, output_head),

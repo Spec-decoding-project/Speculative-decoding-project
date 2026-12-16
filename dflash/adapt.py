@@ -72,6 +72,7 @@ class LowRank(nn.Module):
     """A frozen linear layer plus a trainable low-rank update that starts at zero."""
 
     def __init__(self, base, rank, scale=1.0, seed=0):
+        """Set up the object from its settings (see the class docstring above)."""
         super().__init__()
         self.base = base
         generator = torch.Generator().manual_seed(seed)
@@ -87,6 +88,11 @@ class LowRank(nn.Module):
         self._copies = None          # (versions of the two halves, number format, down, up times scale, is there an update)
 
     def forward(self, x):
+        """The frozen layer's output plus the low-rank update.
+
+        With `fast` on and nothing being trained, converted copies of the two halves are kept
+        between calls, and an update that is still all zeros is skipped entirely.
+        """
         out = self.base(x)
         if self.fast and not (torch.is_grad_enabled() and (self.down.requires_grad or self.up.requires_grad)):
             versions = (self.down._version, self.up._version)
@@ -196,6 +202,7 @@ class DraftTrainer:
 
     def __init__(self, model, adapters, labels="hindsight", rate=1e-4, stride=1, decay=7.0, loss="ce", top=32,
                  init=None, trained=None, trigger=None, sharpen=None, after=0, windows=None):
+        """Set up the object from its settings (see the class docstring above)."""
         assert labels in LABELS and loss in ("ce", "kl")
         # windows: learn only from rounds that begin while the text is between these lengths [(from, to), ...].
         self.windows = [tuple(window) for window in windows] if windows else None
@@ -224,6 +231,7 @@ class DraftTrainer:
         self.begin()
 
     def start(self, first_drafter):
+        """Nothing to prepare at the start of an answer (kept for the plug-in interface)."""
         pass
 
     def open_at(self, start):
@@ -255,6 +263,8 @@ class DraftTrainer:
         self.canvas_used = []        # (anchor, the target's first choices on that draft) of every "canvas" update
 
     def __call__(self, round_state):
+        """Called once a round: learn from the round if there is an optimizer, and count it. Adds no rows (returns None).
+        """
         if self.optimizer is not None:
             with torch.inference_mode(False):
                 self._round(round_state)
@@ -262,6 +272,9 @@ class DraftTrainer:
         return None
 
     def _round(self, s):
+        """One round of learning: for each earlier draft whose tokens the target has now decided, train the adapters on them
+        (which tokens count is set by `labels`), then remember this round's draft for later.
+        """
         if self.round == 0 and not self.frozen_target:
             for parameter in s.target.parameters():      # no gradients are wanted for the target's own weights
                 parameter.requires_grad_(False)
@@ -315,6 +328,7 @@ class DraftTrainer:
         self.round += 1
 
     def _cache_length(self):
+        """How many tokens the trainer's own cache holds."""
         return 0 if self.cache is None else self.cache.get_seq_length()
 
     def _context(self, begin, end, like):
@@ -383,6 +397,7 @@ class DraftTrainer:
 
 
 def _clock(tensor):
+    """The time now, after the GPU has finished its queued work."""
     if tensor.is_cuda:
         torch.cuda.synchronize()
     return time.perf_counter()
@@ -403,6 +418,7 @@ class OnePassTrainer(DraftTrainer):
     """
 
     def __init__(self, model, adapters, labels="immediate", **options):
+        """Set up the object from its settings (see the class docstring above)."""
         assert labels in ("immediate", "rejected", "accepted", "canvas")
         super().__init__(model, adapters, labels=labels, **options)
         if self.loss == "kl" or labels == "canvas":
@@ -410,13 +426,16 @@ class OnePassTrainer(DraftTrainer):
 
     @property
     def learns_from_the_draft(self):
+        """True when this trainer has an optimizer, that is, when it actually learns."""
         return self.optimizer is not None
 
     def begin(self, keep=False):
+        """Begin a new answer; also drop any draft kept from the last round."""
         super().begin(keep)
         self.pending = None          # (round start, the draft's predictions with their gradients)
 
     def __call__(self, round_state):
+        """Called once a round: only counts it (the learning happens inside the drafter's pass). Returns None."""
         self.totals["rounds"] += 1
         return None
 

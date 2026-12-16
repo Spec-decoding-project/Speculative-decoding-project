@@ -112,11 +112,13 @@ class SuffixMemory:
     `longest` tokens so far (the prompt included)."""
 
     def __init__(self, longest=4):
+        """Set up the object from its settings (see the class docstring above)."""
         self.longest = longest
         self.tables = [dict() for _ in range(longest)]
         self.tokens = []
 
     def extend(self, new_tokens):
+        """Add tokens to the text and count each one after the 1 to `longest` tokens before it."""
         for token in new_tokens:
             position = len(self.tokens)
             self.tokens.append(token)
@@ -156,6 +158,7 @@ class MemoryProbe:
 
     def __init__(self, capacity=32768, neighbours=8, temperature=0.05, top_k=16, longest=4, editor=None, dump=False,
                  dump_neighbours=16):
+        """Set up the object from its settings (see the class docstring above)."""
         self.capacity, self.neighbours, self.temperature = capacity, neighbours, temperature
         self.kept = max(neighbours, dump_neighbours) if dump else neighbours  # nearest states handed back per query
         self.top_k, self.longest = top_k, longest
@@ -168,6 +171,7 @@ class MemoryProbe:
         self.begin()
 
     def start(self, first_drafter):
+        """Nothing to prepare at the start of an answer (kept for the plug-in interface)."""
         pass
 
     def begin(self):
@@ -335,6 +339,7 @@ class MemoryProbe:
         width = max(entry["draft"].shape[0] for entry in self.log)
 
         def stack(values, fill):
+            """Stack per-round tensors into one, padding shorter rounds with `fill`."""
             if all(value.shape[0] == width for value in values):
                 return torch.stack(values)
             out = values[0].new_full((len(values), width) + tuple(values[0].shape[1:]), fill)
@@ -343,6 +348,7 @@ class MemoryProbe:
             return out
 
         def from_lists(name, part, fill, dtype):
+            """One field of every round's list as a tensor, padded with `fill`."""
             rows = [[item[part] for item in entry[name]] + [fill] * (width - len(entry[name])) for entry in self.log]
             return torch.tensor(rows, dtype=dtype, device=device)
 
@@ -359,12 +365,15 @@ class MemoryProbe:
         at = plain.clamp(max=width - 1)[:, None]  # offset of the first rejected token
 
         def here(values):  # the value at each round's first rejected token
+            """The value at each round's first rejected token."""
             return values.gather(1, at)[:, 0]
 
         def gain_of(edited):
+            """How many more tokens the edited draft would have had accepted than the first draft, per round."""
             return accepted_length(edited, truth) - plain
 
         def used_when_right(proposal):
+            """The proposal where it is right and among the top candidates, the first draft elsewhere."""
             return torch.where((proposal == truth) & target_in_top, truth, draft)
 
         proposals, right_here, columns = {}, {}, []

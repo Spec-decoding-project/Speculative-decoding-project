@@ -19,6 +19,11 @@ and the target's check with 64, 76, 80 and 128 rows after the same context (what
 continuations add to the check). Each number is the median of `--repeats` timed calls after warming
 up. Results: status.json in --results-dir, by context length, with the token gain each setting would
 need to break even against DDTree's round at that context (DDTree = draft + 1.6 ms + the 64-row check).
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/branch_cost.py --data-dir DATA_DIR --results-dir RESULTS_DIR [options]
+    python nexus/branch_cost.py --help        # every option
+The exact command used on the cluster is in nexus/queue/probe2-cost.sbatch.
 """
 import argparse
 import json
@@ -64,6 +69,7 @@ class Stages:
     """The parts of the method, each a function of a round, so that they can be timed alone and together."""
 
     def __init__(self, drafter, target, features, ids, start, low, width, breaks=4, tail=3):
+        """Set up the object from its settings (see the class docstring above)."""
         self.drafter, self.target, self.width, self.breaks, self.tail = drafter, target, width, breaks, tail
         self.head = _output_head(target)
         self.low, self.high = low, start
@@ -211,6 +217,7 @@ def check_cost(target, ids, high, rows_list, repeats, device):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="opd")

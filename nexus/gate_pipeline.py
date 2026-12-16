@@ -13,6 +13,11 @@ collect and score also write the same status.json and per-answer files as the fi
 replay design (the left-to-right editor is run on every draft and scored, the simple
 rules look at the drafter's confidence), so nexus/gate1.py reads them the same way.
 nexus/gate_report.py puts the scores together afterwards.
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/gate_pipeline.py --mode MODE --work-dir WORK_DIR --results-dir RESULTS_DIR [options]
+    python nexus/gate_pipeline.py --help        # every option
+The exact command used on the cluster is in nexus/queue/gate-collect-0.sbatch.
 """
 
 import argparse
@@ -116,6 +121,7 @@ def fit_step(args):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", required=True, choices=("collect", "fit", "score"))
     parser.add_argument("--model", default="Qwen/Qwen3-4B")

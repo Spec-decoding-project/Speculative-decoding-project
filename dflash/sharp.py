@@ -22,16 +22,20 @@ class QueryScale:
     """The number the drafter's queries are multiplied by when it sees `keys` tokens."""
 
     def __init__(self, reference=2048, top=32, slope=5.0, cap=math.exp(0.5), fixed=None):
+        """reference, top, slope, cap: the rule's numbers; fixed: use this number whatever the length."""
         assert reference > top and slope > 0 and cap >= 1.0
         self.reference, self.top, self.slope, self.cap, self.fixed = reference, top, slope, cap, fixed
 
     def __call__(self, keys):
+        """The multiplier for a context of `keys` tokens: 1 up to `reference`, then growing with the log of the length up to `cap`.
+        """
         if self.fixed is not None:
             return float(self.fixed)
         ratio = max((keys - self.top) / (self.reference - self.top), 1.0)
         return min(self.cap, 1.0 + math.log(ratio) / self.slope)
 
     def __repr__(self):
+        """The rule's numbers as text, for logs."""
         if self.fixed is not None:
             return f"QueryScale(fixed={self.fixed})"
         return f"QueryScale(reference={self.reference}, top={self.top}, slope={self.slope}, cap={self.cap:.4f})"

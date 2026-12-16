@@ -10,6 +10,11 @@ Two ways to train it:
   target   learn directly from the target's own tokens
   teacher  the same, plus imitate a trained second-pass drafter (a checkpoint
            from train_redraft.py) on the positions that drafter rewrites
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/train_editor.py --data-dir DATA_DIR --out OUT --status STATUS [options]
+    python nexus/train_editor.py --help        # every option
+The exact command used on the cluster is in nexus/queue/editor-keepfirst.sbatch.
 """
 
 import argparse
@@ -190,6 +195,7 @@ class EditorTrainer:
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

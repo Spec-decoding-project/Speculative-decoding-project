@@ -15,6 +15,11 @@ The prompt list is built once (--only-write-prompts) so that every shard cuts th
 Two files are written to the results folder and refreshed every few answers:
   status.json   the summary tables (by position in the answer) and how long answers are
   answers.json  one compact record per answer, so answers can be left out or resampled later
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/probe_memory.py --results-dir RESULTS_DIR [options]
+    python nexus/probe_memory.py --help        # every option
+The exact command used on the cluster is in nexus/queue/bench-decode-0.sbatch.
 """
 
 import argparse
@@ -352,6 +357,7 @@ def prepare_prompts(args):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

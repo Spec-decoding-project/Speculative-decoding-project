@@ -4,6 +4,11 @@ Every variant runs on the same prompts, one after another, on one GPU. The first
 draft is always kept; a variant adds an alternative draft and the target checks
 both in one pass. Reports real tokens per second, measured the same way as
 `dflash benchmark` (one over the mean time per output token).
+
+Usage (from the repository root, with PYTHONPATH set to it):
+    python nexus/bench_redraft.py --dataset DATASET --out OUT [options]
+    python nexus/bench_redraft.py --help        # every option
+The exact command used on the cluster is in nexus/queue/bigram-editor.sbatch.
 """
 
 import argparse
@@ -135,6 +140,7 @@ def make_improver(name, second_model=None):
 
 
 def main():
+    """Read the command line and run the script (usage is in the file header)."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default="Qwen/Qwen3-4B")
     parser.add_argument("--draft", default="z-lab/Qwen3-4B-DFlash-b16")

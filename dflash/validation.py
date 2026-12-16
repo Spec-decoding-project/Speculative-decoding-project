@@ -11,6 +11,11 @@ MISMATCHES: list[str] = []
 
 
 def assert_same_tokens(actual: torch.Tensor, expected: torch.Tensor, label: str) -> None:
+    """Raise RuntimeError if two token sequences differ, naming the first position that differs.
+
+    With the environment variable DFLASH_MISMATCH=warn the mismatch is recorded in MISMATCHES
+    and printed instead of raised.
+    """
     if torch.equal(actual, expected):
         return
     common = min(actual.shape[1], expected.shape[1])
@@ -29,6 +34,11 @@ def assert_same_tokens(actual: torch.Tensor, expected: torch.Tensor, label: str)
 
 @torch.inference_mode()
 def check_greedy_output(target, input_ids, output_ids, max_new_tokens, stop_token_ids):
+    """Check speculative output against the target decoding alone.
+
+    Decodes greedily with the target only, one token at a time, with its own cache and stop
+    logic, and compares the result with `output_ids` token by token (assert_same_tokens).
+    """
     # Plain argmax decoding with its own cache and stopping logic. Using forward
     # directly avoids inheriting checkpoint generation penalties or EOS defaults.
     tokens = [input_ids]

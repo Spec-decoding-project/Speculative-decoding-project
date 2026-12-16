@@ -1,3 +1,16 @@
+"""Unit tests of the decoding loop and its basic plug-ins (dflash/redraft.py).
+
+Covers: decoding with no plug-in equals upstream DFlash decoding; every output equals the target
+decoding alone (dflash/validation.py); wrong alternative drafts are rejected and right ones are
+used; and the single-redraft plug-ins (SelfRedraft and its options).
+
+The tests build a very small target and drafter with random weights (make_models), so they run on
+a CPU in seconds, and use 64-bit numbers so that comparisons are exact.
+
+Run:
+    python -m pytest tests/test_redraft.py -q
+"""
+
 import time
 
 import pytest
