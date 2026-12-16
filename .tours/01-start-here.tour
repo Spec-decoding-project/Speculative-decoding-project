@@ -4,7 +4,7 @@
   "description": "Map a prompt to draft proposals, verified output, and benchmark results. About 10 minutes.",
   "steps": [
     {
-      "file": "README.md",
+      "file": "dflash/README.md",
       "pattern": "^\\#\\ DFlash\\ —\\ an\\ independent\\ starting\\ point$",
       "title": "The purpose of this code",
       "description": "Goal: identify the major components before reading their internals. A smaller draft model proposes several tokens at once. A larger target model verifies them and determines which continuation is retained. DFlash aims to reduce generation time while preserving target decoding behavior. This starts from upstream DFlash and DFlash2 and adds an optional token-only secondary drafter. The original drafting path remains the default; no training loop is included. Assume basic Python; tensor notation is introduced in tour 3."
